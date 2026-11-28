@@ -1,0 +1,3 @@
+ProductVersion: 27.0
+ProductBuildVersion: 24A437
+SupportedProductTypes: iPhone17,3

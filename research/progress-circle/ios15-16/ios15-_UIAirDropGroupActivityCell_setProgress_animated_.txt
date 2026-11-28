@@ -1,0 +1,62 @@
+
+-[UIAirDropGroupActivityCell setProgress:animated:]:
+0x19262712c:  ff 43 02 d1   sub	sp, sp, #0x90
+0x192627130:  e9 23 05 6d   stp	d9, d8, [sp, #0x50]
+0x192627134:  f6 57 06 a9   stp	x22, x21, [sp, #0x60]
+0x192627138:  f4 4f 07 a9   stp	x20, x19, [sp, #0x70]
+0x19262713c:  fd 7b 08 a9   stp	fp, lr, [sp, #0x80]
+0x192627140:  fd 03 02 91   add	fp, sp, #0x80
+0x192627144:  f3 03 02 aa   mov	x19, x2
+0x192627148:  08 1c a0 4e   mov	v8.16b, v0.16b
+0x19262714c:  f4 03 00 aa   mov	x20, x0
+0x192627150:  e8 60 2f d0   adrp	x8, 0x1f1245000
+0x192627154:  08 7d 8d b9   ldrsw	x8, [x8, #0xd7c] ; _OBJC_IVAR_$_UIAirDropGroupActivityCell._progress
+0x192627158:  00 68 28 fc   str	d0, [x0, x8]
+0x19262715c:  a0 e3 00 d1   sub	x0, fp, #0x38
+0x192627160:  e1 03 14 aa   mov	x1, x20
+0x192627164:  c2 8a 38 95   bl	_objc_initWeak
+0x192627168:  a8 f2 2a d0   adrp	x8, 0x1e847d000
+0x19262716c:  08 45 42 f9   ldr	x8, [x8, #0x488] ; __got._UIApp
+0x192627170:  15 01 40 f9   ldr	x21, [x8]
+0x192627174:  a8 f2 2a d0   adrp	x8, 0x1e847d000
+0x192627178:  08 31 43 f9   ldr	x8, [x8, #0x660] ; __got._OBJC_CLASS_$___NSStackBlock__
+0x19262717c:  e8 07 00 f9   str	x8, [sp, #0x8]
+0x192627180:  a8 03 00 90   adrp	x8, 0x19269b000
+0x192627184:  00 89 40 fd   ldr	d0, [x8, #0x110]
+0x192627188:  e0 0b 00 fd   str	d0, [sp, #0x10]
+0x19262718c:  08 00 00 90   adrp	x8, 0x192627000
+0x192627190:  08 61 08 91   add	x8, x8, #0x218 ; ___51-[UIAirDropGroupActivityCell setProgress:animated:]_block_invoke
+0x192627194:  a9 f2 2a d0   adrp	x9, 0x1e847d000
+0x192627198:  29 81 34 91   add	x9, x9, #0xd20 ; ___block_descriptor_57_e8_32s40w_e5_v8?0l
+0x19262719c:  e8 a7 01 a9   stp	x8, x9, [sp, #0x18]
+0x1926271a0:  f4 17 00 f9   str	x20, [sp, #0x28]
+0x1926271a4:  e8 1f 00 fd   str	d8, [sp, #0x38]
+0x1926271a8:  f3 03 01 39   strb	w19, [sp, #0x40]
+0x1926271ac:  e8 23 00 91   add	x8, sp, #0x8
+0x1926271b0:  13 a1 00 91   add	x19, x8, #0x28
+0x1926271b4:  a1 e3 00 d1   sub	x1, fp, #0x38
+0x1926271b8:  e0 03 13 aa   mov	x0, x19
+0x1926271bc:  8a 85 38 95   bl	_objc_copyWeak
+0x1926271c0:  88 53 04 f0   adrp	x8, 0x19b09a000
+0x1926271c4:  01 71 08 91   add	x1, x8, #0x21c ; _performBlockAfterCATransactionCommits:
+0x1926271c8:  e2 23 00 91   add	x2, sp, #0x8
+0x1926271cc:  e0 03 15 aa   mov	x0, x21
+0x1926271d0:  8c 67 38 95   bl	_objc_msgSend
+0x1926271d4:  e0 03 13 aa   mov	x0, x19
+0x1926271d8:  2d 86 38 95   bl	_objc_destroyWeak
+0x1926271dc:  a0 e3 00 d1   sub	x0, fp, #0x38
+0x1926271e0:  2b 86 38 95   bl	_objc_destroyWeak
+0x1926271e4:  fd 7b 48 a9   ldp	fp, lr, [sp, #0x80]
+0x1926271e8:  f4 4f 47 a9   ldp	x20, x19, [sp, #0x70]
+0x1926271ec:  f6 57 46 a9   ldp	x22, x21, [sp, #0x60]
+0x1926271f0:  e9 23 45 6d   ldp	d9, d8, [sp, #0x50]
+0x1926271f4:  ff 43 02 91   add	sp, sp, #0x90
+0x1926271f8:  c0 03 5f d6   ret
+0x1926271fc:  f4 03 00 aa   mov	x20, x0
+0x192627200:  e0 03 13 aa   mov	x0, x19
+0x192627204:  22 86 38 95   bl	_objc_destroyWeak
+0x192627208:  a0 e3 00 d1   sub	x0, fp, #0x38
+0x19262720c:  20 86 38 95   bl	_objc_destroyWeak
+0x192627210:  e0 03 14 aa   mov	x0, x20
+0x192627214:  cd 01 81 97   bl	j___Unwind_Resume
+

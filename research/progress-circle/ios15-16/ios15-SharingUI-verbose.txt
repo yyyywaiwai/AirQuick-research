@@ -1,0 +1,3070 @@
+Flags = OptimizedByDyld, HasCategoryClassProperties
+Swift = not swift
+
+ObjC TOC
+--------
+  __objc_classlist  = 38
+  __objc_nlclslist  = 0
+  __objc_catlist    = 2
+  __objc_nlcatlist  = 0
+  __objc_protolist  = 21
+  __objc_classrefs  = 111
+  __objc_superrefs  = 33
+  __objc_selrefs    = 1361
+
+@protocol CAStateControllerDelegate // 0x1f3b72138
+
+@required
+
+@optional
+
+/* optional instance methods */
+- (void)stateController:(id)controller transitionDidStop:(id)stop completed:(_Bool)completed;
+- (void)stateController:(id)controller transitionDidStart:(id)start speed:(float)speed;
+- (void)stateController:(id)controller didSetStateOfLayer:(id)layer;
+
+@end
+
+@protocol NSObject // 0x1f3b71e28
+
+@required
+
+@property (readonly) unsigned long long hash;
+@property (readonly) Class superclass;
+@property (readonly, copy) NSString *description;
+@property (readonly, copy) NSString *debugDescription;
+
+/* required instance methods */
+- (id)self;
+- (Class)superclass;
+- (id)performSelector:(SEL)selector withObject:(id)object;
+- (id)performSelector:(SEL)selector withObject:(id)object withObject:(id)object;
+- (id)performSelector:(SEL)selector;
+- (struct _NSZone *)zone;
+- (id)autorelease;
+- (_Bool)isMemberOfClass:(Class)_class;
+- (_Bool)isEqual:(id)equal;
+- (_Bool)isKindOfClass:(Class)_class;
+- (id)retain;
+- (unsigned long long)retainCount;
+- (unsigned long long)hash;
+- (oneway void)release;
+- (_Bool)respondsToSelector:(SEL)selector;
+- (_Bool)conformsToProtocol:(id)protocol;
+- (Class)class;
+- (_Bool)isProxy;
+- (id)description;
+
+@optional
+
+/* optional instance methods */
+- (id)debugDescription;
+
+@end
+
+@protocol SDB332AgentProtocol <SDXPCDaemonProtocol> // 0x1f3b71f48
+
+@required
+
+/* required instance methods */
+- (void)enableBluetoothTapped;
+- (void)pairTapped;
+
+@optional
+
+@end
+
+@protocol SDXPCDaemonProtocol <NSObject> // 0x1f3b71ee8
+
+@required
+
+/* required instance methods */
+- (void)establishConnectionWithCompletionHandler:(id /* block */)handler;
+
+@optional
+
+@end
+
+@protocol SFAirDropActivityViewControllerDelegate <NSObject> // 0x1f3b72320
+
+@required
+
+/* required instance methods */
+- (void)airDropActivityRequestingSharedItemsWithCompletionHandler:(id /* block */)handler;
+- (void)airDropActivityDidSuccessfullyCompleteTransfer;
+- (void)airDropActivityDidSuccessfullyStartTransfer;
+
+@optional
+
+/* optional instance methods */
+- (void)nodePressedWithGUID:(id)guid groupName:(id)name recipients:(id)recipients;
+- (void)nodePressedWithRecipients:(id)recipients;
+- (void)airDropActivityDoneButtonPressed;
+- (void)airDropActivityRequestingSharedItemsWithOptions:(id)options completionHandler:(id /* block */)handler;
+- (void)airDropActivityDidFailToStartTransfer;
+- (void)airDropActivityDidReceiveInitialPeopleList;
+
+@end
+
+@protocol SFAirDropActivityViewControllerDelegate_Private <SFAirDropActivityViewControllerDelegate> // 0x1f3b72380
+
+@required
+
+/* required instance methods */
+- (void)fmf_airDropActivityRequestingSharedItemsWithCompletionHandler:(id /* block */)handler;
+
+@optional
+
+@end
+
+@protocol SFAirDropBrowserBatchDelegate <NSObject> // 0x1f3b72568
+
+@required
+
+/* required instance methods */
+- (void)browserDidUpdatePeople:(id)people;
+
+@optional
+
+@end
+
+@protocol SFAirDropViewServiceHostProtocol <NSObject> // 0x1f3b72260
+
+@required
+
+/* required instance methods */
+- (void)airDropViewServiceDidStartTransfer;
+- (void)airDropViewServiceDidFinishTransferWithSuccess:(_Bool)success;
+- (void)airDropViewServiceRequestingSharedItemsWithDataRequest:(id)request completionHandler:(id /* block */)handler;
+- (void)airDropViewServiceDidRequestDismissal;
+
+@optional
+
+@end
+
+@protocol SFAirDropViewServiceProtocol <NSObject> // 0x1f3b72638
+
+@required
+
+@optional
+
+@end
+
+@protocol SFB332UIProtocol <NSObject> // 0x1f3b71e88
+
+@required
+
+/* required instance methods */
+- (void)showChargingStatus;
+- (void)showPairConsentPrompt;
+- (void)dismissUIAnimated:(_Bool)uianimated;
+- (void)releaseHUDTransaction;
+- (void)setShouldShowWhatsNew:(_Bool)_new;
+- (void)acquireHUDTransaction;
+- (void)showPairingFailure;
+- (void)setDeviceType:(unsigned long long)type;
+- (void)showPairingStarted;
+- (void)showEnableBluetoothPill;
+- (void)dismissBTPrompt;
+- (void)showPairingSuccess;
+- (void)showSubsequentPairSuccess;
+- (void)showUnlockPrompt;
+- (void)dismissChargingStatus;
+- (void)dismissUnlockPrompt;
+- (void)updateDeviceInfoWithName:(id)name batteryLevel:(double)level batteryLevelKnown:(_Bool)known edge:(unsigned long long)edge orientation:(unsigned long long)orientation;
+
+@optional
+
+@end
+
+@protocol SFCollectionViewDelegateLayout <UICollectionViewDelegate> // 0x1f3b72508
+
+@required
+
+/* required instance methods */
+- (struct CGSize { double x0; double x1; })collectionView:(id)view layout:(id)layout preferredSizeForItemAtIndexPath:(id)path;
+
+@optional
+
+@end
+
+@protocol SFMagicHeadDelegate // 0x1f3b71dc8
+
+@required
+
+/* required instance methods */
+- (void)magicHead:(id)head requestingSubtitleTextChangeForState:(long long)state;
+- (void)magicHeadDidStartTransferForHead:(id)head;
+- (void)magicHeadDidTerminateTransferForHead:(id)head;
+- (void)magicHeadDidFinishTransferForHead:(id)head;
+
+@optional
+
+@end
+
+@protocol SFMagicHeadWheelViewDelegate // 0x1f3b72070
+
+@required
+
+/* required instance methods */
+- (void)magicHeadSelectedHeadRequestingDisabledState:(_Bool)state;
+- (void)magicHeadChangedFacingDegree:(double)degree;
+- (void)magicHeadSelectedNodeTapped:(id)tapped;
+- (void)magicHeadChangedSelectionToNode:(id)node;
+- (void)magicHeadSelectedHeadRequestingSubtitleTextChangeForState:(long long)state;
+- (void)magicHeadDidStartTransferForNode:(id)node;
+- (void)magicHeadDidTerminateTransferForNode:(id)node;
+- (void)magicHeadDidFinishTransferForNode:(id)node;
+
+@optional
+
+@end
+
+@protocol SFPersonCollectionViewCellDelegate <NSObject> // 0x1f3b725c8
+
+@required
+
+/* required instance methods */
+- (void)personCollectionViewCellDidStartTransfer:(id)transfer;
+- (void)personCollectionViewCellDidTerminateTransfer:(id)transfer;
+- (void)personCollectionViewCellDidFinishTransfer:(id)transfer;
+
+@optional
+
+@end
+
+@protocol SFWirelessSettingsControllerDelegate <NSObject> // 0x1f3b72200
+
+@required
+
+/* required instance methods */
+- (void)wirelessSettingsDidChange:(id)change;
+
+@optional
+
+@end
+
+@protocol UIActionSheetDelegate <NSObject> // 0x1f3b721a0
+
+@required
+
+@optional
+
+/* optional instance methods */
+- (void)actionSheet:(id)sheet willDismissWithButtonIndex:(long long)index;
+- (void)actionSheet:(id)sheet didDismissWithButtonIndex:(long long)index;
+- (void)actionSheetCancel:(id)cancel;
+- (void)actionSheet:(id)sheet clickedButtonAtIndex:(long long)index;
+- (void)didPresentActionSheet:(id)sheet;
+- (void)willPresentActionSheet:(id)sheet;
+
+@end
+
+@protocol UICollectionViewDataSource <NSObject> // 0x1f3b723e8
+
+@required
+
+/* required instance methods */
+- (id)collectionView:(id)view cellForItemAtIndexPath:(id)path;
+- (long long)collectionView:(id)view numberOfItemsInSection:(long long)section;
+
+@optional
+
+/* optional instance methods */
+- (id)collectionView:(id)view viewForSupplementaryElementOfKind:(id)kind atIndexPath:(id)path;
+- (id)collectionView:(id)view indexPathForIndexTitle:(id)title atIndex:(long long)index;
+- (_Bool)collectionView:(id)view canMoveItemAtIndexPath:(id)path;
+- (id)indexTitlesForCollectionView:(id)view;
+- (long long)numberOfSectionsInCollectionView:(id)view;
+- (void)collectionView:(id)view moveItemAtIndexPath:(id)path toIndexPath:(id)path;
+
+@end
+
+@protocol UICollectionViewDelegate <UIScrollViewDelegate> // 0x1f3b724a8
+
+@required
+
+@optional
+
+/* optional instance methods */
+- (void)collectionView:(id)view didEndDisplayingCell:(id)cell forItemAtIndexPath:(id)path;
+- (struct CGPoint { double x0; double x1; })collectionView:(id)view targetContentOffsetForProposedContentOffset:(struct CGPoint { double x0; double x1; })offset;
+- (void)collectionView:(id)view willPerformPreviewActionForMenuWithConfiguration:(id)configuration animator:(id)animator;
+- (void)collectionView:(id)view willEndContextMenuInteractionWithConfiguration:(id)configuration animator:(id)animator;
+- (id)collectionView:(id)view sceneActivationConfigurationForItemAtIndexPath:(id)path point:(struct CGPoint { double x0; double x1; })point;
+- (id)indexPathForPreferredFocusedViewInCollectionView:(id)view;
+- (_Bool)collectionView:(id)view shouldDeselectItemAtIndexPath:(id)path;
+- (_Bool)collectionView:(id)view canFocusItemAtIndexPath:(id)path;
+- (void)collectionView:(id)view didDeselectItemAtIndexPath:(id)path;
+- (id)collectionView:(id)view transitionLayoutForOldLayout:(id)layout newLayout:(id)layout;
+- (void)collectionView:(id)view didSelectItemAtIndexPath:(id)path;
+- (_Bool)collectionView:(id)view canPerformAction:(SEL)action forItemAtIndexPath:(id)path withSender:(id)sender;
+- (_Bool)collectionView:(id)view shouldUpdateFocusInContext:(id)context;
+- (void)collectionView:(id)view willDisplayCell:(id)cell forItemAtIndexPath:(id)path;
+- (void)collectionView:(id)view willDisplaySupplementaryView:(id)view forElementKind:(id)kind atIndexPath:(id)path;
+- (_Bool)collectionView:(id)view shouldShowMenuForItemAtIndexPath:(id)path;
+- (id)collectionView:(id)view targetIndexPathForMoveFromItemAtIndexPath:(id)path toProposedIndexPath:(id)path;
+- (void)collectionView:(id)view didUnhighlightItemAtIndexPath:(id)path;
+- (_Bool)collectionView:(id)view canEditItemAtIndexPath:(id)path;
+- (_Bool)collectionView:(id)view shouldSelectItemAtIndexPath:(id)path;
+- (void)collectionView:(id)view didBeginMultipleSelectionInteractionAtIndexPath:(id)path;
+- (void)collectionView:(id)view willDisplayContextMenuWithConfiguration:(id)configuration animator:(id)animator;
+- (_Bool)collectionView:(id)view shouldBeginMultipleSelectionInteractionAtIndexPath:(id)path;
+- (void)collectionView:(id)view didHighlightItemAtIndexPath:(id)path;
+- (void)collectionView:(id)view performAction:(SEL)action forItemAtIndexPath:(id)path withSender:(id)sender;
+- (_Bool)collectionView:(id)view shouldSpringLoadItemAtIndexPath:(id)path withContext:(id)context;
+- (id)collectionView:(id)view previewForHighlightingContextMenuWithConfiguration:(id)configuration;
+- (void)collectionView:(id)view didEndDisplayingSupplementaryView:(id)view forElementOfKind:(id)kind atIndexPath:(id)path;
+- (void)collectionView:(id)view didUpdateFocusInContext:(id)context withAnimationCoordinator:(id)coordinator;
+- (_Bool)collectionView:(id)view selectionFollowsFocusForItemAtIndexPath:(id)path;
+- (id)collectionView:(id)view targetIndexPathForMoveOfItemFromOriginalIndexPath:(id)path atCurrentIndexPath:(id)path toProposedIndexPath:(id)path;
+- (id)collectionView:(id)view contextMenuConfigurationForItemAtIndexPath:(id)path point:(struct CGPoint { double x0; double x1; })point;
+- (_Bool)collectionView:(id)view shouldHighlightItemAtIndexPath:(id)path;
+- (id)collectionView:(id)view previewForDismissingContextMenuWithConfiguration:(id)configuration;
+- (void)collectionViewDidEndMultipleSelectionInteraction:(id)interaction;
+
+@end
+
+@protocol UIScrollViewDelegate <NSObject> // 0x1f3b72448
+
+@required
+
+@optional
+
+/* optional instance methods */
+- (void)scrollViewDidEndDragging:(id)dragging willDecelerate:(_Bool)decelerate;
+- (void)scrollViewWillBeginZooming:(id)zooming withView:(id)view;
+- (void)scrollViewDidScroll:(id)scroll;
+- (_Bool)scrollViewShouldScrollToTop:(id)top;
+- (void)scrollViewWillBeginDragging:(id)dragging;
+- (void)scrollViewDidEndZooming:(id)zooming withView:(id)view atScale:(double)scale;
+- (void)scrollViewWillBeginDecelerating:(id)decelerating;
+- (void)scrollViewDidZoom:(id)zoom;
+- (void)scrollViewWillEndDragging:(id)dragging withVelocity:(struct CGPoint { double x0; double x1; })velocity targetContentOffset:(inout struct CGPoint { double x0; double x1; } *)offset;
+- (id)viewForZoomingInScrollView:(id)view;
+- (void)scrollViewDidScrollToTop:(id)top;
+- (void)scrollViewDidEndDecelerating:(id)decelerating;
+- (void)scrollViewDidChangeAdjustedContentInset:(id)inset;
+- (void)scrollViewDidEndScrollingAnimation:(id)animation;
+
+@end
+
+@protocol UIViewSpringAnimationBehaviorDescribing // 0x1f3b720d8
+
+@required
+
+/* required instance methods */
+- (struct { double x0; double x1; _Bool x2; _Bool x3; double x4; double x5; double x6; double x7; double x8; double x9; double x10; })parametersForTransitionFromState:(int)state toState:(int)state;
+
+@optional
+
+@end
+
+@protocol _UIRemoteViewControllerContaining <NSObject> // 0x1f3b722c0
+
+@required
+
+@property (readonly, nonatomic) _UIRemoteViewController *_containedRemoteViewController;
+
+/* required instance methods */
+- (id)_containedRemoteViewController;
+
+@optional
+
+@end
+
+@interface SFAdjustedImageView : UIImageView // 0x1f3b714a8
+
+/* instance methods */
+// 0x1d0253440
+- (void)updateViewForAssetType:(int)type adjustmentsURL:(id)url;
+
+@end
+
+@interface SFAirDropActiveIconView : UIImageView { // 0x1f034e868
+    /* instance variables */ // +size   offset
+    UIView *_circleMaskView; // +0x8    0x1d8
+    _Bool _masked;           // +0x1    0x1e0
+}
+
+@property (nonatomic) _Bool masked;
+
+/* class methods */
+// 0x1d026d170
++ (id)baseImage;
+
+/* instance methods */
+// 0x1d026d650
+- (void).cxx_destruct;
+// 0x1d026d400
+- (void)layoutSubviews;
+// 0x1d026d2b8
+- (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame grayscale:(_Bool)grayscale;
+// 0x1d026d5b8
+- (void)setMasked:(_Bool)masked;
+// 0x1d026d640
+- (_Bool)isMasked;
+
+@end
+
+@interface SFAirDropActivityViewController : UIViewController <UICollectionViewDataSource, SFCollectionViewDelegateLayout, SFAirDropBrowserBatchDelegate, SFPersonCollectionViewCellDelegate, SFWirelessSettingsControllerDelegate> { // 0x1f034e818
+    /* instance variables */                                                     // +size   offset
+    NSString *_sendingAppBundleID;                                               // +0x8    0x360
+    long long _attachmentCount;                                                  // +0x8    0x368
+    NSString *_sessionID;                                                        // +0x8    0x370
+    long long _sharedItemsRequestID;                                             // +0x8    0x378
+    UILabel *_titleLabel;                                                        // +0x8    0x380
+    UIButton *_reportBugButton;                                                  // +0x8    0x388
+    NSLayoutConstraint *_titleLabelTopConstraint;                                // +0x8    0x390
+    double _titleLabelTopConstraintDefaultConstant;                              // +0x8    0x398
+    SFAirDropIconView *_airDropIconView;                                         // +0x8    0x3a0
+    NSLayoutConstraint *_airDropIconLeftConstraint;                              // +0x8    0x3a8
+    UITextView *_noWifiTextView;                                                 // +0x8    0x3b0
+    NSLayoutConstraint *_noWifiRightConstraint;                                  // +0x8    0x3b8
+    SFAirDropActiveIconView *_airDropActiveIconView;                             // +0x8    0x3c0
+    NSLayoutConstraint *_airDropActiveIconLeftConstraint;                        // +0x8    0x3c8
+    UITextView *_instructionsTextView;                                           // +0x8    0x3d0
+    NSLayoutConstraint *_instructionsRightConstraint;                            // +0x8    0x3d8
+    SFAirDropActiveIconView *_airDropInactiveIconView;                           // +0x8    0x3e0
+    NSLayoutConstraint *_airDropInactiveIconLeftConstraint;                      // +0x8    0x3e8
+    UITextView *_noAWDLTextView;                                                 // +0x8    0x3f0
+    NSLayoutConstraint *_noAWDLRightConstraint;                                  // +0x8    0x3f8
+    NSLayoutConstraint *_largeTextAirdropViewYConstraint;                        // +0x8    0x400
+    NSArray *_textViewConstraints;                                               // +0x8    0x408
+    NSArray *_largeTextTextViewConstraints;                                      // +0x8    0x410
+    NSArray *_airdropViewYConstraints;                                           // +0x8    0x418
+    NSArray *_largeTextAirdropViewYConstraints;                                  // +0x8    0x420
+    UICollectionView *_collectionView;                                           // +0x8    0x428
+    UICollectionView *_detailCollectionView;                                     // +0x8    0x430
+    UIButton *_showMoreButton;                                                   // +0x8    0x438
+    _Bool _shouldExpandTextIfNeeded;                                             // +0x1    0x440
+    SFCollectionViewLayout *_collectionViewLayout;                               // +0x8    0x448
+    SFCollectionViewLayout *_detailCollectionViewLayout;                         // +0x8    0x450
+    SFAirDropBrowser *_browser;                                                  // +0x8    0x458
+    id _progressToken;                                                           // +0x8    0x460
+    NSMutableDictionary *_personToProgress;                                      // +0x8    0x468
+    NSMutableDictionary *_personToStoredTransferFinalState;                      // +0x8    0x470
+    NSMutableDictionary *_personToSharedItemsRequestID;                          // +0x8    0x478
+    NSMutableDictionary *_sharedItemsRequestIDToPreviewPhoto;                    // +0x8    0x480
+    SFWirelessSettingsController *_wirelessSettings;                             // +0x8    0x488
+    NSMutableOrderedSet *_cachedSharedItems;                                     // +0x8    0x490
+    _Bool _itemsRequested;                                                       // +0x1    0x498
+    _Bool _itemsReady;                                                           // +0x1    0x499
+    NSOperationQueue *_operationQueue;                                           // +0x8    0x4a0
+    long long _generatedPreviews;                                                // +0x8    0x4a8
+    UIVisualEffectView *_titleVibrancyView;                                      // +0x8    0x4b0
+    UIVisualEffectView *_instructionsVibrancyView;                               // +0x8    0x4b8
+    UIVisualEffectView *_iconsVibrancyView;                                      // +0x8    0x4c0
+    UIButton *_doneButton;                                                       // +0x8    0x4c8
+    UIFocusContainerGuide *_fcg;                                                 // +0x8    0x4d0
+    struct __SFOperation * _logger;                                              // +0x8    0x4d8
+    struct CGSize { double width; double height; } _minimumPreferredContentSize; // +0x10   0x4e0
+    NSArray *_people;                                                            // +0x8    0x4f0
+    NSMapTable *_realNameToFirstSeenTimestamp;                                   // +0x8    0x4f8
+    unsigned long long _peopleStartTimestamp;                                    // +0x8    0x500
+    _Bool _browserPaused;                                                        // +0x1    0x508
+    _Bool _didSelectNode;                                                        // +0x1    0x509
+    int _sharedItemsCount;                                                       // +0x4    0x50c
+    NSMutableDictionary *_sharedItemsMap;                                        // +0x8    0x510
+    _Bool _sharedItemsAvailable;                                                 // +0x1    0x518
+    _Bool _otherActivityViewPresented;                                           // +0x1    0x519
+    _Bool _darkStyleOnLegacyApp;                                                 // +0x1    0x51a
+    _Bool _multipleRows;                                                         // +0x1    0x51b
+    _Bool _manuallyManageBrowsing;                                               // +0x1    0x51c
+    NSObject<SFAirDropActivityViewControllerDelegate> *_delegate;                // +0x8    0x520
+    NSArray *_urlsBeingShared;                                                   // +0x8    0x528
+    NSArray *_photosAssetIDs;                                                    // +0x8    0x530
+    NSString *_overriddenTitleText;                                              // +0x8    0x538
+    NSString *_overriddenNoWiFIBTText;                                           // +0x8    0x540
+    NSString *_overriddenNoAWDLText;                                             // +0x8    0x548
+    NSString *_overriddenInstructionsText;                                       // +0x8    0x550
+    struct { unsigned int val[8]; } _sendingApplicationAuditToken;               // +0x20   0x558
+}
+
+@property (nonatomic) _Bool manuallyManageBrowsing;
+@property (nonatomic) struct { unsigned int x0[8]; } sendingApplicationAuditToken;
+@property (weak, nonatomic) NSObject<SFAirDropActivityViewControllerDelegate> *delegate;
+@property (readonly, nonatomic) struct CGSize { double x0; double x1; } suggestedThumbnailSize;
+@property (nonatomic) _Bool sharedItemsAvailable;
+@property (nonatomic) _Bool otherActivityViewPresented;
+@property (nonatomic) _Bool darkStyleOnLegacyApp;
+@property (nonatomic) _Bool multipleRows;
+@property (copy, nonatomic) NSArray *urlsBeingShared;
+@property (copy, nonatomic) NSArray *photosAssetIDs;
+@property (copy, nonatomic) NSString *overriddenTitleText;
+@property (copy, nonatomic) NSString *overriddenNoWiFIBTText;
+@property (copy, nonatomic) NSString *overriddenNoAWDLText;
+@property (copy, nonatomic) NSString *overriddenInstructionsText;
+@property (readonly) unsigned long long hash;
+@property (readonly) Class superclass;
+@property (readonly, copy) NSString *description;
+@property (readonly, copy) NSString *debugDescription;
+
+/* class methods */
+// 0x1d0262638
++ (_Bool)isAirDropAvailable;
+// 0x1d02626d0
++ (_Bool)airDropActivityCanPerformActivityWithItemClasses:(id)classes;
+
+/* instance methods */
+// 0x1d026b6c4
+- (id)urlsBeingShared;
+// 0x1d026b6d4
+- (void)setUrlsBeingShared:(id)shared;
+// 0x1d026b6e0
+- (id)photosAssetIDs;
+// 0x1d026b6f0
+- (void)setPhotosAssetIDs:(id)ids;
+// 0x1d02644d8
+- (id)indexPathForPreferredFocusedViewInCollectionView:(id)view;
+// 0x1d0265578
+- (void)collectionView:(id)view didDeselectItemAtIndexPath:(id)path;
+// 0x1d0264604
+- (void)collectionView:(id)view didSelectItemAtIndexPath:(id)path;
+// 0x1d0262f20
+- (id)preferredFocusEnvironments;
+// 0x1d0266154
+- (void)showMore:(id)more;
+// 0x1d025d068
+- (void)invalidate;
+// 0x1d0264188
+- (id)collectionView:(id)view cellForItemAtIndexPath:(id)path;
+// 0x1d02645f4
+- (_Bool)collectionView:(id)view shouldSelectItemAtIndexPath:(id)path;
+// 0x1d025d240
+- (void)startBrowsing;
+// 0x1d0264170
+- (long long)collectionView:(id)view numberOfItemsInSection:(long long)section;
+// 0x1d026af10
+- (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })collectionView:(id)view layout:(id)layout insetForSectionAtIndex:(long long)index;
+// 0x1d0262048
+- (void)touchesMoved:(id)moved withEvent:(id)event;
+// 0x1d025d8d0
+- (void)willEnterForeground:(id)foreground;
+// 0x1d025dde8
+- (void)viewDidLoad;
+// 0x1d026204c
+- (void)touchesEnded:(id)ended withEvent:(id)event;
+// 0x1d0263488
+- (void)updatePreferredContentSize;
+// 0x1d026b630
+- (id)delegate;
+// 0x1d025d914
+- (void)viewWillAppear:(_Bool)appear;
+// 0x1d026b008
+- (void)handleOperationCallback:(struct __SFOperation *)callback event:(long long)event withResults:(id)results;
+// 0x1d026b78c
+- (void).cxx_destruct;
+// 0x1d025ddac
+- (id)titleText;
+// 0x1d025d3b0
+- (void)stopBrowsing;
+// 0x1d025db5c
+- (void)viewDidDisappear:(_Bool)disappear;
+// 0x1d02624b8
+- (void)traitCollectionDidChange:(id)change;
+// 0x1d025d88c
+- (void)didEnterBackground:(id)background;
+// 0x1d0265ff4
+- (void)wirelessSettingsDidChange:(id)change;
+// 0x1d0262e68
+- (_Bool)isBluetoothEnabled;
+// 0x1d0262044
+- (void)touchesBegan:(id)began withEvent:(id)event;
+// 0x1d026b650
+- (void)setDelegate:(id)delegate;
+// 0x1d025cd14
+- (id)initWithNibName:(id)name bundle:(id)bundle;
+// 0x1d0262e14
+- (_Bool)isWifiEnabled;
+// 0x1d025d01c
+- (void)dealloc;
+// 0x1d025ec74
+- (void)viewDidLayoutSubviews;
+// 0x1d02655c0
+- (struct CGSize { double x0; double x1; })collectionView:(id)view layout:(id)layout preferredSizeForItemAtIndexPath:(id)path;
+// 0x1d02662a0
+- (void)browserDidUpdatePeople:(id)people;
+// 0x1d02634bc
+- (void)_updateFontSizes;
+// 0x1d0263b18
+- (struct CGSize { double x0; double x1; })calculatePreferredContentSize;
+// 0x1d026af0c
+- (void)doneButtonAction:(id)action;
+// 0x1d02659e0
+- (void)subscribedProgress:(id)progress forPersonWithRealName:(id)name;
+// 0x1d026b76c
+- (_Bool)manuallyManageBrowsing;
+// 0x1d026b1c8
+- (void)_startTelemetry;
+// 0x1d02656a0
+- (void)subscribeToProgresses;
+// 0x1d0265868
+- (void)unsubscribeToProgresses;
+// 0x1d026b224
+- (void)_stopTelemetry;
+// 0x1d0262d78
+- (_Bool)isDebugMode;
+// 0x1d026347c
+- (void)updateContentAreaAnimated:(_Bool)animated;
+// 0x1d025dc54
+- (id)wifiBtHelpTextLocalizedStringKey;
+// 0x1d0262ebc
+- (void)enableAirDropRequiredFeatures;
+// 0x1d025dc94
+- (id)noWiFiBTText;
+// 0x1d0262050
+- (id)attributedStringWithTitle:(id)title content:(id)content;
+// 0x1d025dd00
+- (id)noAWDLText;
+// 0x1d025dd70
+- (id)instructionsText;
+// 0x1d025f5c8
+- (void)_createiOSLayoutConstraints;
+// 0x1d025f0d0
+- (void)_updateExclusionPathsForTextViews;
+// 0x1d0263968
+- (id)_fontWithStyle:(id)style maxSizeCategory:(id)category traits:(unsigned int)traits;
+// 0x1d0262dc4
+- (_Bool)isTetheredModeEnabled;
+// 0x1d02655cc
+- (struct CGSize { double x0; double x1; })_cachedPreferredItemSize;
+// 0x1d026b694
+- (void)setDarkStyleOnLegacyApp:(_Bool)app;
+// 0x1d0266cec
+- (void)startTransferForPeople:(id)people;
+// 0x1d026aa8c
+- (void)generateSpecialPreviewPhotoForRequestID:(long long)id;
+// 0x1d0266cd0
+- (void)setNeedsRequestingSharedItems;
+// 0x1d0265bf4
+- (void)unpublishedProgressForPersonWithRealName:(id)name;
+// 0x1d026b23c
+- (void)_collectTelemetryForPeople:(id)people;
+// 0x1d0266174
+- (id)indexSetToIndexPaths:(id)paths inSection:(long long)section;
+// 0x1d026b428
+- (void)_emitTelemetryForPerson:(id)person;
+// 0x1d0267534
+- (_Bool)isValidPayload:(id)payload toPerson:(id)person invalidMessage:(id *)message;
+// 0x1d0266924
+- (id)cellForPerson:(id)person;
+// 0x1d0268cdc
+- (_Bool)createURLPayloadForData:(id)data ofType:(id)type withAttachmentName:(id)name description:(id)description previewImage:(id)image itemIndex:(int)index completion:(id /* block */)completion;
+// 0x1d0269304
+- (_Bool)addString:(id)string withAttachmentName:(id)name description:(id)description previewImage:(id)image itemIndex:(int)index;
+// 0x1d02685f4
+- (_Bool)addImage:(id)image withAttachmentName:(id)name description:(id)description previewImage:(id)image itemIndex:(int)index;
+// 0x1d026958c
+- (_Bool)addAttributedString:(id)string withAttachmentName:(id)name description:(id)description previewImage:(id)image itemIndex:(int)index;
+// 0x1d0268000
+- (_Bool)addURL:(id)url withAttachmentName:(id)name description:(id)description previewImage:(id)image itemIndex:(int)index;
+// 0x1d0268a78
+- (_Bool)addData:(id)data ofType:(id)type withAttachmentName:(id)name description:(id)description previewImage:(id)image itemIndex:(int)index;
+// 0x1d026a0a8
+- (void)handleOtherItemProvider:(id)provider withDataType:(id)type attachmentName:(id)name description:(id)description previewImage:(id)image;
+// 0x1d026a8b8
+- (_Bool)addItemProvider:(id)provider withDataType:(id)type attachmentName:(id)name description:(id)description previewImage:(id)image;
+// 0x1d0265ee4
+- (void)personCollectionViewCellDidStartTransfer:(id)transfer;
+// 0x1d0265e88
+- (void)personCollectionViewCellDidTerminateTransfer:(id)transfer;
+// 0x1d0265f64
+- (void)personCollectionViewCellDidFinishTransfer:(id)transfer;
+// 0x1d025d614
+- (void)_setIsLoadingActivityItemProviders:(_Bool)providers;
+// 0x1d0260ccc
+- (void)_createtvOSLayoutConstraints;
+// 0x1d0262c88
+- (_Bool)enableModernShareSheeet;
+// 0x1d0262f04
+- (void)setOtherActivityViewPresented:(_Bool)presented;
+// 0x1d0262fa8
+- (void)updateShowMoreButtonForShowPeople:(_Bool)people inactive:(_Bool)inactive active:(_Bool)active static:(_Bool)_static;
+// 0x1d0263d28
+- (void)setSendingApplicationAuditToken:(struct { unsigned int x0[8]; })token;
+// 0x1d0263f68
+- (struct CGSize { double x0; double x1; })suggestedThumbnailSize;
+// 0x1d0266a7c
+- (void)setSharedItemsAvailable:(_Bool)available;
+// 0x1d026987c
+- (void)handleLivePhotoItemProvider:(id)provider withAttachmentName:(id)name description:(id)description previewImage:(id)image itemIndex:(int)index;
+// 0x1d0269e08
+- (void)handleImageItemProvider:(id)provider withAttachmentName:(id)name description:(id)description previewImage:(id)image itemIndex:(int)index;
+// 0x1d026aa70
+- (_Bool)addItemProvider:(id)provider withAttachmentName:(id)name description:(id)description previewImage:(id)image;
+// 0x1d026b094
+- (void)cleanupWithSelectedActivityType:(id)type;
+// 0x1d026b618
+- (struct { unsigned int x0[8]; })sendingApplicationAuditToken;
+// 0x1d026b664
+- (_Bool)sharedItemsAvailable;
+// 0x1d026b674
+- (_Bool)otherActivityViewPresented;
+// 0x1d026b684
+- (_Bool)darkStyleOnLegacyApp;
+// 0x1d026b6a4
+- (_Bool)multipleRows;
+// 0x1d026b6b4
+- (void)setMultipleRows:(_Bool)rows;
+// 0x1d026b6fc
+- (id)overriddenTitleText;
+// 0x1d026b70c
+- (void)setOverriddenTitleText:(id)text;
+// 0x1d026b718
+- (id)overriddenNoWiFIBTText;
+// 0x1d026b728
+- (void)setOverriddenNoWiFIBTText:(id)fibttext;
+// 0x1d026b734
+- (id)overriddenNoAWDLText;
+// 0x1d026b744
+- (void)setOverriddenNoAWDLText:(id)awdltext;
+// 0x1d026b750
+- (id)overriddenInstructionsText;
+// 0x1d026b760
+- (void)setOverriddenInstructionsText:(id)text;
+// 0x1d026b77c
+- (void)setManuallyManageBrowsing:(_Bool)browsing;
+
+@end
+
+@interface SFAirDropDiscoveryController : NSObject <UIActionSheetDelegate, SFWirelessSettingsControllerDelegate> { // 0x1f3b71700
+    /* instance variables */                           // +size   offset
+    id _delegate;                                      // +0x8    0x8
+    _Bool _isVisible;                                  // +0x1    0x10
+    _Bool _isLegacyDevice;                             // +0x1    0x11
+    _Bool _isLegacyModeEnabled;                        // +0x1    0x12
+    _Bool _isLegacyModeSettable;                       // +0x1    0x13
+    struct __SFOperation * _controller;                // +0x8    0x18
+    id _alertControllerDelegate;                       // +0x8    0x20
+    UIAlertController *_alertController;               // +0x8    0x28
+    SFWirelessSettingsController *_settingsController; // +0x8    0x30
+    long long _discoverableMode;                       // +0x8    0x38
+}
+
+@property (readonly) _Bool visible;
+@property long long discoverableMode;
+@property (readonly) _Bool legacyDevice;
+@property _Bool legacyModeEnabled;
+@property (readonly) _Bool legacyModeSettable;
+@property (weak) id <SFAirDropDiscoveryControllerDelegate> delegate;
+@property (weak) id <SFAirDropDiscoveryAlertControllerDelegate> alertControllerDelegate;
+@property (readonly) unsigned long long hash;
+@property (readonly) Class superclass;
+@property (readonly, copy) NSString *description;
+@property (readonly, copy) NSString *debugDescription;
+
+/* instance methods */
+// 0x1d025b278
+- (void)invalidate;
+// 0x1d025ace8
+- (id)init;
+// 0x1d025bd9c
+- (id)delegate;
+// 0x1d025b16c
+- (_Bool)isVisible;
+// 0x1d025bdd8
+- (void)setAlertControllerDelegate:(id)delegate;
+// 0x1d025ae14
+- (void)handleOperationCallback:(struct __SFOperation *)callback event:(long long)event withResults:(id)results;
+// 0x1d025bde4
+- (void).cxx_destruct;
+// 0x1d025bdc0
+- (id)alertControllerDelegate;
+// 0x1d025b2cc
+- (void)wirelessSettingsDidChange:(id)change;
+// 0x1d025bdb4
+- (void)setDelegate:(id)delegate;
+// 0x1d025b22c
+- (void)dealloc;
+// 0x1d025bc8c
+- (long long)discoverableMode;
+// 0x1d025bb70
+- (void)setDiscoverableMode:(long long)mode;
+// 0x1d025bc94
+- (long long)operationDiscoverableModeToInteger:(id)integer;
+// 0x1d025b2d8
+- (void)updateAlertControllerTitle;
+// 0x1d025bd50
+- (id)discoverableModeToString:(long long)string;
+// 0x1d025b174
+- (_Bool)isLegacyDevice;
+// 0x1d025b17c
+- (_Bool)isLegacyModeEnabled;
+// 0x1d025b184
+- (void)setLegacyModeEnabled:(_Bool)enabled;
+// 0x1d025b224
+- (_Bool)isLegacyModeSettable;
+// 0x1d025b448
+- (id)discoverableModeAlertController;
+
+@end
+
+@interface SFAirDropIconView : UIControl { // 0x1f034e7c8
+    /* instance variables */ // +size   offset
+    UIImageView *_imageView; // +0x8    0x1a8
+}
+
+/* instance methods */
+// 0x1d02593dc
+- (void)setHighlighted:(_Bool)highlighted;
+// 0x1d0259444
+- (void).cxx_destruct;
+// 0x1d0259008
+- (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
+// 0x1d0259378
+- (void)layoutSubviews;
+// 0x1d02591ec
+- (void)loadImageIfNeeded;
+
+@end
+
+@interface SFAirDropInstructionsViewController : UIViewController <SFCollectionViewDelegateLayout> { // 0x1f3b71b10
+    /* instance variables */                                                     // +size   offset
+    SFCollectionViewLayout *_collectionViewLayout;                               // +0x8    0x360
+    struct CGSize { double width; double height; } _minimumPreferredContentSize; // +0x10   0x368
+    UITextView *_instructionsTextView;                                           // +0x8    0x378
+    SFAirDropActiveIconView *_airDropActiveIconView;                             // +0x8    0x380
+}
+
+@property (readonly, nonatomic) UITextView *instructionsTextView;
+@property (readonly, nonatomic) SFAirDropActiveIconView *airDropActiveIconView;
+@property (readonly) unsigned long long hash;
+@property (readonly) Class superclass;
+@property (readonly, copy) NSString *description;
+@property (readonly, copy) NSString *debugDescription;
+
+/* instance methods */
+// 0x1d027ce8c
+- (void)viewDidLoad;
+// 0x1d027da44
+- (void)updatePreferredContentSize;
+// 0x1d027e420
+- (void).cxx_destruct;
+// 0x1d027db30
+- (void)traitCollectionDidChange:(id)change;
+// 0x1d027d278
+- (void)viewDidLayoutSubviews;
+// 0x1d027e320
+- (struct CGSize { double x0; double x1; })collectionView:(id)view layout:(id)layout preferredSizeForItemAtIndexPath:(id)path;
+// 0x1d027dc90
+- (void)_updateFontSizes;
+// 0x1d027deec
+- (id)attributedStringWithTitle:(id)title content:(id)content;
+// 0x1d027dd3c
+- (id)_fontWithStyle:(id)style maxSizeCategory:(id)category traits:(unsigned int)traits;
+// 0x1d027e32c
+- (struct CGSize { double x0; double x1; })_cachedPreferredItemSize;
+// 0x1d027ce74
+- (id)_airDropText;
+// 0x1d027d4f0
+- (void)_layoutiOSSubviews;
+// 0x1d027d2d8
+- (double)_titleLabelHeight;
+// 0x1d027ce68
+- (id)_instructionsText;
+// 0x1d027ce80
+- (id)_instructionsBaseFormatString;
+// 0x1d027e400
+- (id)instructionsTextView;
+// 0x1d027e410
+- (id)airDropActiveIconView;
+
+@end
+
+@interface SFAirDropMagicHeadViewController : UIViewController <SFMagicHeadWheelViewDelegate> { // 0x1f034e728
+    /* instance variables */                                       // +size   offset
+    _Bool _magicHead;                                              // +0x1    0x360
+    _Bool _enabled;                                                // +0x1    0x361
+    _Bool _viewVisible;                                            // +0x1    0x362
+    _Bool _motionUpdatesStarted;                                   // +0x1    0x363
+    NSObject<SFAirDropMagicHeadViewControllerDelegate> *_delegate; // +0x8    0x368
+    unsigned long long _numberOfDots;                              // +0x8    0x370
+    double _dotsRadius;                                            // +0x8    0x378
+    UILabel *_nameLabel;                                           // +0x8    0x380
+    UILabel *_nameLabel2;                                          // +0x8    0x388
+    UILabel *_secondLabel;                                         // +0x8    0x390
+    CMMotionManager *_motionManager;                               // +0x8    0x398
+    double _initialAngleDegrees;                                   // +0x8    0x3a0
+    long long _currentOrientation;                                 // +0x8    0x3a8
+    SFMagicHeadWheelView *_wheelView;                              // +0x8    0x3b0
+}
+
+@property (retain, nonatomic) UILabel *nameLabel;
+@property (retain, nonatomic) UILabel *nameLabel2;
+@property (retain, nonatomic) UILabel *secondLabel;
+@property (nonatomic) _Bool viewVisible;
+@property (nonatomic) _Bool motionUpdatesStarted;
+@property (retain, nonatomic) CMMotionManager *motionManager;
+@property (nonatomic) double initialAngleDegrees;
+@property (nonatomic) long long currentOrientation;
+@property (retain, nonatomic) SFMagicHeadWheelView *wheelView;
+@property (weak) NSObject<SFAirDropMagicHeadViewControllerDelegate> *delegate;
+@property (nonatomic) unsigned long long numberOfDots;
+@property (nonatomic) double dotsRadius;
+@property (nonatomic) _Bool magicHead;
+@property (readonly, nonatomic) _Bool shouldBeHidden;
+@property (nonatomic) _Bool enabled;
+
+/* instance methods */
+// 0x1d024e224
+- (void)update;
+// 0x1d024e280
+- (void)start;
+// 0x1d0251f24
+- (long long)currentOrientation;
+// 0x1d024e52c
+- (void)setEnabled:(_Bool)enabled;
+// 0x1d024e584
+- (void)viewDidLoad;
+// 0x1d0251d90
+- (id)delegate;
+// 0x1d0251e24
+- (_Bool)enabled;
+// 0x1d0251e44
+- (void)setNameLabel:(id)label;
+// 0x1d0251dd4
+- (void)setNumberOfDots:(unsigned long long)dots;
+// 0x1d0251df4
+- (void)setDotsRadius:(double)radius;
+// 0x1d0251e14
+- (void)setMagicHead:(_Bool)head;
+// 0x1d024f84c
+- (void)viewWillAppear:(_Bool)appear;
+// 0x1d0251eb0
+- (void)setViewVisible:(_Bool)visible;
+// 0x1d0251f68
+- (void).cxx_destruct;
+// 0x1d0251e34
+- (id)nameLabel;
+// 0x1d0251f44
+- (id)wheelView;
+// 0x1d0251e8c
+- (void)setSecondLabel:(id)label;
+// 0x1d0251e7c
+- (id)secondLabel;
+// 0x1d024e474
+- (void)stop;
+// 0x1d024f8fc
+- (void)viewDidDisappear:(_Bool)disappear;
+// 0x1d0250054
+- (void)updateLabels;
+// 0x1d0251db0
+- (void)setDelegate:(id)delegate;
+// 0x1d024e034
+- (id)initWithNibName:(id)name bundle:(id)bundle;
+// 0x1d024e190
+- (void)dealloc;
+// 0x1d024fa70
+- (void)viewDidLayoutSubviews;
+// 0x1d0251ea0
+- (_Bool)viewVisible;
+// 0x1d0251ee0
+- (id)motionManager;
+// 0x1d0251f54
+- (void)setWheelView:(id)view;
+// 0x1d0251f34
+- (void)setCurrentOrientation:(long long)orientation;
+// 0x1d024e554
+- (_Bool)shouldBeHidden;
+// 0x1d0251ef0
+- (void)setMotionManager:(id)manager;
+// 0x1d0251e04
+- (_Bool)isMagicHead;
+// 0x1d02510e8
+- (void)magicHeadSelectedHeadRequestingDisabledState:(_Bool)state;
+// 0x1d0250e10
+- (void)magicHeadChangedFacingDegree:(double)degree;
+// 0x1d0251dc4
+- (unsigned long long)numberOfDots;
+// 0x1d0251de4
+- (double)dotsRadius;
+// 0x1d0250fc8
+- (void)magicHeadSelectedNodeTapped:(id)tapped;
+// 0x1d0250edc
+- (void)magicHeadChangedSelectionToNode:(id)node;
+// 0x1d02513f4
+- (void)magicHeadSelectedHeadRequestingSubtitleTextChangeForState:(long long)state;
+// 0x1d0251a2c
+- (void)magicHeadDidStartTransferForNode:(id)node;
+// 0x1d0251ab8
+- (void)magicHeadDidTerminateTransferForNode:(id)node;
+// 0x1d0251b44
+- (void)magicHeadDidFinishTransferForNode:(id)node;
+// 0x1d0251ec0
+- (_Bool)motionUpdatesStarted;
+// 0x1d0251ed0
+- (void)setMotionUpdatesStarted:(_Bool)started;
+// 0x1d0251bd0
+- (void)handleDeviceMotion:(id)motion;
+// 0x1d0251e68
+- (void)setNameLabel2:(id)label2;
+// 0x1d024f6bc
+- (void)resetSecondLabel;
+// 0x1d024f9ac
+- (void)calculatePreferredSize;
+// 0x1d0250c80
+- (void)subscribedProgress:(id)progress forPersonWithRealName:(id)name;
+// 0x1d0251e58
+- (id)nameLabel2;
+// 0x1d0250a40
+- (id)headForRealName:(id)name;
+// 0x1d0251230
+- (void)setSecondLabelText:(id)text withTextColor:(id)color animated:(_Bool)animated completion:(id /* block */)completion;
+// 0x1d024fac0
+- (void)updateNodes:(id)nodes withPersonToProgress:(id)progress;
+// 0x1d0250d14
+- (void)resetTransferStateWithRealName:(id)name;
+// 0x1d0250d68
+- (void)userSelectedWithRealName:(id)name;
+// 0x1d0250dbc
+- (void)transferCancelledToPerson:(id)person;
+// 0x1d0251f04
+- (double)initialAngleDegrees;
+// 0x1d0251f14
+- (void)setInitialAngleDegrees:(double)degrees;
+
+@end
+
+@interface SFAirDropPayload : NSObject { // 0x1f3b71430
+    /* instance variables */       // +size   offset
+    _Bool _wasString;              // +0x1    0x8
+    NSURL *_URL;                   // +0x8    0x10
+    NSData *_data;                 // +0x8    0x18
+    NSString *_type;               // +0x8    0x20
+    UIImage *_previewImage;        // +0x8    0x28
+    NSString *_payloadDescription; // +0x8    0x30
+    long long _identifer;          // +0x8    0x38
+}
+
+@property (copy, nonatomic) NSURL *URL;
+@property (retain, nonatomic) NSData *data;
+@property (copy, nonatomic) NSString *type;
+@property (retain, nonatomic) UIImage *previewImage;
+@property (copy, nonatomic) NSString *payloadDescription;
+@property (nonatomic) long long identifer;
+@property (nonatomic) _Bool wasString;
+
+/* class methods */
+// 0x1d0252d00
++ (id)newPayloadWithData:(id)data ofType:(id)type description:(id)description previewImage:(id)image identifier:(long long)identifier;
+// 0x1d0252e00
++ (id)newPayloadWithURL:(id)url description:(id)description previewImage:(id)image identifier:(long long)identifier;
+
+/* instance methods */
+// 0x1d0252b40
+- (_Bool)isEqual:(id)equal;
+// 0x1d0252ed4
+- (void)setType:(id)type;
+// 0x1d0252ea0
+- (id)URL;
+// 0x1d0252f04
+- (long long)identifer;
+// 0x1d0252eac
+- (void)setURL:(id)url;
+// 0x1d0252eb4
+- (id)data;
+// 0x1d0252ee4
+- (void)setPreviewImage:(id)image;
+// 0x1d0252abc
+- (unsigned long long)hash;
+// 0x1d0252ec8
+- (id)type;
+// 0x1d0252f14
+- (void).cxx_destruct;
+// 0x1d0252ef0
+- (id)payloadDescription;
+// 0x1d0252f0c
+- (void)setIdentifer:(long long)identifer;
+// 0x1d0252edc
+- (id)previewImage;
+// 0x1d0252a38
+- (id)description;
+// 0x1d0252ebc
+- (void)setData:(id)data;
+// 0x1d0252efc
+- (void)setPayloadDescription:(id)description;
+// 0x1d0252e90
+- (_Bool)wasString;
+// 0x1d0252e98
+- (void)setWasString:(_Bool)string;
+
+@end
+
+@interface SFAirDropViewController : UIViewController <SFAirDropViewServiceHostProtocol, _UIRemoteViewControllerContaining> { // 0x1f3b71750
+    /* instance variables */                              // +size   offset
+    _SFAirDropRemoteViewController *_childViewController; // +0x8    0x360
+    id _extensionRequest;                                 // +0x8    0x368
+    id <SFAirDropViewControllerDelegate> _delegate;       // +0x8    0x370
+    NSExtension *_extension;                              // +0x8    0x378
+}
+
+@property (retain, nonatomic) NSExtension *extension;
+@property (weak, nonatomic) id <SFAirDropViewControllerDelegate> delegate;
+@property (readonly) unsigned long long hash;
+@property (readonly) Class superclass;
+@property (readonly, copy) NSString *description;
+@property (readonly, copy) NSString *debugDescription;
+@property (readonly, nonatomic) _UIRemoteViewController *_containedRemoteViewController;
+
+/* instance methods */
+// 0x1d025cc9c
+- (void)setExtension:(id)extension;
+// 0x1d025c474
+- (void)viewDidLoad;
+// 0x1d025cc58
+- (id)delegate;
+// 0x1d025ccb0
+- (void).cxx_destruct;
+// 0x1d025cc8c
+- (id)extension;
+// 0x1d025cbb4
+- (void)_presentationControllerDidDismiss:(id)dismiss;
+// 0x1d025cc78
+- (void)setDelegate:(id)delegate;
+// 0x1d025c4bc
+- (void)_setChildViewController:(id)controller;
+// 0x1d025beb4
+- (id)initWithNoContentView:(_Bool)view;
+// 0x1d025c40c
+- (void)dealloc;
+// 0x1d025cba4
+- (id)_containedRemoteViewController;
+// 0x1d025c4a8
+- (void)_setExtensionRequest:(id)request;
+// 0x1d025ca78
+- (void)airDropViewServiceDidStartTransfer;
+// 0x1d025cac0
+- (void)airDropViewServiceDidFinishTransferWithSuccess:(_Bool)success;
+// 0x1d025cb18
+- (void)airDropViewServiceRequestingSharedItemsWithDataRequest:(id)request completionHandler:(id /* block */)handler;
+// 0x1d025c974
+- (void)airDropViewServiceDidRequestDismissal;
+
+@end
+
+@interface SFAppContent : NSObject { // 0x1f3b71390
+    /* instance variables */                     // +size   offset
+    AMSBag *_amsBag;                             // +0x8    0x8
+    struct CGImage * * _appIcon;                 // +0x8    0x10
+    LSApplicationProxy *_appProxy;               // +0x8    0x18
+    NSString *_appName;                          // +0x8    0x20
+    NSDictionary *_amsArtworkDict;               // +0x8    0x28
+    NSString *_amsLaunchURL;                     // +0x8    0x30
+    NSError *_amsResultsError;                   // +0x8    0x38
+    int _amsResultsState;                        // +0x4    0x40
+    NSMutableArray *_infoFetchRequests;          // +0x8    0x48
+    SFLaunchRequest *_launchRequest;             // +0x8    0x50
+    NSArray *_adamIDs;                           // +0x8    0x58
+    NSURL *_amsURLOverride;                      // +0x8    0x60
+    NSObject<OS_dispatch_queue> *_dispatchQueue; // +0x8    0x68
+}
+
+@property (retain, nonatomic) NSArray *adamIDs;
+@property (retain, nonatomic) NSURL *amsURLOverride;
+@property (retain, nonatomic) NSObject<OS_dispatch_queue> *dispatchQueue;
+@property (readonly, nonatomic) _Bool installed;
+
+/* instance methods */
+// 0x1d024bc68
+- (_Bool)installed;
+// 0x1d024da74
+- (id)_launchOptions;
+// 0x1d024da80
+- (id)adamIDs;
+// 0x1d024daa8
+- (id)dispatchQueue;
+// 0x1d024dabc
+- (void).cxx_destruct;
+// 0x1d024dab0
+- (void)setDispatchQueue:(id)queue;
+// 0x1d024bcb8
+- (void)_amsRun;
+// 0x1d024da88
+- (void)setAdamIDs:(id)ids;
+// 0x1d024bd6c
+- (void)_amsFetchResults;
+// 0x1d024c438
+- (void)_amsFetchArtworkIfNeeded;
+// 0x1d024cd94
+- (void)_amsLaunchIfNeeded;
+// 0x1d024d008
+- (id)_amsAppNameFromResult:(id)result;
+// 0x1d024d064
+- (id)_amsArtworkDictionaryFromResult:(id)result;
+// 0x1d024d150
+- (id)_amsLaunchURLFromResult:(id)result;
+// 0x1d024c028
+- (void)_amsFetchAppResultsWithCompletion:(id /* block */)completion;
+// 0x1d024c8b8
+- (void)_amsFetchArtworkWithRequest:(id)request;
+// 0x1d024d0c0
+- (id)_amsFirstResponseDataItemFromResult:(id)result;
+// 0x1d024d25c
+- (void)_fetchNameAndIconWithSize:(struct CGSize { double x0; double x1; })size completion:(id /* block */)completion;
+// 0x1d024d768
+- (void)_launchWithCompletion:(id /* block */)completion;
+// 0x1d024b9a0
+- (id)initWithAdamIDs:(id)ids;
+// 0x1d024d1ac
+- (void)fetchNameAndIconWithSize:(struct CGSize { double x0; double x1; })size completion:(id /* block */)completion;
+// 0x1d024d6d0
+- (void)launchWithCompletion:(id /* block */)completion;
+// 0x1d024da94
+- (id)amsURLOverride;
+// 0x1d024da9c
+- (void)setAmsURLOverride:(id)urloverride;
+
+@end
+
+@interface SFB332SetupObserver : SFXPCClient { // 0x1f3b712a0
+    /* instance variables */         // +size   offset
+    id <SFB332UIProtocol> _delegate; // +0x8    0x20
+}
+
+@property (weak, nonatomic) id <SFB332UIProtocol> delegate;
+
+/* instance methods */
+// 0x1d0249e20
+- (_Bool)shouldEscapeXpcTryCatch;
+// 0x1d0249cbc
+- (void)invalidate;
+// 0x1d0249cf0
+- (id)exportedInterface;
+// 0x1d0249c88
+- (void)activate;
+// 0x1d024a004
+- (void)showChargingStatus;
+// 0x1d024a414
+- (id)delegate;
+// 0x1d024a0c4
+- (void)showPairConsentPrompt;
+// 0x1d024a294
+- (void)dismissUIAnimated:(_Bool)uianimated;
+// 0x1d024a448
+- (void).cxx_destruct;
+// 0x1d024a184
+- (void)releaseHUDTransaction;
+// 0x1d024a2dc
+- (void)enableBluetoothTapped;
+// 0x1d024a204
+- (void)setShouldShowWhatsNew:(_Bool)_new;
+// 0x1d024a1c4
+- (void)acquireHUDTransaction;
+// 0x1d0249f84
+- (void)showPairingFailure;
+// 0x1d0249c7c
+- (id)machServiceName;
+// 0x1d024a24c
+- (void)setDeviceType:(unsigned long long)type;
+// 0x1d0249ec4
+- (void)showPairingStarted;
+// 0x1d0249f04
+- (void)showEnableBluetoothPill;
+// 0x1d0249e04
+- (id)remoteObjectInterface;
+// 0x1d024a144
+- (void)dismissBTPrompt;
+// 0x1d024a434
+- (void)setDelegate:(id)delegate;
+// 0x1d0249f44
+- (void)showPairingSuccess;
+// 0x1d0249fc4
+- (void)showSubsequentPairSuccess;
+// 0x1d024a084
+- (void)showUnlockPrompt;
+// 0x1d024a378
+- (void)pairTapped;
+// 0x1d024a044
+- (void)dismissChargingStatus;
+// 0x1d024a104
+- (void)dismissUnlockPrompt;
+// 0x1d0249e28
+- (void)updateDeviceInfoWithName:(id)name batteryLevel:(double)level batteryLevelKnown:(_Bool)known edge:(unsigned long long)edge orientation:(unsigned long long)orientation;
+
+@end
+
+@interface SFCAPackageView : UIView <CAStateControllerDelegate> { // 0x1f3b716b0
+    /* instance variables */             // +size   offset
+    float _duration;                     // +0x4    0x170
+    CAStateController *_stateController; // +0x8    0x178
+    NSMutableArray *_completionHandlers; // +0x8    0x180
+}
+
+@property (retain) CAStateController *stateController;
+@property (readonly) NSMutableArray *completionHandlers;
+@property (readonly) _Bool initialState;
+@property (readonly, copy) NSString *stateName;
+@property (readonly) CALayer *packageRootLayer;
+@property (readonly) float duration;
+
+/* class methods */
+// 0x1d0259fbc
++ (id)keyPathsForValuesAffectingPackageRootLayer;
+
+/* instance methods */
+// 0x1d025a530
+- (id)stateName;
+// 0x1d025a02c
+- (unsigned long long)statesCount;
+// 0x1d025ac44
+- (id)completionHandlers;
+// 0x1d025ac54
+- (void).cxx_destruct;
+// 0x1d025ac28
+- (id)stateController;
+// 0x1d025aa0c
+- (void)stateController:(id)controller transitionDidStop:(id)stop completed:(_Bool)completed;
+// 0x1d025ac38
+- (void)setStateController:(id)controller;
+// 0x1d0259b94
+- (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
+// 0x1d025ac14
+- (float)duration;
+// 0x1d0259dc0
+- (void)traitCollectionDidChange:(id)change;
+// 0x1d0259be4
+- (id)initWithCoder:(id)coder;
+// 0x1d025a5dc
+- (void)setStateName:(id)name;
+// 0x1d025a1e4
+- (void)setInitialState;
+// 0x1d025a69c
+- (void)animateToStateName:(id)name completionHandler:(id /* block */)handler;
+// 0x1d0259c34
+- (void)_stcaPackageViewCommonInit;
+// 0x1d0259cd4
+- (id)_newStateControllerWithSuperlayer:(id)superlayer;
+// 0x1d0259e8c
+- (void)_changeAppearance;
+// 0x1d0259fd8
+- (id)packageRootLayer;
+// 0x1d025a0a0
+- (_Bool)isInitialState;
+// 0x1d025a954
+- (id)_getStateWithName:(id)name;
+// 0x1d025a254
+- (void)animateToInitialStateWithCompletionHandler:(id /* block */)handler;
+
+@end
+
+@interface SFCircleProgressLayer : CALayer { // 0x1f3b71570
+    /* instance variables */           // +size   offset
+    double _progressLineWidth;         // +0x8    0x20
+    double _oneFullRotation;           // +0x8    0x28
+    _Bool _showProgressTray;           // +0x1    0x30
+    long long _progressStartPoint;     // +0x8    0x38
+    UIColor *_progressColor;           // +0x8    0x40
+    UIColor *_progressBackgroundColor; // +0x8    0x48
+}
+
+@property (nonatomic) long long progressStartPoint;
+@property (retain, nonatomic) UIColor *progressColor;
+@property (retain, nonatomic) UIColor *progressBackgroundColor;
+@property (nonatomic) double progressLineWidth;
+@property (nonatomic) _Bool showProgressTray;
+@property (nonatomic) double progress;
+
+/* class methods */
+// 0x1d0256c08
++ (_Bool)needsDisplayForKey:(id)key;
+
+/* instance methods */
+// 0x1d0256c88
+- (void)drawInContext:(struct CGContext *)context;
+// 0x1d02568bc
+- (id)init;
+// 0x1d0256f30
+- (void).cxx_destruct;
+// 0x1d0256ea8
+- (id)progressColor;
+// 0x1d0256f10
+- (_Bool)showProgressTray;
+// 0x1d0256eb8
+- (void)setProgressColor:(id)color;
+// 0x1d0256ef0
+- (double)progressLineWidth;
+// 0x1d0256a00
+- (id)initWithLayer:(id)layer;
+// 0x1d0256e88
+- (long long)progressStartPoint;
+// 0x1d0256e98
+- (void)setProgressStartPoint:(long long)point;
+// 0x1d0256edc
+- (void)setProgressBackgroundColor:(id)color;
+// 0x1d0256f00
+- (void)setProgressLineWidth:(double)width;
+// 0x1d0256f20
+- (void)setShowProgressTray:(_Bool)tray;
+// 0x1d0256ecc
+- (id)progressBackgroundColor;
+
+@end
+
+@interface SFCircleProgressView : UIView // 0x1f034e778
+
+@property (nonatomic) long long progressStartPoint;
+@property (retain, nonatomic) UIColor *progressColor;
+@property (retain, nonatomic) UIColor *progressBackgroundColor;
+@property (nonatomic) double progressLineWidth;
+@property (nonatomic) _Bool showProgressTray;
+@property (nonatomic) double progress;
+
+/* class methods */
+// 0x1d0256f70
++ (Class)layerClass;
+
+/* instance methods */
+// 0x1d0257450
+- (void)setProgress:(double)progress;
+// 0x1d02574b4
+- (void)setProgress:(double)progress animated:(_Bool)animated forced:(_Bool)forced completion:(id /* block */)completion;
+// 0x1d0257958
+- (double)progressPresentationValue;
+// 0x1d02574a0
+- (void)setProgress:(double)progress animated:(_Bool)animated completion:(id /* block */)completion;
+// 0x1d02578c8
+- (void)animateProgressCompletedWithCompletion:(id /* block */)completion;
+// 0x1d02573fc
+- (double)progress;
+// 0x1d02571b0
+- (id)progressColor;
+// 0x1d0256f7c
+- (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
+// 0x1d02573b0
+- (_Bool)showProgressTray;
+// 0x1d025707c
+- (void)layoutSubviews;
+// 0x1d0257144
+- (void)setProgressColor:(id)color;
+// 0x1d0257314
+- (double)progressLineWidth;
+// 0x1d02570f8
+- (long long)progressStartPoint;
+// 0x1d02570b0
+- (void)setProgressStartPoint:(long long)point;
+// 0x1d0257204
+- (void)setProgressBackgroundColor:(id)color;
+// 0x1d02572c4
+- (void)setProgressLineWidth:(double)width;
+// 0x1d0257368
+- (void)setShowProgressTray:(_Bool)tray;
+// 0x1d0257270
+- (id)progressBackgroundColor;
+
+@end
+
+@interface SFCollectionViewLayout : UICollectionViewLayout { // 0x1f3b715c0
+    /* instance variables */                                                                       // +size   offset
+    id <SFCollectionViewDelegateLayout> _fallbackDelegate;                                         // +0x8    0x120
+    double _evaluatedHorizontalItemOffset;                                                         // +0x8    0x128
+    NSArray *_preparedLayoutAttributes;                                                            // +0x8    0x130
+    NSArray *_preparedUpdateItems;                                                                 // +0x8    0x138
+    struct CGSize { double width; double height; } _evaluatedItemSize;                             // +0x10   0x140
+    struct CGSize { double width; double height; } _evaluatedContentSize;                          // +0x10   0x150
+    struct UIEdgeInsets { double top; double left; double bottom; double right; } _evaluatedInset; // +0x20   0x160
+}
+
+@property (nonatomic) struct UIEdgeInsets { double x0; double x1; double x2; double x3; } evaluatedInset;
+@property (nonatomic) struct CGSize { double x0; double x1; } evaluatedItemSize;
+@property (nonatomic) struct CGSize { double x0; double x1; } evaluatedContentSize;
+@property (nonatomic) double evaluatedHorizontalItemOffset;
+@property (copy, nonatomic) NSArray *preparedLayoutAttributes;
+@property (copy, nonatomic) NSArray *preparedUpdateItems;
+@property (weak, nonatomic) id <SFCollectionViewDelegateLayout> fallbackDelegate;
+
+/* instance methods */
+// 0x1d0258380
+- (id)initialLayoutAttributesForAppearingItemAtIndexPath:(id)path;
+// 0x1d02587f0
+- (void)prepareForCollectionViewUpdates:(id)updates;
+// 0x1d0258df0
+- (void)invalidateGroupViewLayoutAnimated:(_Bool)animated;
+// 0x1d02582e8
+- (id)layoutAttributesForItemAtIndexPath:(id)path;
+// 0x1d02585b0
+- (id)finalLayoutAttributesForDisappearingItemAtIndexPath:(id)path;
+// 0x1d0257dac
+- (void)prepareLayout;
+// 0x1d02579cc
+- (id)init;
+// 0x1d02581a0
+- (id)layoutAttributesForElementsInRect:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })rect;
+// 0x1d025815c
+- (_Bool)shouldInvalidateLayoutForBoundsChange:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })change;
+// 0x1d0258c88
+- (_Bool)_shouldScrollToContentBeginningInRightToLeft;
+// 0x1d0258150
+- (struct CGSize { double x0; double x1; })collectionViewContentSize;
+// 0x1d0258fb8
+- (void).cxx_destruct;
+// 0x1d0258868
+- (void)finalizeCollectionViewUpdates;
+// 0x1d02580e4
+- (_Bool)shouldReverseLayoutDirection;
+// 0x1d0258ee0
+- (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })evaluatedInset;
+// 0x1d0258b30
+- (id)_indexPathsForItemsInSection:(long long)section;
+// 0x1d02588b8
+- (struct CGSize { double x0; double x1; })_evaluatePreferredItemSizeForItemsAtIndexPaths:(id)paths;
+// 0x1d0258b1c
+- (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })_evaluateInsetForSectionAtIndex:(long long)index;
+// 0x1d0258ef8
+- (void)setEvaluatedInset:(struct UIEdgeInsets { double x0; double x1; double x2; double x3; })inset;
+// 0x1d0258f70
+- (void)setEvaluatedHorizontalItemOffset:(double)offset;
+// 0x1d0258f24
+- (void)setEvaluatedItemSize:(struct CGSize { double x0; double x1; })size;
+// 0x1d0258f38
+- (struct CGSize { double x0; double x1; })evaluatedContentSize;
+// 0x1d0258f4c
+- (void)setEvaluatedContentSize:(struct CGSize { double x0; double x1; })size;
+// 0x1d0258c90
+- (id)_layoutAttributesForItemAtIndexPath:(id)path numberOfItemsInSection:(unsigned long long)section;
+// 0x1d0258f90
+- (void)setPreparedLayoutAttributes:(id)attributes;
+// 0x1d0258f80
+- (id)preparedLayoutAttributes;
+// 0x1d0258f9c
+- (id)preparedUpdateItems;
+// 0x1d0258fac
+- (void)setPreparedUpdateItems:(id)items;
+// 0x1d0258f10
+- (struct CGSize { double x0; double x1; })evaluatedItemSize;
+// 0x1d0258f60
+- (double)evaluatedHorizontalItemOffset;
+// 0x1d0257b50
+- (void)calculateLayoutValuesForIndexPaths:(id)paths containerWidth:(double)width;
+// 0x1d0258c4c
+- (double)_evaluateHorizontalItemOffsetForItemSize:(struct CGSize { double x0; double x1; })size inset:(struct UIEdgeInsets { double x0; double x1; double x2; double x3; })inset containerWidth:(double)width offscreenPeekInFactor:(float)factor;
+// 0x1d0258eac
+- (id)fallbackDelegate;
+// 0x1d0257a28
+- (struct CGPoint { double x0; double x1; })firstItemCenterForContainerWidth:(double)width;
+// 0x1d0258ecc
+- (void)setFallbackDelegate:(id)delegate;
+
+@end
+
+@interface SFFloatSpringProperty : UIViewFloatAnimatableProperty <UIViewSpringAnimationBehaviorDescribing> { // 0x1f3b71610
+    /* instance variables */      // +size   offset
+    double _dampingRatio;         // +0x8    0x20
+    double _response;             // +0x8    0x28
+    double _trackingDampingRatio; // +0x8    0x30
+    double _trackingResponse;     // +0x8    0x38
+    _Bool _primed;                // +0x1    0x40
+    _Bool _tracking;              // +0x1    0x41
+}
+
+@property (nonatomic) _Bool primed;
+@property (nonatomic) double input;
+@property (nonatomic) double output;
+@property (nonatomic) _Bool tracking;
+
+/* class methods */
+// 0x1d02598c4
++ (void)_withoutAnimation:(id /* block */)animation;
+
+/* instance methods */
+// 0x1d0259994
+- (_Bool)tracking;
+// 0x1d02599a4
+- (void)setTracking:(_Bool)tracking;
+// 0x1d025978c
+- (void)setTrackingDampingRatio:(double)ratio response:(double)response;
+// 0x1d0259874
+- (double)projectForTime:(double)time;
+// 0x1d0259458
+- (id)init;
+// 0x1d0259974
+- (_Bool)primed;
+// 0x1d02596f4
+- (void)setOutput:(double)output;
+// 0x1d025980c
+- (double)projectForDeceleration:(double)deceleration;
+// 0x1d02596e8
+- (double)output;
+// 0x1d02594f0
+- (void)setInput:(double)input;
+// 0x1d0259770
+- (void)setDampingRatio:(double)ratio response:(double)response;
+// 0x1d0259984
+- (void)setPrimed:(_Bool)primed;
+// 0x1d02597a8
+- (struct { double x0; double x1; _Bool x2; _Bool x3; double x4; double x5; double x6; double x7; double x8; double x9; double x10; })parametersForTransitionFromState:(int)state toState:(int)state;
+// 0x1d02594e4
+- (double)input;
+
+@end
+
+@interface SFHighlightButton : UIButton // 0x1f3b71b60
+
+/* instance methods */
+// 0x1d027e474
+- (void)setHighlighted:(_Bool)highlighted;
+
+@end
+
+@interface SFInfoFetchRequest : NSObject { // 0x1f3b71318
+    /* instance variables */                                  // +size   offset
+    id /* block */ _infoResponseHandler;                      // +0x8    0x8
+    struct CGSize { double width; double height; } _iconSize; // +0x10   0x10
+}
+
+@property (nonatomic) struct CGSize { double x0; double x1; } iconSize;
+@property (copy, nonatomic) id /* block */ infoResponseHandler;
+
+/* instance methods */
+// 0x1d024b954
+- (void)setIconSize:(struct CGSize { double x0; double x1; })size;
+// 0x1d024b94c
+- (struct CGSize { double x0; double x1; })iconSize;
+// 0x1d024b974
+- (void).cxx_destruct;
+// 0x1d024b960
+- (id /* block */)infoResponseHandler;
+// 0x1d024b96c
+- (void)setInfoResponseHandler:(id /* block */)handler;
+
+@end
+
+@interface SFLaunchRequest : NSObject { // 0x1f3b71368
+    /* instance variables */           // +size   offset
+    id /* block */ _completionHandler; // +0x8    0x8
+}
+
+@property (copy, nonatomic) id /* block */ completionHandler;
+
+/* instance methods */
+// 0x1d024b994
+- (void).cxx_destruct;
+// 0x1d024b980
+- (id /* block */)completionHandler;
+// 0x1d024b98c
+- (void)setCompletionHandler:(id /* block */)handler;
+
+@end
+
+@interface SFMagicHead : UIView { // 0x1f3b71890
+    /* instance variables */                   // +size   offset
+    double _containerRadius;                   // +0x8    0x170
+    UIView *_contentView;                      // +0x8    0x178
+    SFMagicHeadShadowView *_shadowView;        // +0x8    0x180
+    SFPersonImageView *_imageView;             // +0x8    0x188
+    SFCircleProgressView *_circleProgressView; // +0x8    0x190
+    NSArray *_progressKeyPaths;                // +0x8    0x198
+    long long _cellState;                      // +0x8    0x1a0
+    _Bool _isMagicHead;                        // +0x1    0x1a8
+    _Bool _pointedAt;                          // +0x1    0x1a9
+    _Bool _stateBeingRestored;                 // +0x1    0x1aa
+    NSObject<SFMagicHeadDelegate> *_delegate;  // +0x8    0x1b0
+    SFMagicHeadSettings *_settings;            // +0x8    0x1b8
+    SFAirDropNode *_node;                      // +0x8    0x1c0
+    UIAirDropNode *_slotNode;                  // +0x8    0x1c8
+    NSUUID *_nodeIdentifier;                   // +0x8    0x1d0
+    double _degreeOffset;                      // +0x8    0x1d8
+    long long _size;                           // +0x8    0x1e0
+    long long _position;                       // +0x8    0x1e8
+    NSProgress *_progress;                     // +0x8    0x1f0
+    UIView *_imageSlotView;                    // +0x8    0x1f8
+}
+
+@property (readonly, nonatomic) UIView *imageSlotView;
+@property (weak) NSObject<SFMagicHeadDelegate> *delegate;
+@property (retain, nonatomic) SFMagicHeadSettings *settings;
+@property (readonly) SFAirDropNode *node;
+@property (readonly) UIAirDropNode *slotNode;
+@property (readonly, nonatomic) NSUUID *nodeIdentifier;
+@property (nonatomic) _Bool highlighted;
+@property (readonly) double degreeOffset;
+@property _Bool pointedAt;
+@property (nonatomic) long long size;
+@property (nonatomic) long long position;
+@property _Bool stateBeingRestored;
+@property (retain, nonatomic) NSProgress *progress;
+
+/* instance methods */
+// 0x1d0275634
+- (_Bool)highlighted;
+// 0x1d027695c
+- (id)node;
+// 0x1d0275a0c
+- (void)setProgress:(id)progress;
+// 0x1d027697c
+- (id)nodeIdentifier;
+// 0x1d02769c4
+- (long long)size;
+// 0x1d027561c
+- (void)setHighlighted:(_Bool)highlighted;
+// 0x1d0276904
+- (id)delegate;
+// 0x1d0276a08
+- (id)progress;
+// 0x1d0276948
+- (void)setSettings:(id)settings;
+// 0x1d0276a28
+- (void).cxx_destruct;
+// 0x1d0276a18
+- (id)imageSlotView;
+// 0x1d02769e4
+- (_Bool)stateBeingRestored;
+// 0x1d02769f8
+- (void)setStateBeingRestored:(_Bool)restored;
+// 0x1d0275abc
+- (void)observeValueForKeyPath:(id)path ofObject:(id)object change:(id)change context:(void *)context;
+// 0x1d027564c
+- (void)setSize:(long long)size;
+// 0x1d0275704
+- (void)setPosition:(long long)position;
+// 0x1d02769d4
+- (long long)position;
+// 0x1d0276938
+- (id)settings;
+// 0x1d0276924
+- (void)setDelegate:(id)delegate;
+// 0x1d02755cc
+- (void)dealloc;
+// 0x1d0275958
+- (void)userDidCancel;
+// 0x1d027696c
+- (id)slotNode;
+// 0x1d02769a0
+- (_Bool)pointedAt;
+// 0x1d02769b4
+- (void)setPointedAt:(_Bool)at;
+// 0x1d0274c8c
+- (id)initWithNode:(id)node slotNode:(id)node containerRadius:(double)radius delegate:(id)delegate settings:(id)settings;
+// 0x1d0275714
+- (void)setPositionDegreeOffsetWithOffset:(double)offset;
+// 0x1d02758a8
+- (void)resetTransferState;
+// 0x1d0275918
+- (void)userDidSelect;
+// 0x1d0275db8
+- (void)removeObserverOfValuesForKeyPaths:(id)paths ofObject:(id)object;
+// 0x1d0275c6c
+- (void)addObserverOfValuesForKeyPaths:(id)paths ofObject:(id)object;
+// 0x1d0275efc
+- (void)triggerKVOForKeyPaths:(id)paths ofObject:(id)object;
+// 0x1d02762bc
+- (void)setCellState:(long long)state animated:(_Bool)animated silent:(_Bool)silent;
+// 0x1d0276048
+- (void)handleKVOUpdateForProgress:(id)progress keyPath:(id)path;
+// 0x1d0275724
+- (void)setPosition:(long long)position withOffset:(double)offset;
+// 0x1d027698c
+- (double)degreeOffset;
+
+@end
+
+@interface SFMagicHeadCircleView : UIView // 0x1f3b71660
+
+/* class methods */
+// 0x1d02599b4
++ (Class)layerClass;
+
+/* instance methods */
+// 0x1d0259a68
+- (void)update;
+// 0x1d02599c0
+- (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
+// 0x1d0259a18
+- (void)layoutSubviews;
+
+@end
+
+@interface SFMagicHeadMarkerView : UIView { // 0x1f3b717a0
+    /* instance variables */ // +size   offset
+    double _positionDegree;  // +0x8    0x170
+    double _containerRadius; // +0x8    0x178
+    double _currentOffset;   // +0x8    0x180
+}
+
+@property (readonly) double currentOffset;
+
+/* instance methods */
+// 0x1d026d15c
+- (double)currentOffset;
+// 0x1d026d030
+- (void)updateMarkerWithDegreeOffset:(double)offset;
+// 0x1d026cf54
+- (id)initWithPositionDegree:(double)degree containerRadius:(double)radius;
+
+@end
+
+@interface SFMagicHeadPlaceholderView : UIView { // 0x1f034e6d8
+    /* instance variables */                         // +size   offset
+    UIVisualEffectView *_backgroundVisualEffectView; // +0x8    0x170
+    SFMagicHeadCircleView *_backgroundView;          // +0x8    0x178
+    UIVisualEffectView *_contentVisualEffectView;    // +0x8    0x180
+    UILabel *_label;                                 // +0x8    0x188
+    UIImageView *_imageView;                         // +0x8    0x190
+    _Bool _useNoUWBCapableLabel;                     // +0x1    0x198
+    _Bool _useRaiseLabel;                            // +0x1    0x199
+    _Bool _titledTooFarColor;                        // +0x1    0x19a
+    _Bool _canShowArrow;                             // +0x1    0x19b
+}
+
+/* instance methods */
+// 0x1d0249c00
+- (void).cxx_destruct;
+// 0x1d02493c4
+- (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
+// 0x1d0249b90
+- (void)setAlpha:(double)alpha;
+// 0x1d02497d0
+- (void)layoutSubviews;
+// 0x1d0249be8
+- (double)alpha;
+// 0x1d0249978
+- (void)setTiltedTooFarColor:(_Bool)color useRaiseLabel:(_Bool)label useNoUWBCapableLabel:(_Bool)label;
+// 0x1d02499e4
+- (void)updateForCurrentState;
+
+@end
+
+@interface SFMagicHeadShadowView : UIView { // 0x1f3b71840
+    /* instance variables */ // +size   offset
+    _Bool _visible;          // +0x1    0x170
+}
+
+@property (nonatomic) _Bool visible;
+
+/* instance methods */
+// 0x1d0274bf4
+- (void)setVisible:(_Bool)visible;
+// 0x1d0274c7c
+- (_Bool)visible;
+// 0x1d0274adc
+- (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
+
+@end
+
+@interface SFMagicHeadWheelView : UIView <SFMagicHeadDelegate> { // 0x1f034e688
+    /* instance variables */                                     // +size   offset
+    _Bool _enabled;                                              // +0x1    0x170
+    _Bool _noUWBCapableDevices;                                  // +0x1    0x171
+    _Bool _magicHead;                                            // +0x1    0x172
+    _Bool _invalidated;                                          // +0x1    0x173
+    _Bool _rotatedAfterSelectionWasMade;                         // +0x1    0x174
+    SFMagicHeadSettings *_settings;                              // +0x8    0x178
+    NSObject<SFMagicHeadWheelViewDelegate> *_delegate;           // +0x8    0x180
+    NSUUID *_nodeIdentifier;                                     // +0x8    0x188
+    SFMagicHead *_selectedHead;                                  // +0x8    0x190
+    long long _guidanceState;                                    // +0x8    0x198
+    long long _rotationState;                                    // +0x8    0x1a0
+    double _radius;                                              // +0x8    0x1a8
+    UIView *_contentView;                                        // +0x8    0x1b0
+    UIImageView *_canChangeSelectionView;                        // +0x8    0x1b8
+    UIVisualEffectView *_dotsContainer;                          // +0x8    0x1c0
+    unsigned long long _numberOfDots;                            // +0x8    0x1c8
+    double _dotsRadius;                                          // +0x8    0x1d0
+    UIColor *_dotsColor;                                         // +0x8    0x1d8
+    UIControl *_selectedHeadControl;                             // +0x8    0x1e0
+    NSMutableDictionary *_identifierToSelectionMarkerView;       // +0x8    0x1e8
+    SFMagicHeadPlaceholderView *_placeHolderView;                // +0x8    0x1f0
+    NSObject<OS_dispatch_source> *_suppressGuidanceHapticsTimer; // +0x8    0x1f8
+    long long _proposedRotationState;                            // +0x8    0x200
+    long long _consecutiveRotationChangeRequests;                // +0x8    0x208
+    SFFloatSpringProperty *_rotationSpringProperty;              // +0x8    0x210
+    SFFloatSpringProperty *_pitchSpringProperty;                 // +0x8    0x218
+    SFFloatSpringProperty *_rollSpringProperty;                  // +0x8    0x220
+    double _previousAngle;                                       // +0x8    0x228
+    NSMutableArray *_dots;                                       // +0x8    0x230
+    UIViewPropertyAnimator *_selectionAnimator;                  // +0x8    0x238
+}
+
+@property _Bool invalidated;
+@property long long guidanceState;
+@property long long rotationState;
+@property _Bool rotatedAfterSelectionWasMade;
+@property double radius;
+@property (retain) UIView *contentView;
+@property (retain) UIImageView *canChangeSelectionView;
+@property (retain) UIVisualEffectView *dotsContainer;
+@property unsigned long long numberOfDots;
+@property double dotsRadius;
+@property (retain) UIColor *dotsColor;
+@property (retain) UIControl *selectedHeadControl;
+@property (retain) NSMutableDictionary *identifierToSelectionMarkerView;
+@property (retain) SFMagicHeadPlaceholderView *placeHolderView;
+@property (retain) NSObject<OS_dispatch_source> *suppressGuidanceHapticsTimer;
+@property long long proposedRotationState;
+@property long long consecutiveRotationChangeRequests;
+@property (retain) SFFloatSpringProperty *rotationSpringProperty;
+@property (retain) SFFloatSpringProperty *pitchSpringProperty;
+@property (retain) SFFloatSpringProperty *rollSpringProperty;
+@property double previousAngle;
+@property (retain) NSMutableArray *dots;
+@property (retain) UIViewPropertyAnimator *selectionAnimator;
+@property (nonatomic) _Bool enabled;
+@property (nonatomic) _Bool noUWBCapableDevices;
+@property (retain, nonatomic) SFMagicHeadSettings *settings;
+@property (weak) NSObject<SFMagicHeadWheelViewDelegate> *delegate;
+@property (readonly, nonatomic) NSUUID *nodeIdentifier;
+@property (retain, nonatomic) SFMagicHead *selectedHead;
+@property (readonly, nonatomic) _Bool magicHead;
+
+/* class methods */
+// 0x1d02432e8
++ (Class)layerClass;
+// 0x1d0244060
++ (double)rotationWithShortestDistanceFromDegrees:(double)degrees toDegrees:(double)degrees;
+// 0x1d0244698
++ (double)clampedRotationDegrees:(double)degrees;
+
+/* instance methods */
+// 0x1d0248f7c
+- (void)setInvalidated:(_Bool)invalidated;
+// 0x1d0248f24
+- (id)nodeIdentifier;
+// 0x1d0243bb0
+- (void)invalidate;
+// 0x1d0248f8c
+- (long long)guidanceState;
+// 0x1d02491fc
+- (id)dots;
+// 0x1d0249028
+- (void)setContentView:(id)view;
+// 0x1d0243cb4
+- (void)setEnabled:(_Bool)enabled;
+// 0x1d0248f34
+- (id)selectedHead;
+// 0x1d0244e80
+- (void)setFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
+// 0x1d0248f68
+- (_Bool)invalidated;
+// 0x1d0248ef0
+- (id)delegate;
+// 0x1d0248edc
+- (void)setSettings:(id)settings;
+// 0x1d0248eac
+- (_Bool)isEnabled;
+// 0x1d024907c
+- (void)setNumberOfDots:(unsigned long long)dots;
+// 0x1d02490a0
+- (void)setDotsRadius:(double)radius;
+// 0x1d0246530
+- (_Bool)updateSelectedSlotNode:(id)node;
+// 0x1d0248fac
+- (long long)rotationState;
+// 0x1d0249234
+- (void).cxx_destruct;
+// 0x1d0249018
+- (id)contentView;
+// 0x1d0248ff0
+- (double)radius;
+// 0x1d0248ecc
+- (id)settings;
+// 0x1d0248f10
+- (void)setDelegate:(id)delegate;
+// 0x1d0244f9c
+- (void)layoutSubviews;
+// 0x1d0243b34
+- (void)loadSettings;
+// 0x1d0249004
+- (void)setRadius:(double)radius;
+// 0x1d0248fbc
+- (void)setRotationState:(long long)state;
+// 0x1d0243d20
+- (void)dealloc;
+// 0x1d0248f9c
+- (void)setGuidanceState:(long long)state;
+// 0x1d0249108
+- (id)placeHolderView;
+// 0x1d0249118
+- (void)setPlaceHolderView:(id)view;
+// 0x1d02490fc
+- (void)setIdentifierToSelectionMarkerView:(id)view;
+// 0x1d02448ec
+- (_Bool)guidanceStatesEnabled;
+// 0x1d0248f58
+- (_Bool)isMagicHead;
+// 0x1d0249060
+- (void)setDotsContainer:(id)container;
+// 0x1d0249050
+- (id)dotsContainer;
+// 0x1d024920c
+- (void)setDots:(id)dots;
+// 0x1d02490e0
+- (void)setSelectedHeadControl:(id)control;
+// 0x1d02490d0
+- (id)selectedHeadControl;
+// 0x1d024733c
+- (void)selectedHeadTapped;
+// 0x1d02472b4
+- (void)selectedHeadHighlighted;
+// 0x1d02472f8
+- (void)selectedHeadHightlightCancel;
+// 0x1d0248fe0
+- (void)setRotatedAfterSelectionWasMade:(_Bool)made;
+// 0x1d0243cf8
+- (void)setNoUWBCapableDevices:(_Bool)devices;
+// 0x1d0244988
+- (_Bool)transitionToGuidanceState:(long long)state;
+// 0x1d02442e0
+- (void)transitionToRotationState:(long long)state bypassSampling:(_Bool)sampling;
+// 0x1d0244d1c
+- (void)updateVisibilityOfComponents;
+// 0x1d02489ac
+- (void)stopSuppressGuidanceHapticsTimer;
+// 0x1d0249180
+- (id)rotationSpringProperty;
+// 0x1d024919c
+- (id)pitchSpringProperty;
+// 0x1d02491b8
+- (id)rollSpringProperty;
+// 0x1d0249228
+- (void)setSelectionAnimator:(id)animator;
+// 0x1d0248570
+- (void)updatePlaceHolderView;
+// 0x1d0249190
+- (void)setRotationSpringProperty:(id)property;
+// 0x1d02491ac
+- (void)setPitchSpringProperty:(id)property;
+// 0x1d02491c8
+- (void)setRollSpringProperty:(id)property;
+// 0x1d0243d6c
+- (void)createSprings;
+// 0x1d0249140
+- (long long)proposedRotationState;
+// 0x1d0249150
+- (void)setProposedRotationState:(long long)state;
+// 0x1d0249170
+- (void)setConsecutiveRotationChangeRequests:(long long)requests;
+// 0x1d0244240
+- (long long)triggerCountForCandidateRotationState:(long long)state;
+// 0x1d0249160
+- (long long)consecutiveRotationChangeRequests;
+// 0x1d0244894
+- (_Bool)canChangeSelectionWithDescription:(id *)description;
+// 0x1d0248fcc
+- (_Bool)rotatedAfterSelectionWasMade;
+// 0x1d02491d4
+- (double)previousAngle;
+// 0x1d02491e8
+- (void)setPreviousAngle:(double)angle;
+// 0x1d02446fc
+- (_Bool)canChangeSelectionWhenInRotationState:(long long)state guidanceState:(long long)state description:(id *)description ignoreDisabling:(_Bool)disabling;
+// 0x1d024482c
+- (_Bool)canChangeSelectionWithDescription:(id *)description ignoreDisabling:(_Bool)disabling;
+// 0x1d02448a4
+- (_Bool)inGuidanceStatesWhenInState:(long long)state;
+// 0x1d0248ebc
+- (_Bool)noUWBCapableDevices;
+// 0x1d0247220
+- (void)updateSelectionControlState;
+// 0x1d0248364
+- (void)hideDots:(_Bool)dots withAnimationDuration:(double)duration;
+// 0x1d0248460
+- (void)scaleDots:(_Bool)dots;
+// 0x1d0248b78
+- (void)hapticsForHideDots:(_Bool)dots;
+// 0x1d02481b8
+- (void)hideSelection:(_Bool)selection;
+// 0x1d0245ec8
+- (void)updateCanChangeSelectionUI;
+// 0x1d0244ed0
+- (struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })squareBounds;
+// 0x1d0244efc
+- (struct CGPoint { double x0; double x1; })centerOfContentBounds;
+// 0x1d0249034
+- (id)canChangeSelectionView;
+// 0x1d02448b4
+- (_Bool)inGuidanceStates;
+// 0x1d02445f4
+- (void)updateVelocityWithCurrentAngle:(double)angle;
+// 0x1d024906c
+- (unsigned long long)numberOfDots;
+// 0x1d024908c
+- (double)dotsRadius;
+// 0x1d02490ec
+- (id)identifierToSelectionMarkerView;
+// 0x1d0249044
+- (void)setCanChangeSelectionView:(id)view;
+// 0x1d0246db8
+- (_Bool)updateSelectedHead:(id)head;
+// 0x1d0246694
+- (_Bool)configureSelectedHeadWithNode:(id)node slotNode:(id)node isSameAsSelected:(_Bool)selected;
+// 0x1d0246aa4
+- (void)pulseSelectedHead;
+// 0x1d0248d64
+- (void)triggerReSelectedHaptic;
+// 0x1d02461fc
+- (void)setMarkerViewForIdentifier:(id)identifier atPositionDegree:(double)degree;
+// 0x1d0249218
+- (id)selectionAnimator;
+// 0x1d0248d9c
+- (void)triggerSelectedHaptic;
+// 0x1d02478d4
+- (void)selectAnimationForHead:(id)head withDismissHead:(id)head;
+// 0x1d02473f4
+- (void)cozyUpAnimationForHead:(id)head;
+// 0x1d0249134
+- (void)setSuppressGuidanceHapticsTimer:(id)timer;
+// 0x1d0249124
+- (id)suppressGuidanceHapticsTimer;
+// 0x1d02489f0
+- (void)startSuppressGuidanceHapticsTimer;
+// 0x1d0248c50
+- (void)triggerContractDotsHaptic;
+// 0x1d0248cdc
+- (void)triggerExpandDotsHaptic;
+// 0x1d02486c4
+- (void)magicHead:(id)head requestingSubtitleTextChangeForState:(long long)state;
+// 0x1d02487f0
+- (void)magicHeadDidStartTransferForHead:(id)head;
+// 0x1d0248884
+- (void)magicHeadDidTerminateTransferForHead:(id)head;
+// 0x1d0248918
+- (void)magicHeadDidFinishTransferForHead:(id)head;
+// 0x1d02432f4
+- (id)initWithNumberOfDots:(unsigned long long)dots dotsRadius:(double)radius isMagicHead:(_Bool)head;
+// 0x1d02440b0
+- (void)deviceRotatedToDegrees:(double)degrees withPitch:(double)pitch andRoll:(double)roll;
+// 0x1d02463bc
+- (void)lostSelectedNode;
+// 0x1d02463cc
+- (_Bool)updateSelectedNode:(id)node;
+// 0x1d0248f44
+- (void)setSelectedHead:(id)head;
+// 0x1d02490b4
+- (id)dotsColor;
+// 0x1d02490c4
+- (void)setDotsColor:(id)color;
+
+@end
+
+@interface SFMediaPlayerItem : NSObject { // 0x1f3b714d0
+    /* instance variables */                  // +size   offset
+    _Bool _shouldLoop;                        // +0x1    0x8
+    NSURL *_url;                              // +0x8    0x10
+    NSArray *_playbackNotificationTimeRanges; // +0x8    0x18
+    id /* block */ _timeRangeHandler;         // +0x8    0x20
+    id /* block */ _startedHandler;           // +0x8    0x28
+    id /* block */ _completedHandler;         // +0x8    0x30
+    NSMutableArray *_playerItems;             // +0x8    0x38
+    id _observerToken;                        // +0x8    0x40
+}
+
+@property (retain, nonatomic) NSMutableArray *playerItems;
+@property (retain, nonatomic) id observerToken;
+@property (readonly, nonatomic) NSURL *url;
+@property (nonatomic) _Bool shouldLoop;
+@property (readonly, copy, nonatomic) NSArray *playbackNotificationTimeRanges;
+@property (readonly, copy, nonatomic) id /* block */ timeRangeHandler;
+@property (copy, nonatomic) id /* block */ startedHandler;
+@property (copy, nonatomic) id /* block */ completedHandler;
+
+/* instance methods */
+// 0x1d0253740
+- (void)invalidate;
+// 0x1d0253b90
+- (id /* block */)completedHandler;
+// 0x1d0253b9c
+- (void)setCompletedHandler:(id /* block */)handler;
+// 0x1d0253a10
+- (_Bool)isEqual:(id)equal;
+// 0x1d0253bc0
+- (void)setObserverToken:(id)token;
+// 0x1d02539c4
+- (unsigned long long)hash;
+// 0x1d02534ac
+- (id)initWithURL:(id)url;
+// 0x1d0253bcc
+- (void).cxx_destruct;
+// 0x1d0253bb8
+- (id)observerToken;
+// 0x1d025359c
+- (void)setPlayerItem:(id)item;
+// 0x1d0253b4c
+- (id)url;
+// 0x1d025377c
+- (id)description;
+// 0x1d0253b5c
+- (void)setShouldLoop:(_Bool)loop;
+// 0x1d0253b54
+- (_Bool)shouldLoop;
+// 0x1d0253b7c
+- (id /* block */)startedHandler;
+// 0x1d0253b88
+- (void)setStartedHandler:(id /* block */)handler;
+// 0x1d0253ba4
+- (id)playerItems;
+// 0x1d0253bac
+- (void)setPlayerItems:(id)items;
+// 0x1d0253524
+- (void)setPlaybackNotificationTimeRanges:(id)ranges withTimeRangeHandler:(id /* block */)handler;
+// 0x1d0253b64
+- (id)playbackNotificationTimeRanges;
+// 0x1d0253b70
+- (id /* block */)timeRangeHandler;
+
+@end
+
+@interface SFMediaPlayerView : UIView { // 0x1f3b71520
+    /* instance variables */                     // +size   offset
+    AVPlayerLooper *_avLooper;                   // +0x8    0x170
+    AVQueuePlayer *_avQueuePlayer;               // +0x8    0x178
+    NSMutableArray *_mediaItems;                 // +0x8    0x180
+    NSObject<OS_dispatch_source> *_speedUpTimer; // +0x8    0x188
+    _Bool _pausesAfterEachItem;                  // +0x1    0x190
+}
+
+@property (nonatomic) _Bool pausesAfterEachItem;
+
+/* class methods */
+// 0x1d0253c38
++ (Class)layerClass;
+
+/* instance methods */
+// 0x1d0254170
+- (void)play;
+// 0x1d0254310
+- (_Bool)isPaused;
+// 0x1d0254238
+- (void)pause;
+// 0x1d0256854
+- (void).cxx_destruct;
+// 0x1d025434c
+- (void)advanceToNextItem;
+// 0x1d0253f30
+- (void)stop;
+// 0x1d02556c0
+- (void)observeValueForKeyPath:(id)path ofObject:(id)object change:(id)change context:(void *)context;
+// 0x1d02542f8
+- (void)_pause;
+// 0x1d0256494
+- (void)playerItemDidReachEnd:(id)end;
+// 0x1d0253c44
+- (void)startMovieLoopWithPath:(id)path;
+// 0x1d0253ebc
+- (void)startMovieLoopWithPath:(id)path assetType:(int)type adjustmentsURL:(id)url;
+// 0x1d0253e50
+- (void)updateViewForAssetType:(int)type adjustmentsURL:(id)url;
+// 0x1d0256844
+- (_Bool)pausesAfterEachItem;
+// 0x1d0254364
+- (void)setPausesAfterEachItem:(_Bool)item;
+// 0x1d0254898
+- (void)removeMovieItem:(id)item;
+// 0x1d0254f40
+- (void)stopSpeedUpTimer;
+// 0x1d0255054
+- (void)enqueueItemsFromMediaItem:(id)item afterItem:(id)item;
+// 0x1d02553e0
+- (void)dequeueNonPlayingItemsFromMediaItem:(id)item;
+// 0x1d0255aec
+- (void)setUpTimeRangeNotificationsForItem:(id)item;
+// 0x1d0256014
+- (void)handleBoundaryTimeObserverForMediaItem:(id)item;
+// 0x1d025446c
+- (void)addMovieItem:(id)item;
+// 0x1d025475c
+- (void)removeAllQueuedItems;
+// 0x1d0254a04
+- (void)breakFirstEnqueuedLoop;
+// 0x1d0254bc8
+- (void)speedUpRemainderOfCurrentItem;
+
+@end
+
+@interface SFPersonCollectionViewCell : UICollectionViewCell { // 0x1f034e8b8
+    /* instance variables */                                 // +size   offset
+    _Bool _darkStyleOnLegacyApp;                             // +0x1    0x258
+    _Bool _stateBeingRestored;                               // +0x1    0x259
+    SFAirDropNode *_person;                                  // +0x8    0x260
+    NSProgress *_progress;                                   // +0x8    0x268
+    long long _cellState;                                    // +0x8    0x270
+    NSString *_sessionID;                                    // +0x8    0x278
+    NSObject<SFPersonCollectionViewCellDelegate> *_delegate; // +0x8    0x280
+    double _activitySheetWidth;                              // +0x8    0x288
+    SFPersonImageView *_imageView;                           // +0x8    0x290
+    UIView *_badgedContactView;                              // +0x8    0x298
+    SFCircleProgressView *_circleProgressView;               // +0x8    0x2a0
+    id _progressToken;                                       // +0x8    0x2a8
+    NSArray *_progressKeyPaths;                              // +0x8    0x2b0
+    UILabel *_secondLabel;                                   // +0x8    0x2b8
+    NSArray *_secondLabelVisibleConstraintsArray;            // +0x8    0x2c0
+    UIColor *_fadedSecondLabelColor;                         // +0x8    0x2c8
+    UILabel *_labelForPositioning;                           // +0x8    0x2d0
+    UINotificationFeedbackGenerator *_notificationHaptic;    // +0x8    0x2d8
+    UISelectionFeedbackGenerator *_selectionHaptic;          // +0x8    0x2e0
+    UIImpactFeedbackGenerator *_impactHaptic;                // +0x8    0x2e8
+    NSLayoutConstraint *_secondLabelFBConstraint;            // +0x8    0x2f0
+    NSLayoutConstraint *_cellWidthConstraint;                // +0x8    0x2f8
+    NSLayoutConstraint *_chickletToTitleSpacingConstraint;   // +0x8    0x300
+    NSLayoutConstraint *_nameFirstBaselineConstraint;        // +0x8    0x308
+    NSLayoutConstraint *_largeTextNameCenterYConstraint;     // +0x8    0x310
+    NSArray *_regularConstraints;                            // +0x8    0x318
+    NSArray *_largeTextConstraints;                          // +0x8    0x320
+    UILabel *_nameLabel;                                     // +0x8    0x328
+}
+
+@property (retain, nonatomic) SFPersonImageView *imageView;
+@property (retain, nonatomic) UIView *badgedContactView;
+@property (retain, nonatomic) SFCircleProgressView *circleProgressView;
+@property (retain, nonatomic) id progressToken;
+@property (retain, nonatomic) NSArray *progressKeyPaths;
+@property (retain, nonatomic) UILabel *secondLabel;
+@property (retain, nonatomic) NSArray *secondLabelVisibleConstraintsArray;
+@property (retain, nonatomic) UIColor *fadedSecondLabelColor;
+@property (retain, nonatomic) UILabel *labelForPositioning;
+@property (retain, nonatomic) UINotificationFeedbackGenerator *notificationHaptic;
+@property (retain, nonatomic) UISelectionFeedbackGenerator *selectionHaptic;
+@property (retain, nonatomic) UIImpactFeedbackGenerator *impactHaptic;
+@property (retain, nonatomic) NSLayoutConstraint *secondLabelFBConstraint;
+@property (retain, nonatomic) NSLayoutConstraint *cellWidthConstraint;
+@property (retain, nonatomic) NSLayoutConstraint *chickletToTitleSpacingConstraint;
+@property (retain, nonatomic) NSLayoutConstraint *nameFirstBaselineConstraint;
+@property (retain, nonatomic) NSLayoutConstraint *largeTextNameCenterYConstraint;
+@property (retain, nonatomic) NSArray *regularConstraints;
+@property (retain, nonatomic) NSArray *largeTextConstraints;
+@property (retain, nonatomic) UILabel *nameLabel;
+@property (nonatomic) _Bool darkStyleOnLegacyApp;
+@property (retain, nonatomic) SFAirDropNode *person;
+@property (retain, nonatomic) NSProgress *progress;
+@property (nonatomic) long long cellState;
+@property (nonatomic) _Bool stateBeingRestored;
+@property (retain, nonatomic) NSString *sessionID;
+@property (weak, nonatomic) NSObject<SFPersonCollectionViewCellDelegate> *delegate;
+@property (nonatomic) double activitySheetWidth;
+
+/* class methods */
+// 0x1d026d664
++ (struct CGSize { double x0; double x1; })_cachedPreferredItemSizeForViewWidth:(double)width sizeCategory:(id)category;
+// 0x1d026d67c
++ (struct CGSize { double x0; double x1; })_cachedPreferredItemSizeForString:(id)string viewWidth:(double)width sizeCategory:(id)category;
+
+/* instance methods */
+// 0x1d0274354
+- (id)sessionID;
+// 0x1d0270f6c
+- (void)setProgress:(id)progress;
+// 0x1d0274630
+- (id)regularConstraints;
+// 0x1d0274438
+- (id)progressToken;
+// 0x1d0274448
+- (void)setProgressToken:(id)token;
+// 0x1d0274640
+- (void)setRegularConstraints:(id)constraints;
+// 0x1d0274304
+- (id)person;
+// 0x1d0274364
+- (void)setSessionID:(id)id;
+// 0x1d0274378
+- (id)delegate;
+// 0x1d0274314
+- (id)progress;
+// 0x1d02743cc
+- (id)imageView;
+// 0x1d0274688
+- (void)setNameLabel:(id)label;
+// 0x1d026e344
+- (void)setupConstraints;
+// 0x1d0270dd0
+- (void)setSelected:(_Bool)selected;
+// 0x1d027469c
+- (void).cxx_destruct;
+// 0x1d0274678
+- (id)nameLabel;
+// 0x1d0274324
+- (long long)cellState;
+// 0x1d0274490
+- (void)setSecondLabel:(id)label;
+// 0x1d0274480
+- (id)secondLabel;
+// 0x1d02744fc
+- (void)setLabelForPositioning:(id)positioning;
+// 0x1d02744ec
+- (id)labelForPositioning;
+// 0x1d0274424
+- (void)setCircleProgressView:(id)view;
+// 0x1d0274414
+- (id)circleProgressView;
+// 0x1d026f168
+- (void)setupConstraintsYukon;
+// 0x1d0274664
+- (void)setLargeTextConstraints:(id)constraints;
+// 0x1d0274654
+- (id)largeTextConstraints;
+// 0x1d0274334
+- (_Bool)stateBeingRestored;
+// 0x1d0274344
+- (void)setStateBeingRestored:(_Bool)restored;
+// 0x1d02744a4
+- (id)secondLabelVisibleConstraintsArray;
+// 0x1d02744b4
+- (void)setSecondLabelVisibleConstraintsArray:(id)array;
+// 0x1d0273194
+- (void)observeValueForKeyPath:(id)path ofObject:(id)object change:(id)change context:(void *)context;
+// 0x1d026d8ec
+- (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
+// 0x1d0270e7c
+- (void)setPerson:(id)person;
+// 0x1d027383c
+- (void)_updateForCurrentSizeCategory;
+// 0x1d0273750
+- (void)traitCollectionDidChange:(id)change;
+// 0x1d0270ba8
+- (void)prepareForReuse;
+// 0x1d0274398
+- (void)setDelegate:(id)delegate;
+// 0x1d0270cec
+- (void)layoutSubviews;
+// 0x1d026e2e0
+- (void)dealloc;
+// 0x1d02743dc
+- (void)setImageView:(id)view;
+// 0x1d02730fc
+- (void)userDidCancel;
+// 0x1d0272630
+- (void)updateNameLabel;
+// 0x1d027101c
+- (void)setCellState:(long long)state;
+// 0x1d027307c
+- (void)resetTransferState;
+// 0x1d02730bc
+- (void)userDidSelect;
+// 0x1d0272bc8
+- (void)setSecondLabelText:(id)text withTextColor:(id)color animated:(_Bool)animated completion:(id /* block */)completion;
+// 0x1d02743bc
+- (void)setActivitySheetWidth:(double)width;
+// 0x1d0270afc
+- (void)setDarkStyleOnLegacyApp:(_Bool)app;
+// 0x1d0271f98
+- (void)restoreCellStateFromFinalTransferState:(long long)state;
+// 0x1d02742f4
+- (_Bool)darkStyleOnLegacyApp;
+// 0x1d0274028
+- (struct CGSize { double x0; double x1; })calculatedContentSizeForSheetWidth:(double)width sizeCategory:(id)category;
+// 0x1d0272030
+- (void)prepareHapticsPreWarm:(_Bool)warm;
+// 0x1d027461c
+- (void)setLargeTextNameCenterYConstraint:(id)yconstraint;
+// 0x1d027460c
+- (id)largeTextNameCenterYConstraint;
+// 0x1d02744d8
+- (void)setFadedSecondLabelColor:(id)color;
+// 0x1d027218c
+- (void)deactivateHaptics;
+// 0x1d02734c0
+- (void)removeObserverOfValuesForKeyPaths:(id)paths ofObject:(id)object;
+// 0x1d0273374
+- (void)addObserverOfValuesForKeyPaths:(id)paths ofObject:(id)object;
+// 0x1d0272428
+- (void)updatePersonIconView;
+// 0x1d0273604
+- (void)triggerKVOForKeyPaths:(id)paths ofObject:(id)object;
+// 0x1d0271030
+- (void)setCellState:(long long)state animated:(_Bool)animated silent:(_Bool)silent;
+// 0x1d0272020
+- (void)prepareHaptics;
+// 0x1d02721e0
+- (void)fireHapticsForState:(long long)state;
+// 0x1d02744c8
+- (id)fadedSecondLabelColor;
+// 0x1d0273b24
+- (void)handleKVOUpdateForPerson:(id)person keyPath:(id)path;
+// 0x1d0273c10
+- (void)handleKVOUpdateForProgress:(id)progress keyPath:(id)path;
+// 0x1d02743ac
+- (double)activitySheetWidth;
+// 0x1d02743f0
+- (id)badgedContactView;
+// 0x1d0274400
+- (void)setBadgedContactView:(id)view;
+// 0x1d027445c
+- (id)progressKeyPaths;
+// 0x1d027446c
+- (void)setProgressKeyPaths:(id)paths;
+// 0x1d0274510
+- (id)notificationHaptic;
+// 0x1d0274520
+- (void)setNotificationHaptic:(id)haptic;
+// 0x1d0274534
+- (id)selectionHaptic;
+// 0x1d0274544
+- (void)setSelectionHaptic:(id)haptic;
+// 0x1d0274558
+- (id)impactHaptic;
+// 0x1d0274568
+- (void)setImpactHaptic:(id)haptic;
+// 0x1d027457c
+- (id)secondLabelFBConstraint;
+// 0x1d027458c
+- (void)setSecondLabelFBConstraint:(id)fbconstraint;
+// 0x1d02745a0
+- (id)cellWidthConstraint;
+// 0x1d02745b0
+- (void)setCellWidthConstraint:(id)constraint;
+// 0x1d02745c4
+- (id)chickletToTitleSpacingConstraint;
+// 0x1d02745d4
+- (void)setChickletToTitleSpacingConstraint:(id)constraint;
+// 0x1d02745e8
+- (id)nameFirstBaselineConstraint;
+// 0x1d02745f8
+- (void)setNameFirstBaselineConstraint:(id)constraint;
+
+@end
+
+@interface SFPersonImageView : UIImageView { // 0x1f3b713e0
+    /* instance variables */         // +size   offset
+    _Bool _imageIsSquare;            // +0x1    0x1d8
+    double _highlightDarkeningAlpha; // +0x8    0x1e0
+}
+
+@property (nonatomic) _Bool imageIsSquare;
+@property (nonatomic) double highlightDarkeningAlpha;
+
+/* class methods */
+// 0x1d02523d8
++ (id)darkenImage:(id)image toLevel:(double)level;
+
+/* instance methods */
+// 0x1d025224c
+- (void)setImage:(id)image;
+// 0x1d025229c
+- (void)setHighlighted:(_Bool)highlighted;
+// 0x1d0252118
+- (void)layoutSubviews;
+// 0x1d0252234
+- (void)setImageIsSquare:(_Bool)square;
+// 0x1d02525c8
+- (_Bool)imageIsSquare;
+// 0x1d02525d8
+- (double)highlightDarkeningAlpha;
+// 0x1d0252084
+- (id)initWithImage:(id)image isSquare:(_Bool)square;
+// 0x1d02525e8
+- (void)setHighlightDarkeningAlpha:(double)alpha;
+
+@end
+
+@interface SFShareAudioBaseViewController : UIViewController { // 0x1f3b71958
+    /* instance variables */                     // +size   offset
+    SFShareAudioViewController *_mainController; // +0x8    0x360
+    UILabel *_titleLabel;                        // +0x8    0x368
+    UIView *_cardView;                           // +0x8    0x370
+    _Bool _viewActive;                           // +0x1    0x378
+}
+
+@property (retain, nonatomic) SFShareAudioViewController *mainController;
+@property (retain, nonatomic) UILabel *titleLabel;
+@property (retain, nonatomic) UIView *cardView;
+@property (nonatomic) _Bool viewActive;
+
+/* instance methods */
+// 0x1d027881c
+- (id)titleLabel;
+// 0x1d0278840
+- (id)cardView;
+// 0x1d02787ac
+- (void)viewWillDisappear:(_Bool)disappear;
+// 0x1d027882c
+- (void)setTitleLabel:(id)label;
+// 0x1d0278680
+- (void)viewWillAppear:(_Bool)appear;
+// 0x1d0278884
+- (void).cxx_destruct;
+// 0x1d0278850
+- (void)setCardView:(id)view;
+// 0x1d0278808
+- (void)setMainController:(id)controller;
+// 0x1d02787f8
+- (id)mainController;
+// 0x1d0278864
+- (_Bool)viewActive;
+// 0x1d0278874
+- (void)setViewActive:(_Bool)active;
+
+@end
+
+@interface SFShareAudioBringCloseViewController : SFShareAudioBaseViewController { // 0x1f3b719a8
+    /* instance variables */                        // +size   offset
+    NSMutableArray *_cycleImageArray;               // +0x8    0x380
+    NSObject<OS_dispatch_source> *_cycleImageTimer; // +0x8    0x388
+    unsigned int _cycleNextIndex;                   // +0x4    0x390
+    UIButton *_cancelButton;                        // +0x8    0x398
+    UILabel *_infoLabel;                            // +0x8    0x3a0
+    UIImageView *_shareImageView;                   // +0x8    0x3a8
+}
+
+@property (retain, nonatomic) UIButton *cancelButton;
+@property (retain, nonatomic) UILabel *infoLabel;
+@property (retain, nonatomic) UIImageView *shareImageView;
+
+/* instance methods */
+// 0x1d02790ac
+- (id)cancelButton;
+// 0x1d02790bc
+- (void)setCancelButton:(id)button;
+// 0x1d0278aa8
+- (void)viewWillDisappear:(_Bool)disappear;
+// 0x1d02788d8
+- (void)viewWillAppear:(_Bool)appear;
+// 0x1d0279118
+- (void).cxx_destruct;
+// 0x1d02790d0
+- (id)infoLabel;
+// 0x1d02790e0
+- (void)setInfoLabel:(id)label;
+// 0x1d0278bf4
+- (void)_cycleProductImage;
+// 0x1d0278b60
+- (void)eventCancel:(id)cancel;
+// 0x1d02790f4
+- (id)shareImageView;
+// 0x1d0279104
+- (void)setShareImageView:(id)view;
+
+@end
+
+@interface SFShareAudioConfirmViewController : SFShareAudioBaseViewController { // 0x1f3b719f8
+    /* instance variables */                    // +size   offset
+    MTMaterialView *_confirmButtonMaterialView; // +0x8    0x380
+    unsigned int _colorCode;                    // +0x4    0x388
+    unsigned int _productID;                    // +0x4    0x38c
+    UIImageView *_productImageView;             // +0x8    0x390
+    SFMediaPlayerView *_productMovieView;       // +0x8    0x398
+    UIButton *_confirmButton;                   // +0x8    0x3a0
+    UIButton *_cancelButton;                    // +0x8    0x3a8
+    UIImageView *_shareImageView;               // +0x8    0x3b0
+}
+
+@property (retain, nonatomic) UIImageView *productImageView;
+@property (retain, nonatomic) SFMediaPlayerView *productMovieView;
+@property (retain, nonatomic) UIButton *confirmButton;
+@property (retain, nonatomic) UIButton *cancelButton;
+@property (retain, nonatomic) UIImageView *shareImageView;
+@property (nonatomic) unsigned int colorCode;
+@property (nonatomic) unsigned int productID;
+
+/* instance methods */
+// 0x1d0279ad0
+- (id)cancelButton;
+// 0x1d0279b38
+- (unsigned int)productID;
+// 0x1d0279b48
+- (void)setProductID:(unsigned int)id;
+// 0x1d0279ae0
+- (void)setCancelButton:(id)button;
+// 0x1d0279b18
+- (unsigned int)colorCode;
+// 0x1d02795bc
+- (void)viewWillDisappear:(_Bool)disappear;
+// 0x1d0279194
+- (void)viewWillAppear:(_Bool)appear;
+// 0x1d0279aac
+- (id)confirmButton;
+// 0x1d0279b58
+- (void).cxx_destruct;
+// 0x1d0279abc
+- (void)setConfirmButton:(id)button;
+// 0x1d0279b28
+- (void)setColorCode:(unsigned int)code;
+// 0x1d0279708
+- (void)eventCancel:(id)cancel;
+// 0x1d0279af4
+- (id)shareImageView;
+// 0x1d0279b04
+- (void)setShareImageView:(id)view;
+// 0x1d027979c
+- (void)_updateDeviceVisual:(id)visual;
+// 0x1d0279a64
+- (id)productImageView;
+// 0x1d0279a74
+- (void)setProductImageView:(id)view;
+// 0x1d0279a88
+- (id)productMovieView;
+// 0x1d0279a98
+- (void)setProductMovieView:(id)view;
+// 0x1d0279654
+- (void)eventConfirm:(id)confirm;
+
+@end
+
+@interface SFShareAudioConnectingViewController : SFShareAudioBaseViewController { // 0x1f3b71a70
+    /* instance variables */                    // +size   offset
+    unsigned int _productIDActive;              // +0x4    0x37c
+    unsigned int _colorCode;                    // +0x4    0x380
+    unsigned int _productID;                    // +0x4    0x384
+    UIImageView *_productImageView;             // +0x8    0x388
+    SFMediaPlayerView *_productMovieView;       // +0x8    0x390
+    UIImageView *_shareImageView;               // +0x8    0x398
+    UIView *_progressView;                      // +0x8    0x3a0
+    UIActivityIndicatorView *_progressActivity; // +0x8    0x3a8
+    UILabel *_progressLabel;                    // +0x8    0x3b0
+    UIButton *_cancelButton;                    // +0x8    0x3b8
+}
+
+@property (retain, nonatomic) UIImageView *productImageView;
+@property (retain, nonatomic) SFMediaPlayerView *productMovieView;
+@property (retain, nonatomic) UIImageView *shareImageView;
+@property (retain, nonatomic) UIView *progressView;
+@property (retain, nonatomic) UIActivityIndicatorView *progressActivity;
+@property (retain, nonatomic) UILabel *progressLabel;
+@property (retain, nonatomic) UIButton *cancelButton;
+@property (nonatomic) unsigned int colorCode;
+@property (nonatomic) unsigned int productID;
+
+/* instance methods */
+// 0x1d027c8e4
+- (id)cancelButton;
+// 0x1d027c928
+- (unsigned int)productID;
+// 0x1d027c938
+- (void)setProductID:(unsigned int)id;
+// 0x1d027c8f4
+- (void)setCancelButton:(id)button;
+// 0x1d027c8c0
+- (id)progressLabel;
+// 0x1d027c908
+- (unsigned int)colorCode;
+// 0x1d027bfc0
+- (void)viewWillDisappear:(_Bool)disappear;
+// 0x1d027be68
+- (void)viewWillAppear:(_Bool)appear;
+// 0x1d027c948
+- (void).cxx_destruct;
+// 0x1d027c888
+- (void)setProgressView:(id)view;
+// 0x1d027c918
+- (void)setColorCode:(unsigned int)code;
+// 0x1d027c8d0
+- (void)setProgressLabel:(id)label;
+// 0x1d027c878
+- (id)progressView;
+// 0x1d027c108
+- (void)sessionProgressEvent:(int)event info:(id)info;
+// 0x1d027c074
+- (void)eventCancel:(id)cancel;
+// 0x1d027c854
+- (id)shareImageView;
+// 0x1d027c864
+- (void)setShareImageView:(id)view;
+// 0x1d027c4dc
+- (void)_updateDeviceVisual:(id)visual;
+// 0x1d027c80c
+- (id)productImageView;
+// 0x1d027c81c
+- (void)setProductImageView:(id)view;
+// 0x1d027c830
+- (id)productMovieView;
+// 0x1d027c840
+- (void)setProductMovieView:(id)view;
+// 0x1d027c240
+- (void)_updateForDeviceInfo;
+// 0x1d027c89c
+- (id)progressActivity;
+// 0x1d027c8ac
+- (void)setProgressActivity:(id)activity;
+
+@end
+
+@interface SFShareAudioErrorViewController : SFShareAudioBaseViewController { // 0x1f3b71ac0
+    /* instance variables */  // +size   offset
+    UILabel *_infoLabel;      // +0x8    0x380
+    UILabel *_internalLabel;  // +0x8    0x388
+    UIButton *_dismissButton; // +0x8    0x390
+    NSError *_error;          // +0x8    0x398
+}
+
+@property (retain, nonatomic) UILabel *infoLabel;
+@property (retain, nonatomic) UILabel *internalLabel;
+@property (retain, nonatomic) UIButton *dismissButton;
+@property (copy, nonatomic) NSError *error;
+
+/* instance methods */
+// 0x1d027cbb0
+- (void)viewWillDisappear:(_Bool)disappear;
+// 0x1d027cd40
+- (void)setDismissButton:(id)button;
+// 0x1d027c9ec
+- (void)viewWillAppear:(_Bool)appear;
+// 0x1d027cd30
+- (id)dismissButton;
+// 0x1d027cd70
+- (void).cxx_destruct;
+// 0x1d027cd54
+- (id)error;
+// 0x1d027cd64
+- (void)setError:(id)error;
+// 0x1d027cce8
+- (id)infoLabel;
+// 0x1d027ccf8
+- (void)setInfoLabel:(id)label;
+// 0x1d027cc48
+- (void)eventDismiss:(id)dismiss;
+// 0x1d027cd0c
+- (id)internalLabel;
+// 0x1d027cd1c
+- (void)setInternalLabel:(id)label;
+
+@end
+
+@interface SFShareAudioHoldButtonViewController : SFShareAudioBaseViewController { // 0x1f3b71930
+    /* instance variables */                          // +size   offset
+    unsigned int _colorCode;                          // +0x4    0x37c
+    unsigned int _productID;                          // +0x4    0x380
+    SFMediaPlayerView *_productMovieView;             // +0x8    0x388
+    UIImageView *_shareImageView;                     // +0x8    0x390
+    UILabel *_infoLabel;                              // +0x8    0x398
+    UIButton *_cancelButton;                          // +0x8    0x3a0
+    NSLayoutConstraint *_movieViewLeadingConstraint;  // +0x8    0x3a8
+    NSLayoutConstraint *_movieViewTrailingConstraint; // +0x8    0x3b0
+    NSLayoutConstraint *_movieViewHeightConstraint;   // +0x8    0x3b8
+}
+
+@property (retain, nonatomic) SFMediaPlayerView *productMovieView;
+@property (retain, nonatomic) UIImageView *shareImageView;
+@property (retain, nonatomic) UILabel *infoLabel;
+@property (retain, nonatomic) UIButton *cancelButton;
+@property (retain, nonatomic) NSLayoutConstraint *movieViewLeadingConstraint;
+@property (retain, nonatomic) NSLayoutConstraint *movieViewTrailingConstraint;
+@property (retain, nonatomic) NSLayoutConstraint *movieViewHeightConstraint;
+@property (nonatomic) unsigned int colorCode;
+@property (nonatomic) unsigned int productID;
+
+/* instance methods */
+// 0x1d027bcf4
+- (id)cancelButton;
+// 0x1d027bda4
+- (unsigned int)productID;
+// 0x1d027bdb4
+- (void)setProductID:(unsigned int)id;
+// 0x1d027bd04
+- (void)setCancelButton:(id)button;
+// 0x1d027bd84
+- (unsigned int)colorCode;
+// 0x1d0279be8
+- (void)viewDidLoad;
+// 0x1d027b8f4
+- (void)viewWillDisappear:(_Bool)disappear;
+// 0x1d027b008
+- (void)viewWillAppear:(_Bool)appear;
+// 0x1d027bdc4
+- (void).cxx_destruct;
+// 0x1d027bd94
+- (void)setColorCode:(unsigned int)code;
+// 0x1d027bcd0
+- (id)infoLabel;
+// 0x1d027bce0
+- (void)setInfoLabel:(id)label;
+// 0x1d027b98c
+- (void)eventCancel:(id)cancel;
+// 0x1d027bcac
+- (id)shareImageView;
+// 0x1d027bcbc
+- (void)setShareImageView:(id)view;
+// 0x1d027ba20
+- (void)_updateDeviceVisual:(id)visual;
+// 0x1d027bc88
+- (id)productMovieView;
+// 0x1d027bc98
+- (void)setProductMovieView:(id)view;
+// 0x1d027bd28
+- (void)setMovieViewLeadingConstraint:(id)constraint;
+// 0x1d027bd4c
+- (void)setMovieViewTrailingConstraint:(id)constraint;
+// 0x1d027bd70
+- (void)setMovieViewHeightConstraint:(id)constraint;
+// 0x1d027bd60
+- (id)movieViewHeightConstraint;
+// 0x1d027bd18
+- (id)movieViewLeadingConstraint;
+// 0x1d027bd3c
+- (id)movieViewTrailingConstraint;
+
+@end
+
+@interface SFShareAudioViewController : UINavigationController { // 0x1f034e908
+    /* instance variables */                             // +size   offset
+    unsigned int _flags;                                 // +0x4    0x4e0
+    id /* block */ _completion;                          // +0x8    0x4e8
+    SFShareAudioSessionClient *_shareAudioSession;       // +0x8    0x4f0
+    NSBundle *_mainBundle;                               // +0x8    0x4f8
+    UIStoryboard *_mainStoryboard;                       // +0x8    0x500
+    SFShareAudioConnectingViewController *_vcConnecting; // +0x8    0x508
+}
+
+@property (retain, nonatomic) SFShareAudioSessionClient *shareAudioSession;
+@property (retain, nonatomic) NSBundle *mainBundle;
+@property (retain, nonatomic) UIStoryboard *mainStoryboard;
+@property (retain, nonatomic) SFShareAudioConnectingViewController *vcConnecting;
+@property (copy, nonatomic) id /* block */ completion;
+@property (nonatomic) unsigned int flags;
+
+/* class methods */
+// 0x1d0277354
++ (id)instantiateViewController;
+
+/* instance methods */
+// 0x1d0278538
+- (id /* block */)completion;
+// 0x1d0278548
+- (void)setCompletion:(id /* block */)completion;
+// 0x1d0277960
+- (void)_sessionStart;
+// 0x1d0278564
+- (void)setFlags:(unsigned int)flags;
+// 0x1d0278554
+- (unsigned int)flags;
+// 0x1d0277570
+- (void)viewWillDisappear:(_Bool)disappear;
+// 0x1d02774b8
+- (void)viewWillAppear:(_Bool)appear;
+// 0x1d02777b4
+- (void)reportError:(id)error;
+// 0x1d0278604
+- (void).cxx_destruct;
+// 0x1d02774b0
+- (_Bool)_canShowWhileLocked;
+// 0x1d02785a8
+- (void)setMainBundle:(id)bundle;
+// 0x1d0278598
+- (id)mainBundle;
+// 0x1d0277e78
+- (void)_showError:(id)error;
+// 0x1d02785cc
+- (void)setMainStoryboard:(id)storyboard;
+// 0x1d0277db4
+- (void)_showBringClose;
+// 0x1d0277674
+- (void)_reportCompletion:(id)completion mediaRouteID:(id)id;
+// 0x1d0277a44
+- (void)_sessionProgressEvent:(int)event info:(id)info;
+// 0x1d0277f78
+- (void)_showConfirm:(id)confirm;
+// 0x1d02780c4
+- (void)_showPairInstructions:(id)instructions;
+// 0x1d02781f4
+- (void)_showConnecting:(id)connecting;
+// 0x1d0278328
+- (void)_transitionToViewController:(id)controller animate:(_Bool)animate;
+// 0x1d02778ac
+- (void)reportUserCancelled;
+// 0x1d0278574
+- (id)shareAudioSession;
+// 0x1d0278584
+- (void)setShareAudioSession:(id)session;
+// 0x1d02785bc
+- (id)mainStoryboard;
+// 0x1d02785e0
+- (id)vcConnecting;
+// 0x1d02785f0
+- (void)setVcConnecting:(id)connecting;
+
+@end
+
+@interface SFSharedAudioDeviceInfo : NSObject { // 0x1f3b71908
+    /* instance variables */         // +size   offset
+    NSString *_mediaRouteIdentifier; // +0x8    0x8
+}
+
+@property (copy, nonatomic) NSString *mediaRouteIdentifier;
+
+/* instance methods */
+// 0x1d0277348
+- (void).cxx_destruct;
+// 0x1d0277340
+- (void)setMediaRouteIdentifier:(id)identifier;
+// 0x1d0277334
+- (id)mediaRouteIdentifier;
+
+@end
+
+@interface _SFAirDropRemoteViewController : _UIRemoteViewController <SFAirDropViewServiceHostProtocol> { // 0x1f3b71818
+    /* instance variables */                            // +size   offset
+    id <SFAirDropViewServiceHostProtocol> _airDropHost; // +0x8    0x500
+}
+
+@property (weak, nonatomic) id <SFAirDropViewServiceHostProtocol> airDropHost;
+@property (readonly) unsigned long long hash;
+@property (readonly) Class superclass;
+@property (readonly, copy) NSString *description;
+@property (readonly, copy) NSString *debugDescription;
+
+/* class methods */
+// 0x1d0274920
++ (id)exportedInterface;
+// 0x1d0274904
++ (id)serviceViewControllerInterface;
+
+/* instance methods */
+// 0x1d0274acc
+- (void).cxx_destruct;
+// 0x1d0274ab8
+- (void)setAirDropHost:(id)host;
+// 0x1d0274948
+- (void)airDropViewServiceDidStartTransfer;
+// 0x1d0274988
+- (void)airDropViewServiceDidFinishTransferWithSuccess:(_Bool)success;
+// 0x1d02749d0
+- (void)airDropViewServiceRequestingSharedItemsWithDataRequest:(id)request completionHandler:(id /* block */)handler;
+// 0x1d0274a58
+- (void)airDropViewServiceDidRequestDismissal;
+// 0x1d0274a98
+- (id)airDropHost;
+// 0x1d027493c
+- (id)airDropExtensionService;
+
+@end
+
+@interface NSProgress (SFAirDropTransferProgressAdditions) // 0x1ed1e74a8
+
+/* class methods */
+// 0x1d0276b2c
++ (id)sf_publishingKeyForApp:(id)app sessionID:(id)id;
+// 0x1d02770a8
++ (id)sf_transferStateAsString:(long long)string;
+
+/* instance methods */
+// 0x1d0276ecc
+- (id)sf_personRealName;
+// 0x1d0277220
+- (long long)sf_transferState;
+// 0x1d0277178
+- (unsigned int)sf_initiator;
+// 0x1d02772d8
+- (id)sf_error;
+// 0x1d02771c4
+- (void)setSf_transferState:(long long)state;
+// 0x1d0276e14
+- (id)sf_bundleID;
+// 0x1d0276e70
+- (id)sf_sessionID;
+// 0x1d0276b64
+- (id)sf_initWithAppBundle:(id)bundle sessionID:(id)id andPersonRealName:(id)name;
+// 0x1d0276d7c
+- (id)sf_publishingKey;
+// 0x1d0276f28
+- (id)sf_initWithFileURL:(id)url;
+// 0x1d0277120
+- (void)setSf_initiator:(unsigned int)sf_initiator;
+// 0x1d0277298
+- (void)sf_failedWithError:(id)error;
+
+@end
+
+@interface UIImage (SFUIImageUtilities) // 0x1ed1e2ef0
+
+/* class methods */
+// 0x1d02525f8
++ (struct CGSize { double x0; double x1; })sfui_scaleSize:(struct CGSize { double x0; double x1; })size toSize:(struct CGSize { double x0; double x1; })size contentMode:(long long)mode;
+// 0x1d0252878
++ (id)sfui_systemImageNamed:(id)named withBackgroundColor:(id)color symbolColor:(id)color size:(struct CGSize { double x0; double x1; })size cornerRadius:(double)radius configuration:(id)configuration;
+// 0x1d0252774
++ (id)sfui_bulletImageWithSystemName:(id)name color:(id)color;
+// 0x1d0252868
++ (id)sfui_systemImageNamed:(id)named withBackgroundColor:(id)color symbolColor:(id)color size:(struct CGSize { double x0; double x1; })size cornerRadius:(double)radius;
+
+/* instance methods */
+// 0x1d0252638
+- (id)sfui_imageScaledToSize:(struct CGSize { double x0; double x1; })size contentMode:(long long)mode;
+
+@end
+

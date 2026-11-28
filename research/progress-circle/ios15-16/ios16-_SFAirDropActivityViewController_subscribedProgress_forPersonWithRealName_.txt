@@ -1,0 +1,113 @@
+
+-[SFAirDropActivityViewController subscribedProgress:forPersonWithRealName:]:
+0x1edf2e924:  ff 03 05 d1   sub	sp, sp, #0x140
+0x1edf2e928:  fc 6f 0e a9   stp	x28, x27, [sp, #0xe0]
+0x1edf2e92c:  fa 67 0f a9   stp	x26, x25, [sp, #0xf0]
+0x1edf2e930:  f8 5f 10 a9   stp	x24, x23, [sp, #0x100]
+0x1edf2e934:  f6 57 11 a9   stp	x22, x21, [sp, #0x110]
+0x1edf2e938:  f4 4f 12 a9   stp	x20, x19, [sp, #0x120]
+0x1edf2e93c:  fd 7b 13 a9   stp	fp, lr, [sp, #0x130]
+0x1edf2e940:  fd c3 04 91   add	fp, sp, #0x130
+0x1edf2e944:  f4 03 03 aa   mov	x20, x3
+0x1edf2e948:  f5 03 00 aa   mov	x21, x0
+0x1edf2e94c:  a8 bf 10 90   adrp	x8, 0x20f722000
+0x1edf2e950:  08 61 42 f9   ldr	x8, [x8, #0x4c0] ; _ptr.___stack_chk_guard
+0x1edf2e954:  08 01 40 f9   ldr	x8, [x8]
+0x1edf2e958:  a8 03 1a f8   stur	x8, [fp, #-0x60]
+0x1edf2e95c:  f3 a3 3d 95   bl	_objc_retain_x2_stub
+0x1edf2e960:  f3 03 00 aa   mov	x19, x0
+0x1edf2e964:  f4 a3 3d 95   bl	_objc_retain_x20_stub
+0x1edf2e968:  f4 03 00 aa   mov	x20, x0
+0x1edf2e96c:  a8 f0 11 b0   adrp	x8, 0x211d43000
+0x1edf2e970:  08 f9 80 b9   ldrsw	x8, [x8, #0xf8] ; _OBJC_IVAR_$_SFAirDropActivityViewController._personToProgress
+0x1edf2e974:  a0 6a 68 f8   ldr	x0, [x21, x8]
+0x1edf2e978:  f3 07 00 f9   str	x19, [sp, #0x8]
+0x1edf2e97c:  e2 03 13 aa   mov	x2, x19
+0x1edf2e980:  e3 03 14 aa   mov	x3, x20
+0x1edf2e984:  47 e4 00 94   bl	j__objc_msgSend(x0, "setObject:forKeyedSubscript:")
+0x1edf2e988:  00 e4 00 4f   movi	v0.16b, #0
+0x1edf2e98c:  e0 83 01 ad   stp	q0, q0, [sp, #0x30]
+0x1edf2e990:  e0 83 00 ad   stp	q0, q0, [sp, #0x10]
+0x1edf2e994:  a8 f0 11 b0   adrp	x8, 0x211d43000
+0x1edf2e998:  08 29 81 b9   ldrsw	x8, [x8, #0x128] ; _OBJC_IVAR_$_SFAirDropActivityViewController._collectionView
+0x1edf2e99c:  a0 6a 68 f8   ldr	x0, [x21, x8]
+0x1edf2e9a0:  30 ed 00 94   bl	j__objc_msgSend(x0, "visibleCells")
+0x1edf2e9a4:  78 a3 3d 95   bl	_objc_claimAutoreleasedReturnValue_stub
+0x1edf2e9a8:  f5 03 00 aa   mov	x21, x0
+0x1edf2e9ac:  e2 43 00 91   add	x2, sp, #0x10
+0x1edf2e9b0:  e3 43 01 91   add	x3, sp, #0x50
+0x1edf2e9b4:  04 02 80 52   mov	w4, #0x10
+0x1edf2e9b8:  aa cf 00 94   bl	j__objc_msgSend(x0, "countByEnumeratingWithState:objects:count:")
+0x1edf2e9bc:  c0 05 00 b4   cbz	x0, loc_1edf2ea74 ; ⤵ 0xb8
+0x1edf2e9c0:  f6 03 00 aa   mov	x22, x0
+0x1edf2e9c4:  e8 13 40 f9   ldr	x8, [sp, #0x20]
+0x1edf2e9c8:  1b 01 40 f9   ldr	x27, [x8]
+0x1edf2e9cc:  bc f0 11 90   adrp	x28, 0x211d42000
+0x1edf2e9d0:  ; loc_1edf2e9d0
+0x1edf2e9d0:  13 00 80 d2   mov	x19, #0
+0x1edf2e9d4:  ; loc_1edf2e9d4
+0x1edf2e9d4:  e8 13 40 f9   ldr	x8, [sp, #0x20]
+0x1edf2e9d8:  08 01 40 f9   ldr	x8, [x8]
+0x1edf2e9dc:  1f 01 1b eb   cmp	x8, x27
+0x1edf2e9e0:  60 00 00 54   b.eq	loc_1edf2e9ec ; ⤵ 0xc
+0x1edf2e9e4:  e0 03 15 aa   mov	x0, x21
+0x1edf2e9e8:  70 a3 3d 95   bl	_objc_enumerationMutation_stub
+0x1edf2e9ec:  ; loc_1edf2e9ec
+0x1edf2e9ec:  e8 0f 40 f9   ldr	x8, [sp, #0x18]
+0x1edf2e9f0:  17 79 73 f8   ldr	x23, [x8, x19, lsl #0x3]
+0x1edf2e9f4:  80 f3 45 f9   ldr	x0, [x28, #0xbe0]
+0x1edf2e9f8:  81 a3 3d 95   bl	_objc_opt_class_stub
+0x1edf2e9fc:  e1 03 00 aa   mov	x1, x0
+0x1edf2ea00:  e0 03 17 aa   mov	x0, x23
+0x1edf2ea04:  81 a3 3d 95   bl	_objc_opt_isKindOfClass_stub
+0x1edf2ea08:  20 02 00 36   tbz	w0, #0, loc_1edf2ea4c ; ⤵ 0x44
+0x1edf2ea0c:  e0 03 17 aa   mov	x0, x23
+0x1edf2ea10:  04 db 00 94   bl	j__objc_msgSend(x0, "person")
+0x1edf2ea14:  5c a3 3d 95   bl	_objc_claimAutoreleasedReturnValue_stub
+0x1edf2ea18:  f8 03 00 aa   mov	x24, x0
+0x1edf2ea1c:  c1 dc 00 94   bl	j__objc_msgSend(x0, "realName")
+0x1edf2ea20:  59 a3 3d 95   bl	_objc_claimAutoreleasedReturnValue_stub
+0x1edf2ea24:  f9 03 00 aa   mov	x25, x0
+0x1edf2ea28:  e2 03 14 aa   mov	x2, x20
+0x1edf2ea2c:  ed d6 00 94   bl	j__objc_msgSend(x0, "isEqualToString:")
+0x1edf2ea30:  fa 03 00 aa   mov	x26, x0
+0x1edf2ea34:  96 a3 3d 95   bl	_objc_release_x25_stub
+0x1edf2ea38:  9a 00 00 34   cbz	w26, loc_1edf2ea48 ; ⤵ 0x10
+0x1edf2ea3c:  e0 03 17 aa   mov	x0, x23
+0x1edf2ea40:  e2 07 40 f9   ldr	x2, [sp, #0x8]
+0x1edf2ea44:  ff e4 00 94   bl	j__objc_msgSend(x0, "setProgress:")
+0x1edf2ea48:  ; loc_1edf2ea48
+0x1edf2ea48:  8e a3 3d 95   bl	_objc_release_x24_stub
+0x1edf2ea4c:  ; loc_1edf2ea4c
+0x1edf2ea4c:  73 06 00 91   add	x19, x19, #0x1
+0x1edf2ea50:  df 02 13 eb   cmp	x22, x19
+0x1edf2ea54:  01 fc ff 54   b.ne	loc_1edf2e9d4 ; ⤴ -0x80
+0x1edf2ea58:  e2 43 00 91   add	x2, sp, #0x10
+0x1edf2ea5c:  e3 43 01 91   add	x3, sp, #0x50
+0x1edf2ea60:  e0 03 15 aa   mov	x0, x21
+0x1edf2ea64:  04 02 80 52   mov	w4, #0x10
+0x1edf2ea68:  7e cf 00 94   bl	j__objc_msgSend(x0, "countByEnumeratingWithState:objects:count:")
+0x1edf2ea6c:  f6 03 00 aa   mov	x22, x0
+0x1edf2ea70:  00 fb ff b5   cbnz	x0, loc_1edf2e9d0 ; ⤴ -0xa0
+0x1edf2ea74:  ; loc_1edf2ea74
+0x1edf2ea74:  7a a3 3d 95   bl	_objc_release_x21_stub
+0x1edf2ea78:  76 a3 3d 95   bl	_objc_release_x20_stub
+0x1edf2ea7c:  e8 07 40 f9   ldr	x8, [sp, #0x8]
+0x1edf2ea80:  8f a3 3d 95   bl	_objc_release_x8_stub
+0x1edf2ea84:  a8 03 5a f8   ldur	x8, [fp, #-0x60]
+0x1edf2ea88:  a9 bf 10 90   adrp	x9, 0x20f722000
+0x1edf2ea8c:  29 61 42 f9   ldr	x9, [x9, #0x4c0] ; _ptr.___stack_chk_guard
+0x1edf2ea90:  29 01 40 f9   ldr	x9, [x9]
+0x1edf2ea94:  3f 01 08 eb   cmp	x9, x8
+0x1edf2ea98:  21 01 00 54   b.ne	loc_1edf2eabc ; ⤵ 0x24
+0x1edf2ea9c:  fd 7b 53 a9   ldp	fp, lr, [sp, #0x130]
+0x1edf2eaa0:  f4 4f 52 a9   ldp	x20, x19, [sp, #0x120]
+0x1edf2eaa4:  f6 57 51 a9   ldp	x22, x21, [sp, #0x110]
+0x1edf2eaa8:  f8 5f 50 a9   ldp	x24, x23, [sp, #0x100]
+0x1edf2eaac:  fa 67 4f a9   ldp	x26, x25, [sp, #0xf0]
+0x1edf2eab0:  fc 6f 4e a9   ldp	x28, x27, [sp, #0xe0]
+0x1edf2eab4:  ff 03 05 91   add	sp, sp, #0x140
+0x1edf2eab8:  c0 03 5f d6   ret
+0x1edf2eabc:  ; loc_1edf2eabc
+0x1edf2eabc:  a8 a2 3d 95   bl	___stack_chk_fail_stub
+

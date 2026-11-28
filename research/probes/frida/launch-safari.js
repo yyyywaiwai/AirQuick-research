@@ -1,0 +1,1 @@
+ObjC.schedule(ObjC.mainQueue,()=>{const app=ObjC.classes.UIApplication.sharedApplication();send(app.$className);send(app.respondsToSelector_(ObjC.selector('launchApplicationWithIdentifier:suspended:')));try{app.launchApplicationWithIdentifier_suspended_('com.apple.mobilesafari',false);send('launch requested');}catch(e){send(String(e));}});

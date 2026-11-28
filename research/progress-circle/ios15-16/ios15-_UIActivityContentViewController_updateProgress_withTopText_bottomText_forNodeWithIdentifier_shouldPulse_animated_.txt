@@ -1,0 +1,856 @@
+
+-[UIActivityContentViewController updateProgress:withTopText:bottomText:forNodeWithIdentifier:shouldPulse:animated:]:
+0x19263ebc8:  ff 43 05 d1   sub	sp, sp, #0x150
+0x19263ebcc:  e9 23 0e 6d   stp	d9, d8, [sp, #0xe0]
+0x19263ebd0:  fc 6f 0f a9   stp	x28, x27, [sp, #0xf0]
+0x19263ebd4:  fa 67 10 a9   stp	x26, x25, [sp, #0x100]
+0x19263ebd8:  f8 5f 11 a9   stp	x24, x23, [sp, #0x110]
+0x19263ebdc:  f6 57 12 a9   stp	x22, x21, [sp, #0x120]
+0x19263ebe0:  f4 4f 13 a9   stp	x20, x19, [sp, #0x130]
+0x19263ebe4:  fd 7b 14 a9   stp	fp, lr, [sp, #0x140]
+0x19263ebe8:  fd 03 05 91   add	fp, sp, #0x140
+0x19263ebec:  e6 7b 00 b9   str	w6, [sp, #0x78]
+0x19263ebf0:  f8 03 05 aa   mov	x24, x5
+0x19263ebf4:  f5 03 04 aa   mov	x21, x4
+0x19263ebf8:  f4 03 03 aa   mov	x20, x3
+0x19263ebfc:  08 1c a0 4e   mov	v8.16b, v0.16b
+0x19263ec00:  fa 03 00 aa   mov	x26, x0
+0x19263ec04:  e0 03 02 aa   mov	x0, x2
+0x19263ec08:  0a 0f 38 95   bl	_objc_retain
+0x19263ec0c:  a0 83 16 f8   stur	x0, [fp, #-0x98]
+0x19263ec10:  e0 03 14 aa   mov	x0, x20
+0x19263ec14:  07 0f 38 95   bl	_objc_retain
+0x19263ec18:  f4 03 00 aa   mov	x20, x0
+0x19263ec1c:  33 60 2f f0   adrp	x19, 0x1f1245000
+0x19263ec20:  76 c6 40 f9   ldr	x22, [x19, #0x188] ; NSNumber
+0x19263ec24:  c8 2b 04 90   adrp	x8, 0x19abb6000
+0x19263ec28:  17 c9 18 91   add	x23, x8, #0x632 ; numberWithDouble:
+0x19263ec2c:  e0 03 15 aa   mov	x0, x21
+0x19263ec30:  00 0f 38 95   bl	_objc_retain
+0x19263ec34:  f9 03 00 aa   mov	x25, x0
+0x19263ec38:  e0 03 16 aa   mov	x0, x22
+0x19263ec3c:  e1 03 17 aa   mov	x1, x23
+0x19263ec40:  00 1d a8 4e   mov	v0.16b, v8.16b
+0x19263ec44:  ef 08 38 95   bl	_objc_msgSend
+0x19263ec48:  fd 03 1d aa   mov	fp, fp
+0x19263ec4c:  c5 14 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263ec50:  f7 03 00 aa   mov	x23, x0
+0x19263ec54:  28 60 2f f0   adrp	x8, 0x1f1245000
+0x19263ec58:  08 09 8f b9   ldrsw	x8, [x8, #0xf08] ; _OBJC_IVAR_$_UIActivityContentViewController._identifierToProgress
+0x19263ec5c:  5b 6b 68 f8   ldr	x27, [x26, x8]
+0x19263ec60:  08 9e 04 d0   adrp	x8, 0x19ba00000
+0x19263ec64:  15 11 11 91   add	x21, x8, #0x444 ; UUIDString
+0x19263ec68:  e0 03 19 aa   mov	x0, x25
+0x19263ec6c:  e1 03 15 aa   mov	x1, x21
+0x19263ec70:  e4 08 38 95   bl	_objc_msgSend
+0x19263ec74:  fd 03 1d aa   mov	fp, fp
+0x19263ec78:  ba 14 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263ec7c:  fc 03 00 aa   mov	x28, x0
+0x19263ec80:  e8 8d 04 f0   adrp	x8, 0x19b7fd000
+0x19263ec84:  16 11 3b 91   add	x22, x8, #0xec4 ; setObject:forKeyedSubscript:
+0x19263ec88:  e0 03 1b aa   mov	x0, x27
+0x19263ec8c:  e1 03 16 aa   mov	x1, x22
+0x19263ec90:  e2 03 17 aa   mov	x2, x23
+0x19263ec94:  e3 03 1c aa   mov	x3, x28
+0x19263ec98:  da 08 38 95   bl	_objc_msgSend
+0x19263ec9c:  e0 03 1c aa   mov	x0, x28
+0x19263eca0:  e0 0d 38 95   bl	_objc_release
+0x19263eca4:  e0 03 17 aa   mov	x0, x23
+0x19263eca8:  de 0d 38 95   bl	_objc_release
+0x19263ecac:  60 c6 40 f9   ldr	x0, [x19, #0x188]
+0x19263ecb0:  08 27 04 d0   adrp	x8, 0x19ab20000
+0x19263ecb4:  01 d1 3e 91   add	x1, x8, #0xfb4 ; numberWithBool:
+0x19263ecb8:  f8 83 00 b9   str	w24, [sp, #0x80]
+0x19263ecbc:  e2 03 18 aa   mov	x2, x24
+0x19263ecc0:  d0 08 38 95   bl	_objc_msgSend
+0x19263ecc4:  fd 03 1d aa   mov	fp, fp
+0x19263ecc8:  a6 14 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263eccc:  f7 03 00 aa   mov	x23, x0
+0x19263ecd0:  28 60 2f f0   adrp	x8, 0x1f1245000
+0x19263ecd4:  08 0d 8f b9   ldrsw	x8, [x8, #0xf0c] ; _OBJC_IVAR_$_UIActivityContentViewController._identifierToPulse
+0x19263ecd8:  5b 6b 68 f8   ldr	x27, [x26, x8]
+0x19263ecdc:  e0 03 19 aa   mov	x0, x25
+0x19263ece0:  e1 03 15 aa   mov	x1, x21
+0x19263ece4:  c7 08 38 95   bl	_objc_msgSend
+0x19263ece8:  fd 03 1d aa   mov	fp, fp
+0x19263ecec:  9d 14 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263ecf0:  fc 03 00 aa   mov	x28, x0
+0x19263ecf4:  e0 03 1b aa   mov	x0, x27
+0x19263ecf8:  e1 03 16 aa   mov	x1, x22
+0x19263ecfc:  e2 03 17 aa   mov	x2, x23
+0x19263ed00:  e3 03 1c aa   mov	x3, x28
+0x19263ed04:  bf 08 38 95   bl	_objc_msgSend
+0x19263ed08:  e0 03 1c aa   mov	x0, x28
+0x19263ed0c:  c5 0d 38 95   bl	_objc_release
+0x19263ed10:  e0 03 17 aa   mov	x0, x23
+0x19263ed14:  c3 0d 38 95   bl	_objc_release
+0x19263ed18:  28 60 2f f0   adrp	x8, 0x1f1245000
+0x19263ed1c:  08 11 8f b9   ldrsw	x8, [x8, #0xf10] ; _OBJC_IVAR_$_UIActivityContentViewController._identifierToSubtitle
+0x19263ed20:  57 6b 68 f8   ldr	x23, [x26, x8]
+0x19263ed24:  f9 4b 00 f9   str	x25, [sp, #0x90]
+0x19263ed28:  e0 03 19 aa   mov	x0, x25
+0x19263ed2c:  e1 03 15 aa   mov	x1, x21
+0x19263ed30:  b4 08 38 95   bl	_objc_msgSend
+0x19263ed34:  fd 03 1d aa   mov	fp, fp
+0x19263ed38:  8a 14 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263ed3c:  f5 03 00 aa   mov	x21, x0
+0x19263ed40:  e0 03 17 aa   mov	x0, x23
+0x19263ed44:  e1 03 16 aa   mov	x1, x22
+0x19263ed48:  e2 03 14 aa   mov	x2, x20
+0x19263ed4c:  f3 03 14 aa   mov	x19, x20
+0x19263ed50:  e3 03 15 aa   mov	x3, x21
+0x19263ed54:  ab 08 38 95   bl	_objc_msgSend
+0x19263ed58:  e0 03 15 aa   mov	x0, x21
+0x19263ed5c:  b1 0d 38 95   bl	_objc_release
+0x19263ed60:  48 2e 04 f0   adrp	x8, 0x19ac09000
+0x19263ed64:  01 11 03 91   add	x1, x8, #0xc4 ; dataSource
+0x19263ed68:  e0 03 1a aa   mov	x0, x26
+0x19263ed6c:  a5 08 38 95   bl	_objc_msgSend
+0x19263ed70:  fd 03 1d aa   mov	fp, fp
+0x19263ed74:  7b 14 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263ed78:  f6 03 00 aa   mov	x22, x0
+0x19263ed7c:  68 53 04 b0   adrp	x8, 0x19b0ab000
+0x19263ed80:  01 85 24 91   add	x1, x8, #0x921 ; airDropUUID
+0x19263ed84:  e0 03 1a aa   mov	x0, x26
+0x19263ed88:  9e 08 38 95   bl	_objc_msgSend
+0x19263ed8c:  fd 03 1d aa   mov	fp, fp
+0x19263ed90:  74 14 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263ed94:  f7 03 00 aa   mov	x23, x0
+0x19263ed98:  1f 00 00 f1   cmp	x0, #0
+0x19263ed9c:  22 03 80 9a   csel	x2, x25, x0, eq
+0x19263eda0:  c8 22 04 d0   adrp	x8, 0x19aa98000
+0x19263eda4:  01 3d 15 91   add	x1, x8, #0x54f ; indexPathForItemIdentifier:
+0x19263eda8:  e0 03 16 aa   mov	x0, x22
+0x19263edac:  95 08 38 95   bl	_objc_msgSend
+0x19263edb0:  fd 03 1d aa   mov	fp, fp
+0x19263edb4:  6b 14 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263edb8:  f4 03 00 aa   mov	x20, x0
+0x19263edbc:  e0 53 00 f9   str	x0, [sp, #0xa0]
+0x19263edc0:  e0 03 17 aa   mov	x0, x23
+0x19263edc4:  97 0d 38 95   bl	_objc_release
+0x19263edc8:  e0 03 16 aa   mov	x0, x22
+0x19263edcc:  95 0d 38 95   bl	_objc_release
+0x19263edd0:  28 4f 04 b0   adrp	x8, 0x19b023000
+0x19263edd4:  01 d9 21 91   add	x1, x8, #0x876 ; activityCollectionView
+0x19263edd8:  e0 03 1a aa   mov	x0, x26
+0x19263eddc:  89 08 38 95   bl	_objc_msgSend
+0x19263ede0:  fd 03 1d aa   mov	fp, fp
+0x19263ede4:  5f 14 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263ede8:  f7 03 00 aa   mov	x23, x0
+0x19263edec:  08 23 04 d0   adrp	x8, 0x19aaa0000
+0x19263edf0:  01 5d 03 91   add	x1, x8, #0xd7 ; cellForItemAtIndexPath:
+0x19263edf4:  e2 03 14 aa   mov	x2, x20
+0x19263edf8:  82 08 38 95   bl	_objc_msgSend
+0x19263edfc:  fd 03 1d aa   mov	fp, fp
+0x19263ee00:  58 14 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263ee04:  f4 03 00 aa   mov	x20, x0
+0x19263ee08:  e0 4f 00 f9   str	x0, [sp, #0x98]
+0x19263ee0c:  e0 03 17 aa   mov	x0, x23
+0x19263ee10:  84 0d 38 95   bl	_objc_release
+0x19263ee14:  08 22 04 f0   adrp	x8, 0x19aa81000
+0x19263ee18:  01 f9 2e 91   add	x1, x8, #0xbbe ; node
+0x19263ee1c:  e0 03 14 aa   mov	x0, x20
+0x19263ee20:  78 08 38 95   bl	_objc_msgSend
+0x19263ee24:  fd 03 1d aa   mov	fp, fp
+0x19263ee28:  4e 14 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263ee2c:  f4 03 00 aa   mov	x20, x0
+0x19263ee30:  c8 6a 04 f0   adrp	x8, 0x19b399000
+0x19263ee34:  1b 11 25 91   add	x27, x8, #0x944 ; traitCollection
+0x19263ee38:  e0 03 1a aa   mov	x0, x26
+0x19263ee3c:  e1 03 1b aa   mov	x1, x27
+0x19263ee40:  70 08 38 95   bl	_objc_msgSend
+0x19263ee44:  fd 03 1d aa   mov	fp, fp
+0x19263ee48:  46 14 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263ee4c:  fc 03 00 aa   mov	x28, x0
+0x19263ee50:  28 22 04 90   adrp	x8, 0x19aa82000
+0x19263ee54:  01 cd 3e 91   add	x1, x8, #0xfb3 ; layoutDirection
+0x19263ee58:  6a 08 38 95   bl	_objc_msgSend
+0x19263ee5c:  f5 03 00 aa   mov	x21, x0
+0x19263ee60:  e0 03 1c aa   mov	x0, x28
+0x19263ee64:  fc 03 13 aa   mov	x28, x19
+0x19263ee68:  b9 83 56 f8   ldur	x25, [fp, #-0x98]
+0x19263ee6c:  6d 0d 38 95   bl	_objc_release
+0x19263ee70:  e0 03 1a aa   mov	x0, x26
+0x19263ee74:  e1 03 1b aa   mov	x1, x27
+0x19263ee78:  62 08 38 95   bl	_objc_msgSend
+0x19263ee7c:  fd 03 1d aa   mov	fp, fp
+0x19263ee80:  38 14 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263ee84:  fa 03 00 aa   mov	x26, x0
+0x19263ee88:  28 3e 04 d0   adrp	x8, 0x19ae04000
+0x19263ee8c:  01 11 15 91   add	x1, x8, #0x544 ; preferredContentSizeCategory
+0x19263ee90:  5c 08 38 95   bl	_objc_msgSend
+0x19263ee94:  fd 03 1d aa   mov	fp, fp
+0x19263ee98:  32 14 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263ee9c:  fb 03 00 aa   mov	x27, x0
+0x19263eea0:  f9 38 64 96   bl	j__UIContentSizeCategoryIsAccessibilityCategory
+0x19263eea4:  e0 87 00 b9   str	w0, [sp, #0x84]
+0x19263eea8:  e0 03 1b aa   mov	x0, x27
+0x19263eeac:  5d 0d 38 95   bl	_objc_release
+0x19263eeb0:  e0 03 1a aa   mov	x0, x26
+0x19263eeb4:  5b 0d 38 95   bl	_objc_release
+0x19263eeb8:  e8 f1 2a f0   adrp	x8, 0x1e847d000
+0x19263eebc:  08 29 44 f9   ldr	x8, [x8, #0x850] ; __got._kCAGravityRight
+0x19263eec0:  e9 f1 2a f0   adrp	x9, 0x1e847d000
+0x19263eec4:  29 21 44 f9   ldr	x9, [x9, #0x840] ; __got._kCAGravityLeft
+0x19263eec8:  bf 06 00 f1   cmp	x21, #0x1
+0x19263eecc:  08 01 89 9a   csel	x8, x8, x9, eq
+0x19263eed0:  00 01 40 f9   ldr	x0, [x8]
+0x19263eed4:  e8 f1 2a f0   adrp	x8, 0x1e847d000
+0x19263eed8:  08 31 44 f9   ldr	x8, [x8, #0x860] ; __got._kCAGravityTopRight
+0x19263eedc:  e9 f1 2a f0   adrp	x9, 0x1e847d000
+0x19263eee0:  29 2d 44 f9   ldr	x9, [x9, #0x858] ; __got._kCAGravityTopLeft
+0x19263eee4:  13 01 89 9a   csel	x19, x8, x9, eq
+0x19263eee8:  e8 f1 2a f0   adrp	x8, 0x1e847d000
+0x19263eeec:  08 19 44 f9   ldr	x8, [x8, #0x830] ; __got._kCAGravityBottomRight
+0x19263eef0:  e9 f1 2a f0   adrp	x9, 0x1e847d000
+0x19263eef4:  29 15 44 f9   ldr	x9, [x9, #0x828] ; __got._kCAGravityBottomLeft
+0x19263eef8:  15 01 89 9a   csel	x21, x8, x9, eq
+0x19263eefc:  4d 0e 38 95   bl	_objc_retain
+0x19263ef00:  f6 03 00 aa   mov	x22, x0
+0x19263ef04:  60 02 40 f9   ldr	x0, [x19]
+0x19263ef08:  4a 0e 38 95   bl	_objc_retain
+0x19263ef0c:  f7 03 00 aa   mov	x23, x0
+0x19263ef10:  a0 02 40 f9   ldr	x0, [x21]
+0x19263ef14:  47 0e 38 95   bl	_objc_retain
+0x19263ef18:  f3 03 00 aa   mov	x19, x0
+0x19263ef1c:  3f 03 00 f1   cmp	x25, #0
+0x19263ef20:  e8 07 9f 1a   cset	w8, ne
+0x19263ef24:  e8 8b 00 b9   str	w8, [sp, #0x88]
+0x19263ef28:  9f 03 00 f1   cmp	x28, #0
+0x19263ef2c:  fb 17 9f 1a   cset	w27, eq
+0x19263ef30:  68 2d 04 f0   adrp	x8, 0x19abed000
+0x19263ef34:  01 11 1d 91   add	x1, x8, #0x744 ; nodeIdentifier
+0x19263ef38:  f8 03 14 aa   mov	x24, x20
+0x19263ef3c:  e0 03 14 aa   mov	x0, x20
+0x19263ef40:  30 08 38 95   bl	_objc_msgSend
+0x19263ef44:  fd 03 1d aa   mov	fp, fp
+0x19263ef48:  06 14 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263ef4c:  f5 03 00 aa   mov	x21, x0
+0x19263ef50:  c8 35 04 b0   adrp	x8, 0x19acf7000
+0x19263ef54:  01 11 27 91   add	x1, x8, #0x9c4 ; isEqual:
+0x19263ef58:  f4 4b 40 f9   ldr	x20, [sp, #0x90]
+0x19263ef5c:  e2 03 14 aa   mov	x2, x20
+0x19263ef60:  28 08 38 95   bl	_objc_msgSend
+0x19263ef64:  fa 03 00 aa   mov	x26, x0
+0x19263ef68:  e0 03 14 aa   mov	x0, x20
+0x19263ef6c:  f4 4f 40 f9   ldr	x20, [sp, #0x98]
+0x19263ef70:  2c 0d 38 95   bl	_objc_release
+0x19263ef74:  e0 03 15 aa   mov	x0, x21
+0x19263ef78:  f5 53 40 f9   ldr	x21, [sp, #0xa0]
+0x19263ef7c:  29 0d 38 95   bl	_objc_release
+0x19263ef80:  fa 48 00 34   cbz	w26, loc_19263f89c ; ⤵ 0x91c
+0x19263ef84:  e8 03 14 aa   mov	x8, x20
+0x19263ef88:  f4 03 1b aa   mov	x20, x27
+0x19263ef8c:  fb 8b 40 b9   ldr	w27, [sp, #0x88]
+0x19263ef90:  f3 4b 00 f9   str	x19, [sp, #0x90]
+0x19263ef94:  f7 e3 06 a9   stp	x23, x24, [sp, #0x68]
+0x19263ef98:  f6 33 00 f9   str	x22, [sp, #0x60]
+0x19263ef9c:  f6 03 08 aa   mov	x22, x8
+0x19263efa0:  35 03 1c aa   orr	x21, x25, x28
+0x19263efa4:  e0 03 08 aa   mov	x0, x8
+0x19263efa8:  22 0e 38 95   bl	_objc_retain
+0x19263efac:  fa 03 1c aa   mov	x26, x28
+0x19263efb0:  fc 03 00 aa   mov	x28, x0
+0x19263efb4:  fa 2f 00 f9   str	x26, [sp, #0x58]
+0x19263efb8:  55 17 00 b4   cbz	x21, loc_19263f2a0 ; ⤵ 0x2e8
+0x19263efbc:  f8 03 19 aa   mov	x24, x25
+0x19263efc0:  79 03 14 0a   and	w25, w27, w20
+0x19263efc4:  28 0b e8 d2   mov	x8, #0x4059000000000000
+0x19263efc8:  00 01 67 9e   fmov	d0, x8
+0x19263efcc:  08 56 04 90   adrp	x8, 0x19b0fe000
+0x19263efd0:  01 19 34 91   add	x1, x8, #0xd06 ; setProgress:animated:
+0x19263efd4:  00 19 60 1e   fdiv	d0, d8, d0
+0x19263efd8:  e0 03 1c aa   mov	x0, x28
+0x19263efdc:  e2 7b 40 b9   ldr	w2, [sp, #0x78]
+0x19263efe0:  08 08 38 95   bl	_objc_msgSend
+0x19263efe4:  08 23 04 90   adrp	x8, 0x19aa9e000
+0x19263efe8:  15 09 02 91   add	x21, x8, #0x82 ; unsignedIntValue
+0x19263efec:  e0 03 18 aa   mov	x0, x24
+0x19263eff0:  e1 03 15 aa   mov	x1, x21
+0x19263eff4:  03 08 38 95   bl	_objc_msgSend
+0x19263eff8:  f8 03 00 aa   mov	x24, x0
+0x19263effc:  3f 03 00 71   cmp	w25, #0
+0x19263f000:  02 10 9f 1a   csel	w2, w0, wzr, ne
+0x19263f004:  48 58 04 90   adrp	x8, 0x19b147000
+0x19263f008:  01 91 38 91   add	x1, x8, #0xe24 ; setMainLabelSlotID:
+0x19263f00c:  f3 3b 40 f9   ldr	x19, [sp, #0x70]
+0x19263f010:  e0 03 13 aa   mov	x0, x19
+0x19263f014:  fb 07 38 95   bl	_objc_msgSend
+0x19263f018:  e0 03 1a aa   mov	x0, x26
+0x19263f01c:  e1 03 15 aa   mov	x1, x21
+0x19263f020:  f8 07 38 95   bl	_objc_msgSend
+0x19263f024:  e2 03 00 aa   mov	x2, x0
+0x19263f028:  48 58 04 d0   adrp	x8, 0x19b149000
+0x19263f02c:  01 89 25 91   add	x1, x8, #0x962 ; setBottomLabelSlotID:
+0x19263f030:  e0 03 13 aa   mov	x0, x19
+0x19263f034:  e2 37 00 b9   str	w2, [sp, #0x34]
+0x19263f038:  f2 07 38 95   bl	_objc_msgSend
+0x19263f03c:  28 60 2f d0   adrp	x8, 0x1f1245000
+0x19263f040:  00 0d 41 f9   ldr	x0, [x8, #0x218] ; CAContext
+0x19263f044:  28 78 04 b0   adrp	x8, 0x19b544000
+0x19263f048:  01 7d 12 91   add	x1, x8, #0x49f ; objectForSlot:
+0x19263f04c:  e1 17 00 f9   str	x1, [sp, #0x28]
+0x19263f050:  e2 03 18 aa   mov	x2, x24
+0x19263f054:  eb 07 38 95   bl	_objc_msgSend
+0x19263f058:  fd 03 1d aa   mov	fp, fp
+0x19263f05c:  c1 13 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f060:  f3 03 00 aa   mov	x19, x0
+0x19263f064:  34 60 2f d0   adrp	x20, 0x1f1245000
+0x19263f068:  80 ba 40 f9   ldr	x0, [x20, #0x170] ; UIScreen
+0x19263f06c:  a8 39 04 90   adrp	x8, 0x19ad73000
+0x19263f070:  16 e5 1e 91   add	x22, x8, #0x7b9 ; mainScreen
+0x19263f074:  e1 03 16 aa   mov	x1, x22
+0x19263f078:  e2 07 38 95   bl	_objc_msgSend
+0x19263f07c:  fd 03 1d aa   mov	fp, fp
+0x19263f080:  b8 13 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f084:  fa 03 00 aa   mov	x26, x0
+0x19263f088:  28 7c 04 d0   adrp	x8, 0x19b5c5000
+0x19263f08c:  01 11 35 91   add	x1, x8, #0xd44 ; scale
+0x19263f090:  e1 47 00 f9   str	x1, [sp, #0x88]
+0x19263f094:  db 07 38 95   bl	_objc_msgSend
+0x19263f098:  08 1c a0 4e   mov	v8.16b, v0.16b
+0x19263f09c:  f7 87 40 b9   ldr	w23, [sp, #0x84]
+0x19263f0a0:  f3 db 03 a9   stp	x19, x22, [sp, #0x38]
+0x19263f0a4:  79 17 00 34   cbz	w25, loc_19263f390 ; ⤵ 0x2ec
+0x19263f0a8:  a8 67 04 f0   adrp	x8, 0x19b336000
+0x19263f0ac:  19 05 04 91   add	x25, x8, #0x101 ; displayNameSlotView
+0x19263f0b0:  e0 03 1c aa   mov	x0, x28
+0x19263f0b4:  e1 03 19 aa   mov	x1, x25
+0x19263f0b8:  d2 07 38 95   bl	_objc_msgSend
+0x19263f0bc:  fd 03 1d aa   mov	fp, fp
+0x19263f0c0:  a8 13 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f0c4:  f5 03 00 aa   mov	x21, x0
+0x19263f0c8:  a8 3e 04 b0   adrp	x8, 0x19ae14000
+0x19263f0cc:  18 11 37 91   add	x24, x8, #0xdc4 ; layer
+0x19263f0d0:  e1 03 18 aa   mov	x1, x24
+0x19263f0d4:  cb 07 38 95   bl	_objc_msgSend
+0x19263f0d8:  fd 03 1d aa   mov	fp, fp
+0x19263f0dc:  a1 13 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f0e0:  fb 03 00 aa   mov	x27, x0
+0x19263f0e4:  e8 6b 04 d0   adrp	x8, 0x19b3bd000
+0x19263f0e8:  01 11 17 91   add	x1, x8, #0x5c4 ; setContentsScale:
+0x19263f0ec:  e1 2b 00 f9   str	x1, [sp, #0x50]
+0x19263f0f0:  00 1d a8 4e   mov	v0.16b, v8.16b
+0x19263f0f4:  c3 07 38 95   bl	_objc_msgSend
+0x19263f0f8:  e0 03 1b aa   mov	x0, x27
+0x19263f0fc:  c9 0c 38 95   bl	_objc_release
+0x19263f100:  e0 03 15 aa   mov	x0, x21
+0x19263f104:  c7 0c 38 95   bl	_objc_release
+0x19263f108:  e0 03 1a aa   mov	x0, x26
+0x19263f10c:  c5 0c 38 95   bl	_objc_release
+0x19263f110:  80 ba 40 f9   ldr	x0, [x20, #0x170]
+0x19263f114:  e1 03 16 aa   mov	x1, x22
+0x19263f118:  ba 07 38 95   bl	_objc_msgSend
+0x19263f11c:  fd 03 1d aa   mov	fp, fp
+0x19263f120:  90 13 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f124:  f5 03 00 aa   mov	x21, x0
+0x19263f128:  e1 47 40 f9   ldr	x1, [sp, #0x88]
+0x19263f12c:  b5 07 38 95   bl	_objc_msgSend
+0x19263f130:  08 1c a0 4e   mov	v8.16b, v0.16b
+0x19263f134:  e0 03 1c aa   mov	x0, x28
+0x19263f138:  e1 03 19 aa   mov	x1, x25
+0x19263f13c:  b1 07 38 95   bl	_objc_msgSend
+0x19263f140:  fd 03 1d aa   mov	fp, fp
+0x19263f144:  87 13 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f148:  fa 03 00 aa   mov	x26, x0
+0x19263f14c:  e1 03 18 aa   mov	x1, x24
+0x19263f150:  ac 07 38 95   bl	_objc_msgSend
+0x19263f154:  fd 03 1d aa   mov	fp, fp
+0x19263f158:  82 13 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f15c:  fb 03 00 aa   mov	x27, x0
+0x19263f160:  e8 22 04 b0   adrp	x8, 0x19aa9c000
+0x19263f164:  14 39 07 91   add	x20, x8, #0x1ce ; setRasterizationScale:
+0x19263f168:  e1 03 14 aa   mov	x1, x20
+0x19263f16c:  00 1d a8 4e   mov	v0.16b, v8.16b
+0x19263f170:  a4 07 38 95   bl	_objc_msgSend
+0x19263f174:  e0 03 1b aa   mov	x0, x27
+0x19263f178:  aa 0c 38 95   bl	_objc_release
+0x19263f17c:  e0 03 1a aa   mov	x0, x26
+0x19263f180:  a8 0c 38 95   bl	_objc_release
+0x19263f184:  e0 03 15 aa   mov	x0, x21
+0x19263f188:  a6 0c 38 95   bl	_objc_release
+0x19263f18c:  e8 f1 2a d0   adrp	x8, 0x1e847d000
+0x19263f190:  08 11 44 f9   ldr	x8, [x8, #0x820] ; __got._kCAGravityBottom
+0x19263f194:  16 01 40 f9   ldr	x22, [x8]
+0x19263f198:  ff 02 00 71   cmp	w23, #0
+0x19263f19c:  e8 33 40 f9   ldr	x8, [sp, #0x60]
+0x19263f1a0:  15 11 96 9a   csel	x21, x8, x22, ne
+0x19263f1a4:  e0 03 1c aa   mov	x0, x28
+0x19263f1a8:  e1 03 19 aa   mov	x1, x25
+0x19263f1ac:  95 07 38 95   bl	_objc_msgSend
+0x19263f1b0:  fd 03 1d aa   mov	fp, fp
+0x19263f1b4:  6b 13 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f1b8:  fa 03 00 aa   mov	x26, x0
+0x19263f1bc:  e1 03 18 aa   mov	x1, x24
+0x19263f1c0:  90 07 38 95   bl	_objc_msgSend
+0x19263f1c4:  fd 03 1d aa   mov	fp, fp
+0x19263f1c8:  66 13 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f1cc:  fb 03 00 aa   mov	x27, x0
+0x19263f1d0:  68 25 04 90   adrp	x8, 0x19aaeb000
+0x19263f1d4:  01 ed 13 91   add	x1, x8, #0x4fb ; setContentsGravity:
+0x19263f1d8:  e1 27 00 f9   str	x1, [sp, #0x48]
+0x19263f1dc:  e2 03 15 aa   mov	x2, x21
+0x19263f1e0:  88 07 38 95   bl	_objc_msgSend
+0x19263f1e4:  e0 03 1b aa   mov	x0, x27
+0x19263f1e8:  8e 0c 38 95   bl	_objc_release
+0x19263f1ec:  e0 03 1a aa   mov	x0, x26
+0x19263f1f0:  8c 0c 38 95   bl	_objc_release
+0x19263f1f4:  e0 03 1c aa   mov	x0, x28
+0x19263f1f8:  e1 03 19 aa   mov	x1, x25
+0x19263f1fc:  81 07 38 95   bl	_objc_msgSend
+0x19263f200:  fd 03 1d aa   mov	fp, fp
+0x19263f204:  57 13 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f208:  f5 03 00 aa   mov	x21, x0
+0x19263f20c:  f8 3f 00 f9   str	x24, [sp, #0x78]
+0x19263f210:  e1 03 18 aa   mov	x1, x24
+0x19263f214:  7b 07 38 95   bl	_objc_msgSend
+0x19263f218:  fd 03 1d aa   mov	fp, fp
+0x19263f21c:  51 13 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f220:  fa 03 00 aa   mov	x26, x0
+0x19263f224:  28 2a 04 90   adrp	x8, 0x19ab83000
+0x19263f228:  18 11 2b 91   add	x24, x8, #0xac4 ; setContents:
+0x19263f22c:  e1 03 18 aa   mov	x1, x24
+0x19263f230:  e2 03 13 aa   mov	x2, x19
+0x19263f234:  73 07 38 95   bl	_objc_msgSend
+0x19263f238:  e0 03 1a aa   mov	x0, x26
+0x19263f23c:  79 0c 38 95   bl	_objc_release
+0x19263f240:  e0 03 15 aa   mov	x0, x21
+0x19263f244:  77 0c 38 95   bl	_objc_release
+0x19263f248:  e0 03 1c aa   mov	x0, x28
+0x19263f24c:  e1 03 19 aa   mov	x1, x25
+0x19263f250:  6c 07 38 95   bl	_objc_msgSend
+0x19263f254:  fd 03 1d aa   mov	fp, fp
+0x19263f258:  42 13 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f25c:  f5 03 00 aa   mov	x21, x0
+0x19263f260:  28 7f 04 f0   adrp	x8, 0x19b626000
+0x19263f264:  13 11 17 91   add	x19, x8, #0x5c4 ; setAlpha:
+0x19263f268:  00 10 6e 1e   fmov	d0, #1.00000000
+0x19263f26c:  e1 03 13 aa   mov	x1, x19
+0x19263f270:  64 07 38 95   bl	_objc_msgSend
+0x19263f274:  e0 03 15 aa   mov	x0, x21
+0x19263f278:  6a 0c 38 95   bl	_objc_release
+0x19263f27c:  a8 67 04 f0   adrp	x8, 0x19b336000
+0x19263f280:  01 6d 03 91   add	x1, x8, #0xdb ; titleSlotView
+0x19263f284:  e0 03 1c aa   mov	x0, x28
+0x19263f288:  5e 07 38 95   bl	_objc_msgSend
+0x19263f28c:  fd 03 1d aa   mov	fp, fp
+0x19263f290:  34 13 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f294:  fa 03 00 aa   mov	x26, x0
+0x19263f298:  e0 03 67 9e   fmov	d0, xzr
+0x19263f29c:  ba 00 00 14   b	loc_19263f584 ; ⤵ 0x2e8
+0x19263f2a0:  ; loc_19263f2a0
+0x19263f2a0:  a8 67 04 f0   adrp	x8, 0x19b336000
+0x19263f2a4:  13 a9 04 91   add	x19, x8, #0x12a ; subtitleSlotView
+0x19263f2a8:  e0 03 1c aa   mov	x0, x28
+0x19263f2ac:  e1 03 13 aa   mov	x1, x19
+0x19263f2b0:  54 07 38 95   bl	_objc_msgSend
+0x19263f2b4:  fd 03 1d aa   mov	fp, fp
+0x19263f2b8:  2a 13 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f2bc:  f5 03 00 aa   mov	x21, x0
+0x19263f2c0:  a8 3e 04 b0   adrp	x8, 0x19ae14000
+0x19263f2c4:  01 11 37 91   add	x1, x8, #0xdc4 ; layer
+0x19263f2c8:  4e 07 38 95   bl	_objc_msgSend
+0x19263f2cc:  fd 03 1d aa   mov	fp, fp
+0x19263f2d0:  24 13 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f2d4:  f8 03 00 aa   mov	x24, x0
+0x19263f2d8:  48 39 04 f0   adrp	x8, 0x19ad6a000
+0x19263f2dc:  01 11 3d 91   add	x1, x8, #0xf44 ; removeAllAnimations
+0x19263f2e0:  48 07 38 95   bl	_objc_msgSend
+0x19263f2e4:  e0 03 18 aa   mov	x0, x24
+0x19263f2e8:  4e 0c 38 95   bl	_objc_release
+0x19263f2ec:  e0 03 15 aa   mov	x0, x21
+0x19263f2f0:  4c 0c 38 95   bl	_objc_release
+0x19263f2f4:  e0 03 1c aa   mov	x0, x28
+0x19263f2f8:  e1 03 13 aa   mov	x1, x19
+0x19263f2fc:  41 07 38 95   bl	_objc_msgSend
+0x19263f300:  fd 03 1d aa   mov	fp, fp
+0x19263f304:  17 13 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f308:  f3 03 00 aa   mov	x19, x0
+0x19263f30c:  28 7f 04 f0   adrp	x8, 0x19b626000
+0x19263f310:  15 11 17 91   add	x21, x8, #0x5c4 ; setAlpha:
+0x19263f314:  e0 03 67 9e   fmov	d0, xzr
+0x19263f318:  e1 03 15 aa   mov	x1, x21
+0x19263f31c:  39 07 38 95   bl	_objc_msgSend
+0x19263f320:  e0 03 13 aa   mov	x0, x19
+0x19263f324:  3f 0c 38 95   bl	_objc_release
+0x19263f328:  a8 67 04 f0   adrp	x8, 0x19b336000
+0x19263f32c:  01 05 04 91   add	x1, x8, #0x101 ; displayNameSlotView
+0x19263f330:  e0 03 1c aa   mov	x0, x28
+0x19263f334:  33 07 38 95   bl	_objc_msgSend
+0x19263f338:  fd 03 1d aa   mov	fp, fp
+0x19263f33c:  09 13 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f340:  f3 03 00 aa   mov	x19, x0
+0x19263f344:  00 10 6e 1e   fmov	d0, #1.00000000
+0x19263f348:  e1 03 15 aa   mov	x1, x21
+0x19263f34c:  2d 07 38 95   bl	_objc_msgSend
+0x19263f350:  e0 03 13 aa   mov	x0, x19
+0x19263f354:  33 0c 38 95   bl	_objc_release
+0x19263f358:  a8 67 04 f0   adrp	x8, 0x19b336000
+0x19263f35c:  01 6d 03 91   add	x1, x8, #0xdb ; titleSlotView
+0x19263f360:  e0 03 1c aa   mov	x0, x28
+0x19263f364:  27 07 38 95   bl	_objc_msgSend
+0x19263f368:  fd 03 1d aa   mov	fp, fp
+0x19263f36c:  fd 12 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f370:  f3 03 00 aa   mov	x19, x0
+0x19263f374:  e0 03 67 9e   fmov	d0, xzr
+0x19263f378:  e1 03 15 aa   mov	x1, x21
+0x19263f37c:  21 07 38 95   bl	_objc_msgSend
+0x19263f380:  e0 03 13 aa   mov	x0, x19
+0x19263f384:  27 0c 38 95   bl	_objc_release
+0x19263f388:  f4 03 16 aa   mov	x20, x22
+0x19263f38c:  3d 01 00 14   b	loc_19263f880 ; ⤵ 0x4f4
+0x19263f390:  ; loc_19263f390
+0x19263f390:  a8 67 04 f0   adrp	x8, 0x19b336000
+0x19263f394:  1b 6d 03 91   add	x27, x8, #0xdb ; titleSlotView
+0x19263f398:  e0 03 1c aa   mov	x0, x28
+0x19263f39c:  e1 03 1b aa   mov	x1, x27
+0x19263f3a0:  18 07 38 95   bl	_objc_msgSend
+0x19263f3a4:  fd 03 1d aa   mov	fp, fp
+0x19263f3a8:  ee 12 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f3ac:  f5 03 00 aa   mov	x21, x0
+0x19263f3b0:  a8 3e 04 b0   adrp	x8, 0x19ae14000
+0x19263f3b4:  18 11 37 91   add	x24, x8, #0xdc4 ; layer
+0x19263f3b8:  e1 03 18 aa   mov	x1, x24
+0x19263f3bc:  11 07 38 95   bl	_objc_msgSend
+0x19263f3c0:  fd 03 1d aa   mov	fp, fp
+0x19263f3c4:  e7 12 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f3c8:  f9 03 00 aa   mov	x25, x0
+0x19263f3cc:  e8 6b 04 d0   adrp	x8, 0x19b3bd000
+0x19263f3d0:  01 11 17 91   add	x1, x8, #0x5c4 ; setContentsScale:
+0x19263f3d4:  e1 2b 00 f9   str	x1, [sp, #0x50]
+0x19263f3d8:  00 1d a8 4e   mov	v0.16b, v8.16b
+0x19263f3dc:  09 07 38 95   bl	_objc_msgSend
+0x19263f3e0:  e0 03 19 aa   mov	x0, x25
+0x19263f3e4:  0f 0c 38 95   bl	_objc_release
+0x19263f3e8:  e0 03 15 aa   mov	x0, x21
+0x19263f3ec:  0d 0c 38 95   bl	_objc_release
+0x19263f3f0:  e0 03 1a aa   mov	x0, x26
+0x19263f3f4:  0b 0c 38 95   bl	_objc_release
+0x19263f3f8:  80 ba 40 f9   ldr	x0, [x20, #0x170]
+0x19263f3fc:  e1 03 16 aa   mov	x1, x22
+0x19263f400:  00 07 38 95   bl	_objc_msgSend
+0x19263f404:  fd 03 1d aa   mov	fp, fp
+0x19263f408:  d6 12 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f40c:  f5 03 00 aa   mov	x21, x0
+0x19263f410:  e1 47 40 f9   ldr	x1, [sp, #0x88]
+0x19263f414:  fb 06 38 95   bl	_objc_msgSend
+0x19263f418:  08 1c a0 4e   mov	v8.16b, v0.16b
+0x19263f41c:  e0 03 1c aa   mov	x0, x28
+0x19263f420:  e1 03 1b aa   mov	x1, x27
+0x19263f424:  f7 06 38 95   bl	_objc_msgSend
+0x19263f428:  fd 03 1d aa   mov	fp, fp
+0x19263f42c:  cd 12 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f430:  f9 03 00 aa   mov	x25, x0
+0x19263f434:  e1 03 18 aa   mov	x1, x24
+0x19263f438:  f2 06 38 95   bl	_objc_msgSend
+0x19263f43c:  fd 03 1d aa   mov	fp, fp
+0x19263f440:  c8 12 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f444:  fa 03 00 aa   mov	x26, x0
+0x19263f448:  e8 22 04 b0   adrp	x8, 0x19aa9c000
+0x19263f44c:  14 39 07 91   add	x20, x8, #0x1ce ; setRasterizationScale:
+0x19263f450:  e1 03 14 aa   mov	x1, x20
+0x19263f454:  00 1d a8 4e   mov	v0.16b, v8.16b
+0x19263f458:  ea 06 38 95   bl	_objc_msgSend
+0x19263f45c:  e0 03 1a aa   mov	x0, x26
+0x19263f460:  f0 0b 38 95   bl	_objc_release
+0x19263f464:  e0 03 19 aa   mov	x0, x25
+0x19263f468:  ee 0b 38 95   bl	_objc_release
+0x19263f46c:  e0 03 15 aa   mov	x0, x21
+0x19263f470:  ec 0b 38 95   bl	_objc_release
+0x19263f474:  e8 f1 2a d0   adrp	x8, 0x1e847d000
+0x19263f478:  08 11 44 f9   ldr	x8, [x8, #0x820] ; __got._kCAGravityBottom
+0x19263f47c:  16 01 40 f9   ldr	x22, [x8]
+0x19263f480:  ff 02 00 71   cmp	w23, #0
+0x19263f484:  e8 37 40 f9   ldr	x8, [sp, #0x68]
+0x19263f488:  15 11 96 9a   csel	x21, x8, x22, ne
+0x19263f48c:  e0 03 1c aa   mov	x0, x28
+0x19263f490:  e1 03 1b aa   mov	x1, x27
+0x19263f494:  db 06 38 95   bl	_objc_msgSend
+0x19263f498:  fd 03 1d aa   mov	fp, fp
+0x19263f49c:  b1 12 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f4a0:  f9 03 00 aa   mov	x25, x0
+0x19263f4a4:  e1 03 18 aa   mov	x1, x24
+0x19263f4a8:  d6 06 38 95   bl	_objc_msgSend
+0x19263f4ac:  fd 03 1d aa   mov	fp, fp
+0x19263f4b0:  ac 12 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f4b4:  fa 03 00 aa   mov	x26, x0
+0x19263f4b8:  68 25 04 90   adrp	x8, 0x19aaeb000
+0x19263f4bc:  01 ed 13 91   add	x1, x8, #0x4fb ; setContentsGravity:
+0x19263f4c0:  e1 27 00 f9   str	x1, [sp, #0x48]
+0x19263f4c4:  e2 03 15 aa   mov	x2, x21
+0x19263f4c8:  ce 06 38 95   bl	_objc_msgSend
+0x19263f4cc:  e0 03 1a aa   mov	x0, x26
+0x19263f4d0:  d4 0b 38 95   bl	_objc_release
+0x19263f4d4:  e0 03 19 aa   mov	x0, x25
+0x19263f4d8:  d2 0b 38 95   bl	_objc_release
+0x19263f4dc:  e0 03 1c aa   mov	x0, x28
+0x19263f4e0:  e1 03 1b aa   mov	x1, x27
+0x19263f4e4:  c7 06 38 95   bl	_objc_msgSend
+0x19263f4e8:  fd 03 1d aa   mov	fp, fp
+0x19263f4ec:  9d 12 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f4f0:  f5 03 00 aa   mov	x21, x0
+0x19263f4f4:  f8 3f 00 f9   str	x24, [sp, #0x78]
+0x19263f4f8:  e1 03 18 aa   mov	x1, x24
+0x19263f4fc:  c1 06 38 95   bl	_objc_msgSend
+0x19263f500:  fd 03 1d aa   mov	fp, fp
+0x19263f504:  97 12 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f508:  f9 03 00 aa   mov	x25, x0
+0x19263f50c:  28 2a 04 90   adrp	x8, 0x19ab83000
+0x19263f510:  18 11 2b 91   add	x24, x8, #0xac4 ; setContents:
+0x19263f514:  e1 03 18 aa   mov	x1, x24
+0x19263f518:  e2 03 13 aa   mov	x2, x19
+0x19263f51c:  b9 06 38 95   bl	_objc_msgSend
+0x19263f520:  e0 03 19 aa   mov	x0, x25
+0x19263f524:  bf 0b 38 95   bl	_objc_release
+0x19263f528:  e0 03 15 aa   mov	x0, x21
+0x19263f52c:  bd 0b 38 95   bl	_objc_release
+0x19263f530:  a8 67 04 f0   adrp	x8, 0x19b336000
+0x19263f534:  01 05 04 91   add	x1, x8, #0x101 ; displayNameSlotView
+0x19263f538:  e0 03 1c aa   mov	x0, x28
+0x19263f53c:  b1 06 38 95   bl	_objc_msgSend
+0x19263f540:  fd 03 1d aa   mov	fp, fp
+0x19263f544:  87 12 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f548:  f5 03 00 aa   mov	x21, x0
+0x19263f54c:  28 7f 04 f0   adrp	x8, 0x19b626000
+0x19263f550:  13 11 17 91   add	x19, x8, #0x5c4 ; setAlpha:
+0x19263f554:  e0 03 67 9e   fmov	d0, xzr
+0x19263f558:  e1 03 13 aa   mov	x1, x19
+0x19263f55c:  a9 06 38 95   bl	_objc_msgSend
+0x19263f560:  e0 03 15 aa   mov	x0, x21
+0x19263f564:  af 0b 38 95   bl	_objc_release
+0x19263f568:  e0 03 1c aa   mov	x0, x28
+0x19263f56c:  e1 03 1b aa   mov	x1, x27
+0x19263f570:  a4 06 38 95   bl	_objc_msgSend
+0x19263f574:  fd 03 1d aa   mov	fp, fp
+0x19263f578:  7a 12 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f57c:  fa 03 00 aa   mov	x26, x0
+0x19263f580:  00 10 6e 1e   fmov	d0, #1.00000000
+0x19263f584:  ; loc_19263f584
+0x19263f584:  e1 03 13 aa   mov	x1, x19
+0x19263f588:  9e 06 38 95   bl	_objc_msgSend
+0x19263f58c:  f4 db 00 a9   stp	x20, x22, [sp, #0x8]
+0x19263f590:  f8 cf 01 a9   stp	x24, x19, [sp, #0x18]
+0x19263f594:  e0 03 1a aa   mov	x0, x26
+0x19263f598:  a2 0b 38 95   bl	_objc_release
+0x19263f59c:  28 60 2f d0   adrp	x8, 0x1f1245000
+0x19263f5a0:  00 0d 41 f9   ldr	x0, [x8, #0x218] ; CAContext
+0x19263f5a4:  e1 17 40 f9   ldr	x1, [sp, #0x28]
+0x19263f5a8:  e2 37 40 b9   ldr	w2, [sp, #0x34]
+0x19263f5ac:  95 06 38 95   bl	_objc_msgSend
+0x19263f5b0:  fd 03 1d aa   mov	fp, fp
+0x19263f5b4:  6b 12 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f5b8:  f7 03 00 aa   mov	x23, x0
+0x19263f5bc:  34 60 2f d0   adrp	x20, 0x1f1245000
+0x19263f5c0:  80 ba 40 f9   ldr	x0, [x20, #0x170] ; UIScreen
+0x19263f5c4:  f6 23 40 f9   ldr	x22, [sp, #0x40]
+0x19263f5c8:  e1 03 16 aa   mov	x1, x22
+0x19263f5cc:  8d 06 38 95   bl	_objc_msgSend
+0x19263f5d0:  fd 03 1d aa   mov	fp, fp
+0x19263f5d4:  63 12 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f5d8:  f5 03 00 aa   mov	x21, x0
+0x19263f5dc:  f9 47 40 f9   ldr	x25, [sp, #0x88]
+0x19263f5e0:  e1 03 19 aa   mov	x1, x25
+0x19263f5e4:  87 06 38 95   bl	_objc_msgSend
+0x19263f5e8:  08 1c a0 4e   mov	v8.16b, v0.16b
+0x19263f5ec:  a8 67 04 f0   adrp	x8, 0x19b336000
+0x19263f5f0:  1a a9 04 91   add	x26, x8, #0x12a ; subtitleSlotView
+0x19263f5f4:  e0 03 1c aa   mov	x0, x28
+0x19263f5f8:  e1 03 1a aa   mov	x1, x26
+0x19263f5fc:  81 06 38 95   bl	_objc_msgSend
+0x19263f600:  fd 03 1d aa   mov	fp, fp
+0x19263f604:  57 12 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f608:  fb 03 00 aa   mov	x27, x0
+0x19263f60c:  f8 3f 40 f9   ldr	x24, [sp, #0x78]
+0x19263f610:  e1 03 18 aa   mov	x1, x24
+0x19263f614:  7b 06 38 95   bl	_objc_msgSend
+0x19263f618:  fd 03 1d aa   mov	fp, fp
+0x19263f61c:  51 12 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f620:  f3 03 00 aa   mov	x19, x0
+0x19263f624:  e1 2b 40 f9   ldr	x1, [sp, #0x50]
+0x19263f628:  00 1d a8 4e   mov	v0.16b, v8.16b
+0x19263f62c:  75 06 38 95   bl	_objc_msgSend
+0x19263f630:  e0 03 13 aa   mov	x0, x19
+0x19263f634:  7b 0b 38 95   bl	_objc_release
+0x19263f638:  e0 03 1b aa   mov	x0, x27
+0x19263f63c:  79 0b 38 95   bl	_objc_release
+0x19263f640:  e0 03 15 aa   mov	x0, x21
+0x19263f644:  77 0b 38 95   bl	_objc_release
+0x19263f648:  80 ba 40 f9   ldr	x0, [x20, #0x170]
+0x19263f64c:  e1 03 16 aa   mov	x1, x22
+0x19263f650:  6c 06 38 95   bl	_objc_msgSend
+0x19263f654:  fd 03 1d aa   mov	fp, fp
+0x19263f658:  42 12 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f65c:  f3 03 00 aa   mov	x19, x0
+0x19263f660:  e1 03 19 aa   mov	x1, x25
+0x19263f664:  67 06 38 95   bl	_objc_msgSend
+0x19263f668:  08 1c a0 4e   mov	v8.16b, v0.16b
+0x19263f66c:  e0 03 1c aa   mov	x0, x28
+0x19263f670:  e1 03 1a aa   mov	x1, x26
+0x19263f674:  63 06 38 95   bl	_objc_msgSend
+0x19263f678:  fd 03 1d aa   mov	fp, fp
+0x19263f67c:  39 12 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f680:  f5 03 00 aa   mov	x21, x0
+0x19263f684:  e1 03 18 aa   mov	x1, x24
+0x19263f688:  5e 06 38 95   bl	_objc_msgSend
+0x19263f68c:  fd 03 1d aa   mov	fp, fp
+0x19263f690:  34 12 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f694:  fb 03 00 aa   mov	x27, x0
+0x19263f698:  e1 07 40 f9   ldr	x1, [sp, #0x8]
+0x19263f69c:  00 1d a8 4e   mov	v0.16b, v8.16b
+0x19263f6a0:  58 06 38 95   bl	_objc_msgSend
+0x19263f6a4:  e0 03 1b aa   mov	x0, x27
+0x19263f6a8:  5e 0b 38 95   bl	_objc_release
+0x19263f6ac:  e0 03 15 aa   mov	x0, x21
+0x19263f6b0:  5c 0b 38 95   bl	_objc_release
+0x19263f6b4:  e0 03 13 aa   mov	x0, x19
+0x19263f6b8:  5a 0b 38 95   bl	_objc_release
+0x19263f6bc:  e8 87 40 b9   ldr	w8, [sp, #0x84]
+0x19263f6c0:  1f 01 00 71   cmp	w8, #0
+0x19263f6c4:  e8 4b 40 f9   ldr	x8, [sp, #0x90]
+0x19263f6c8:  e9 0b 40 f9   ldr	x9, [sp, #0x10]
+0x19263f6cc:  13 11 89 9a   csel	x19, x8, x9, ne
+0x19263f6d0:  e0 03 1c aa   mov	x0, x28
+0x19263f6d4:  e1 03 1a aa   mov	x1, x26
+0x19263f6d8:  4a 06 38 95   bl	_objc_msgSend
+0x19263f6dc:  fd 03 1d aa   mov	fp, fp
+0x19263f6e0:  20 12 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f6e4:  f5 03 00 aa   mov	x21, x0
+0x19263f6e8:  e1 03 18 aa   mov	x1, x24
+0x19263f6ec:  45 06 38 95   bl	_objc_msgSend
+0x19263f6f0:  fd 03 1d aa   mov	fp, fp
+0x19263f6f4:  1b 12 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f6f8:  fb 03 00 aa   mov	x27, x0
+0x19263f6fc:  e1 27 40 f9   ldr	x1, [sp, #0x48]
+0x19263f700:  e2 03 13 aa   mov	x2, x19
+0x19263f704:  3f 06 38 95   bl	_objc_msgSend
+0x19263f708:  e0 03 1b aa   mov	x0, x27
+0x19263f70c:  45 0b 38 95   bl	_objc_release
+0x19263f710:  e0 03 15 aa   mov	x0, x21
+0x19263f714:  43 0b 38 95   bl	_objc_release
+0x19263f718:  e0 03 1c aa   mov	x0, x28
+0x19263f71c:  e1 03 1a aa   mov	x1, x26
+0x19263f720:  38 06 38 95   bl	_objc_msgSend
+0x19263f724:  fd 03 1d aa   mov	fp, fp
+0x19263f728:  0e 12 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f72c:  f3 03 00 aa   mov	x19, x0
+0x19263f730:  e1 03 18 aa   mov	x1, x24
+0x19263f734:  f4 13 40 f9   ldr	x20, [sp, #0x20]
+0x19263f738:  32 06 38 95   bl	_objc_msgSend
+0x19263f73c:  fd 03 1d aa   mov	fp, fp
+0x19263f740:  08 12 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f744:  f5 03 00 aa   mov	x21, x0
+0x19263f748:  e1 0f 40 f9   ldr	x1, [sp, #0x18]
+0x19263f74c:  e2 03 17 aa   mov	x2, x23
+0x19263f750:  2c 06 38 95   bl	_objc_msgSend
+0x19263f754:  e0 03 15 aa   mov	x0, x21
+0x19263f758:  32 0b 38 95   bl	_objc_release
+0x19263f75c:  e0 03 13 aa   mov	x0, x19
+0x19263f760:  30 0b 38 95   bl	_objc_release
+0x19263f764:  e0 03 1c aa   mov	x0, x28
+0x19263f768:  e1 03 1a aa   mov	x1, x26
+0x19263f76c:  25 06 38 95   bl	_objc_msgSend
+0x19263f770:  fd 03 1d aa   mov	fp, fp
+0x19263f774:  fb 11 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f778:  fb 03 00 aa   mov	x27, x0
+0x19263f77c:  e8 83 40 b9   ldr	w8, [sp, #0x80]
+0x19263f780:  f5 1f 40 f9   ldr	x21, [sp, #0x38]
+0x19263f784:  48 04 00 34   cbz	w8, loc_19263f80c ; ⤵ 0x88
+0x19263f788:  00 10 6e 1e   fmov	d0, #1.00000000
+0x19263f78c:  e0 03 1b aa   mov	x0, x27
+0x19263f790:  e1 03 14 aa   mov	x1, x20
+0x19263f794:  1b 06 38 95   bl	_objc_msgSend
+0x19263f798:  e0 03 1b aa   mov	x0, x27
+0x19263f79c:  21 0b 38 95   bl	_objc_release
+0x19263f7a0:  28 60 2f d0   adrp	x8, 0x1f1245000
+0x19263f7a4:  13 d5 40 f9   ldr	x19, [x8, #0x1a8] ; UIView
+0x19263f7a8:  e8 f1 2a d0   adrp	x8, 0x1e847d000
+0x19263f7ac:  08 31 43 f9   ldr	x8, [x8, #0x660] ; __got._OBJC_CLASS_$___NSStackBlock__
+0x19263f7b0:  a8 03 17 f8   stur	x8, [fp, #-0x90]
+0x19263f7b4:  e8 02 00 90   adrp	x8, 0x19269b000
+0x19263f7b8:  00 89 40 fd   ldr	d0, [x8, #0x110]
+0x19263f7bc:  a0 83 17 fc   stur	d0, [fp, #-0x88]
+0x19263f7c0:  08 00 00 90   adrp	x8, 0x19263f000
+0x19263f7c4:  08 01 24 91   add	x8, x8, #0x900 ; ___116-[UIActivityContentViewController updateProgress:withTopText:bottomText:forNodeWithIdentifier:shouldPulse:animated:]_block_invoke
+0x19263f7c8:  e9 f1 2a d0   adrp	x9, 0x1e847d000
+0x19263f7cc:  29 21 32 91   add	x9, x9, #0xc88 ; ___block_descriptor_40_e8_32s_e5_v8?0l
+0x19263f7d0:  a8 27 38 a9   stp	x8, x9, [fp, #-0x80]
+0x19263f7d4:  e0 03 1c aa   mov	x0, x28
+0x19263f7d8:  16 0c 38 95   bl	_objc_retain
+0x19263f7dc:  a0 03 19 f8   stur	x0, [fp, #-0x70]
+0x19263f7e0:  c8 30 04 b0   adrp	x8, 0x19ac58000
+0x19263f7e4:  01 2d 12 91   add	x1, x8, #0x48b ; animateWithDuration:delay:options:animations:completion:
+0x19263f7e8:  00 10 6d 1e   fmov	d0, #0.75000000
+0x19263f7ec:  e1 03 67 9e   fmov	d1, xzr
+0x19263f7f0:  a3 43 02 d1   sub	x3, fp, #0x90
+0x19263f7f4:  e0 03 13 aa   mov	x0, x19
+0x19263f7f8:  02 03 80 52   mov	w2, #0x18
+0x19263f7fc:  04 00 80 d2   mov	x4, #0
+0x19263f800:  00 06 38 95   bl	_objc_msgSend
+0x19263f804:  a0 03 59 f8   ldur	x0, [fp, #-0x70]
+0x19263f808:  18 00 00 14   b	loc_19263f868 ; ⤵ 0x60
+0x19263f80c:  ; loc_19263f80c
+0x19263f80c:  e0 03 1b aa   mov	x0, x27
+0x19263f810:  e1 3f 40 f9   ldr	x1, [sp, #0x78]
+0x19263f814:  fb 05 38 95   bl	_objc_msgSend
+0x19263f818:  fd 03 1d aa   mov	fp, fp
+0x19263f81c:  d1 11 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f820:  f3 03 00 aa   mov	x19, x0
+0x19263f824:  48 39 04 f0   adrp	x8, 0x19ad6a000
+0x19263f828:  01 11 3d 91   add	x1, x8, #0xf44 ; removeAllAnimations
+0x19263f82c:  f5 05 38 95   bl	_objc_msgSend
+0x19263f830:  e0 03 13 aa   mov	x0, x19
+0x19263f834:  fb 0a 38 95   bl	_objc_release
+0x19263f838:  e0 03 1b aa   mov	x0, x27
+0x19263f83c:  f9 0a 38 95   bl	_objc_release
+0x19263f840:  e0 03 1c aa   mov	x0, x28
+0x19263f844:  e1 03 1a aa   mov	x1, x26
+0x19263f848:  ee 05 38 95   bl	_objc_msgSend
+0x19263f84c:  fd 03 1d aa   mov	fp, fp
+0x19263f850:  c4 11 38 95   bl	_objc_retainAutoreleasedReturnValue
+0x19263f854:  f3 03 00 aa   mov	x19, x0
+0x19263f858:  00 10 6e 1e   fmov	d0, #1.00000000
+0x19263f85c:  e1 03 14 aa   mov	x1, x20
+0x19263f860:  e8 05 38 95   bl	_objc_msgSend
+0x19263f864:  e0 03 13 aa   mov	x0, x19
+0x19263f868:  ; loc_19263f868
+0x19263f868:  ee 0a 38 95   bl	_objc_release
+0x19263f86c:  e0 03 17 aa   mov	x0, x23
+0x19263f870:  ec 0a 38 95   bl	_objc_release
+0x19263f874:  e0 03 15 aa   mov	x0, x21
+0x19263f878:  ea 0a 38 95   bl	_objc_release
+0x19263f87c:  f4 4f 40 f9   ldr	x20, [sp, #0x98]
+0x19263f880:  ; loc_19263f880
+0x19263f880:  e0 03 1c aa   mov	x0, x28
+0x19263f884:  e7 0a 38 95   bl	_objc_release
+0x19263f888:  b9 83 56 f8   ldur	x25, [fp, #-0x98]
+0x19263f88c:  f5 53 40 f9   ldr	x21, [sp, #0xa0]
+0x19263f890:  fc db 45 a9   ldp	x28, x22, [sp, #0x58]
+0x19263f894:  f7 e3 46 a9   ldp	x23, x24, [sp, #0x68]
+0x19263f898:  f3 4b 40 f9   ldr	x19, [sp, #0x90]
+0x19263f89c:  ; loc_19263f89c
+0x19263f89c:  e0 03 13 aa   mov	x0, x19
+0x19263f8a0:  e0 0a 38 95   bl	_objc_release
+0x19263f8a4:  e0 03 17 aa   mov	x0, x23
+0x19263f8a8:  de 0a 38 95   bl	_objc_release
+0x19263f8ac:  e0 03 16 aa   mov	x0, x22
+0x19263f8b0:  dc 0a 38 95   bl	_objc_release
+0x19263f8b4:  e0 03 18 aa   mov	x0, x24
+0x19263f8b8:  da 0a 38 95   bl	_objc_release
+0x19263f8bc:  e0 03 14 aa   mov	x0, x20
+0x19263f8c0:  d8 0a 38 95   bl	_objc_release
+0x19263f8c4:  e0 03 15 aa   mov	x0, x21
+0x19263f8c8:  d6 0a 38 95   bl	_objc_release
+0x19263f8cc:  e0 03 1c aa   mov	x0, x28
+0x19263f8d0:  d4 0a 38 95   bl	_objc_release
+0x19263f8d4:  e0 03 19 aa   mov	x0, x25
+0x19263f8d8:  d2 0a 38 95   bl	_objc_release
+0x19263f8dc:  fd 7b 54 a9   ldp	fp, lr, [sp, #0x140]
+0x19263f8e0:  f4 4f 53 a9   ldp	x20, x19, [sp, #0x130]
+0x19263f8e4:  f6 57 52 a9   ldp	x22, x21, [sp, #0x120]
+0x19263f8e8:  f8 5f 51 a9   ldp	x24, x23, [sp, #0x110]
+0x19263f8ec:  fa 67 50 a9   ldp	x26, x25, [sp, #0x100]
+0x19263f8f0:  fc 6f 4f a9   ldp	x28, x27, [sp, #0xf0]
+0x19263f8f4:  e9 23 4e 6d   ldp	d9, d8, [sp, #0xe0]
+0x19263f8f8:  ff 43 05 91   add	sp, sp, #0x150
+0x19263f8fc:  c0 03 5f d6   ret
+

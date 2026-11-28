@@ -1,0 +1,48 @@
+
+-[SFPersonCollectionViewCell setProgress:]:
+0x1d0270f6c:  f8 5f bc a9   stp	x24, x23, [sp, #-0x40]!
+0x1d0270f70:  f6 57 01 a9   stp	x22, x21, [sp, #0x10]
+0x1d0270f74:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x1d0270f78:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x1d0270f7c:  fd c3 00 91   add	fp, sp, #0x30
+0x1d0270f80:  f6 03 02 aa   mov	x22, x2
+0x1d0270f84:  f4 03 00 aa   mov	x20, x0
+0x1d0270f88:  e0 03 02 aa   mov	x0, x2
+0x1d0270f8c:  17 91 27 96   bl	j__objc_retain
+0x1d0270f90:  f3 03 00 aa   mov	x19, x0
+0x1d0270f94:  08 c8 11 b0   adrp	x8, 0x1f3b71000
+0x1d0270f98:  08 31 81 b9   ldrsw	x8, [x8, #0x130] ; _OBJC_IVAR_$_SFPersonCollectionViewCell._progress
+0x1d0270f9c:  95 02 08 8b   add	x21, x20, x8
+0x1d0270fa0:  a3 02 40 f9   ldr	x3, [x21]
+0x1d0270fa4:  7f 00 00 eb   cmp	x3, x0
+0x1d0270fa8:  e0 02 00 54   b.eq	loc_1d0271004 ; ⤵ 0x5c
+0x1d0270fac:  08 c8 11 b0   adrp	x8, 0x1f3b71000
+0x1d0270fb0:  17 09 81 b9   ldrsw	x23, [x8, #0x108] ; _OBJC_IVAR_$_SFPersonCollectionViewCell._progressKeyPaths
+0x1d0270fb4:  82 6a 77 f8   ldr	x2, [x20, x23]
+0x1d0270fb8:  e8 6d e6 b0   adrp	x8, 0x19d02d000
+0x1d0270fbc:  01 2d 03 91   add	x1, x8, #0xcb ; removeObserverOfValuesForKeyPaths:ofObject:
+0x1d0270fc0:  e0 03 14 aa   mov	x0, x20
+0x1d0270fc4:  fa 90 27 96   bl	j__objc_msgSend
+0x1d0270fc8:  e0 03 15 aa   mov	x0, x21
+0x1d0270fcc:  e1 03 16 aa   mov	x1, x22
+0x1d0270fd0:  e3 3a 00 94   bl	j__objc_storeStrong
+0x1d0270fd4:  82 6a 77 f8   ldr	x2, [x20, x23]
+0x1d0270fd8:  a3 02 40 f9   ldr	x3, [x21]
+0x1d0270fdc:  e8 6d e6 b0   adrp	x8, 0x19d02d000
+0x1d0270fe0:  01 dd 03 91   add	x1, x8, #0xf7 ; addObserverOfValuesForKeyPaths:ofObject:
+0x1d0270fe4:  e0 03 14 aa   mov	x0, x20
+0x1d0270fe8:  f1 90 27 96   bl	j__objc_msgSend
+0x1d0270fec:  82 6a 77 f8   ldr	x2, [x20, x23]
+0x1d0270ff0:  a3 02 40 f9   ldr	x3, [x21]
+0x1d0270ff4:  e8 6d e6 b0   adrp	x8, 0x19d02d000
+0x1d0270ff8:  01 d5 04 91   add	x1, x8, #0x135 ; triggerKVOForKeyPaths:ofObject:
+0x1d0270ffc:  e0 03 14 aa   mov	x0, x20
+0x1d0271000:  eb 90 27 96   bl	j__objc_msgSend
+0x1d0271004:  ; loc_1d0271004
+0x1d0271004:  e0 03 13 aa   mov	x0, x19
+0x1d0271008:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0x1d027100c:  f4 4f 42 a9   ldp	x20, x19, [sp, #0x20]
+0x1d0271010:  f6 57 41 a9   ldp	x22, x21, [sp, #0x10]
+0x1d0271014:  f8 5f c4 a8   ldp	x24, x23, [sp], #0x40
+0x1d0271018:  f1 90 27 16   b	j__objc_release
+

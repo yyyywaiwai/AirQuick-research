@@ -1,0 +1,5 @@
+ivarCount=3
+first offset=8 type=
+field offset=16 type=nil
+last offset=32 type=
+mirrorFields=["first", "field", "last"]

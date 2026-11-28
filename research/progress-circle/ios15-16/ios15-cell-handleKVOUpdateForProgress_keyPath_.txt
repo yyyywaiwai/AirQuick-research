@@ -1,0 +1,201 @@
+
+-[SFPersonCollectionViewCell handleKVOUpdateForProgress:keyPath:]:
+0x1d0273c10:  f8 5f bc a9   stp	x24, x23, [sp, #-0x40]!
+0x1d0273c14:  f6 57 01 a9   stp	x22, x21, [sp, #0x10]
+0x1d0273c18:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x1d0273c1c:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x1d0273c20:  fd c3 00 91   add	fp, sp, #0x30
+0x1d0273c24:  f4 03 00 aa   mov	x20, x0
+0x1d0273c28:  e0 03 03 aa   mov	x0, x3
+0x1d0273c2c:  ef 85 27 96   bl	j__objc_retain
+0x1d0273c30:  f3 03 00 aa   mov	x19, x0
+0x1d0273c34:  e8 c7 11 d0   adrp	x8, 0x1f3b71000
+0x1d0273c38:  08 49 81 b9   ldrsw	x8, [x8, #0x148] ; _OBJC_IVAR_$_SFPersonCollectionViewCell._stateBeingRestored
+0x1d0273c3c:  98 6a 68 38   ldrb	w24, [x20, x8]
+0x1d0273c40:  1f 03 00 71   cmp	w24, #0
+0x1d0273c44:  f5 17 9f 1a   cset	w21, eq
+0x1d0273c48:  08 42 e5 90   adrp	x8, 0x19aab3000
+0x1d0273c4c:  16 11 2d 91   add	x22, x8, #0xb44 ; isEqualToString:
+0x1d0273c50:  62 7b 0e b0   adrp	x2, 0x1ed1e0000
+0x1d0273c54:  42 80 35 91   add	x2, x2, #0xd60 ; "userInfo.sendState"
+0x1d0273c58:  e1 03 16 aa   mov	x1, x22
+0x1d0273c5c:  d4 85 27 96   bl	j__objc_msgSend
+0x1d0273c60:  80 04 00 34   cbz	w0, loc_1d0273cf0 ; ⤵ 0x90
+0x1d0273c64:  e8 c7 11 d0   adrp	x8, 0x1f3b71000
+0x1d0273c68:  08 31 81 b9   ldrsw	x8, [x8, #0x130] ; _OBJC_IVAR_$_SFPersonCollectionViewCell._progress
+0x1d0273c6c:  96 02 08 8b   add	x22, x20, x8
+0x1d0273c70:  c0 02 40 f9   ldr	x0, [x22]
+0x1d0273c74:  c8 6d e6 b0   adrp	x8, 0x19d02c000
+0x1d0273c78:  01 1d 08 91   add	x1, x8, #0x207 ; sf_transferState
+0x1d0273c7c:  cc 85 27 96   bl	j__objc_msgSend
+0x1d0273c80:  1f 18 00 f1   cmp	x0, #0x6
+0x1d0273c84:  08 12 00 54   b.hi	loc_1d0273ec4 ; ⤵ 0x240
+0x1d0273c88:  08 00 00 90   adrp	x8, 0x1d0273000
+0x1d0273c8c:  08 01 3c 91   add	x8, x8, #0xf00 ; sub_1d0273f00
+0x1d0273c90:  09 00 00 10   adr	x9, 0x1d0273c90
+0x1d0273c94:  0a 79 a0 b8   ldrsw	x10, [x8, x0, lsl #0x2]
+0x1d0273c98:  29 01 0a 8b   add	x9, x9, x10
+0x1d0273c9c:  20 01 1f d6   br	x9
+0x1d0273ca0:  1f 03 00 71   cmp	w24, #0
+0x1d0273ca4:  f6 07 9f 1a   cset	w22, ne
+0x1d0273ca8:  e8 c7 11 d0   adrp	x8, 0x1f3b71000
+0x1d0273cac:  08 4d 81 b9   ldrsw	x8, [x8, #0x14c] ; _OBJC_IVAR_$_SFPersonCollectionViewCell._delegate
+0x1d0273cb0:  80 02 08 8b   add	x0, x20, x8
+0x1d0273cb4:  c9 c7 65 96   bl	j__objc_loadWeakRetained
+0x1d0273cb8:  f7 03 00 aa   mov	x23, x0
+0x1d0273cbc:  c8 6d e6 b0   adrp	x8, 0x19d02c000
+0x1d0273cc0:  01 b9 14 91   add	x1, x8, #0x52e ; personCollectionViewCellDidStartTransfer:
+0x1d0273cc4:  e2 03 14 aa   mov	x2, x20
+0x1d0273cc8:  b9 85 27 96   bl	j__objc_msgSend
+0x1d0273ccc:  e0 03 17 aa   mov	x0, x23
+0x1d0273cd0:  c3 85 27 96   bl	j__objc_release
+0x1d0273cd4:  c8 6d e6 d0   adrp	x8, 0x19d02d000
+0x1d0273cd8:  01 55 05 91   add	x1, x8, #0x155 ; setCellState:animated:silent:
+0x1d0273cdc:  e0 03 14 aa   mov	x0, x20
+0x1d0273ce0:  42 00 80 52   mov	w2, #0x2
+0x1d0273ce4:  e3 03 15 aa   mov	x3, x21
+0x1d0273ce8:  e4 03 16 aa   mov	x4, x22
+0x1d0273cec:  2c 00 00 14   b	loc_1d0273d9c ; ⤵ 0xb0
+0x1d0273cf0:  ; loc_1d0273cf0
+0x1d0273cf0:  62 7b 0e b0   adrp	x2, 0x1ed1e0000
+0x1d0273cf4:  42 00 36 91   add	x2, x2, #0xd80 ; "fractionCompleted"
+0x1d0273cf8:  e0 03 13 aa   mov	x0, x19
+0x1d0273cfc:  e1 03 16 aa   mov	x1, x22
+0x1d0273d00:  ab 85 27 96   bl	j__objc_msgSend
+0x1d0273d04:  00 0e 00 34   cbz	w0, loc_1d0273ec4 ; ⤵ 0x1c0
+0x1d0273d08:  e8 c7 11 d0   adrp	x8, 0x1f3b71000
+0x1d0273d0c:  08 39 81 b9   ldrsw	x8, [x8, #0x138] ; _OBJC_IVAR_$_SFPersonCollectionViewCell._circleProgressView
+0x1d0273d10:  96 6a 68 f8   ldr	x22, [x20, x8]
+0x1d0273d14:  e8 c7 11 d0   adrp	x8, 0x1f3b71000
+0x1d0273d18:  08 31 81 b9   ldrsw	x8, [x8, #0x130] ; _OBJC_IVAR_$_SFPersonCollectionViewCell._progress
+0x1d0273d1c:  80 6a 68 f8   ldr	x0, [x20, x8]
+0x1d0273d20:  28 ae e5 b0   adrp	x8, 0x19b838000
+0x1d0273d24:  01 c1 1e 91   add	x1, x8, #0x7b0 ; fractionCompleted
+0x1d0273d28:  a1 85 27 96   bl	j__objc_msgSend
+0x1d0273d2c:  e8 58 e5 b0   adrp	x8, 0x19ad90000
+0x1d0273d30:  01 75 06 91   add	x1, x8, #0x19d ; setProgress:animated:completion:
+0x1d0273d34:  e0 03 16 aa   mov	x0, x22
+0x1d0273d38:  e2 03 15 aa   mov	x2, x21
+0x1d0273d3c:  03 00 80 d2   mov	x3, #0
+0x1d0273d40:  9b 85 27 96   bl	j__objc_msgSend
+0x1d0273d44:  60 00 00 14   b	loc_1d0273ec4 ; ⤵ 0x180
+0x1d0273d48:  1f 03 00 71   cmp	w24, #0
+0x1d0273d4c:  e4 07 9f 1a   cset	w4, ne
+0x1d0273d50:  c8 6d e6 d0   adrp	x8, 0x19d02d000
+0x1d0273d54:  01 55 05 91   add	x1, x8, #0x155 ; setCellState:animated:silent:
+0x1d0273d58:  e0 03 14 aa   mov	x0, x20
+0x1d0273d5c:  22 00 80 52   mov	w2, #0x1
+0x1d0273d60:  0e 00 00 14   b	loc_1d0273d98 ; ⤵ 0x38
+0x1d0273d64:  1f 03 00 71   cmp	w24, #0
+0x1d0273d68:  e4 07 9f 1a   cset	w4, ne
+0x1d0273d6c:  c8 6d e6 d0   adrp	x8, 0x19d02d000
+0x1d0273d70:  01 55 05 91   add	x1, x8, #0x155 ; setCellState:animated:silent:
+0x1d0273d74:  e0 03 14 aa   mov	x0, x20
+0x1d0273d78:  42 00 80 52   mov	w2, #0x2
+0x1d0273d7c:  07 00 00 14   b	loc_1d0273d98 ; ⤵ 0x1c
+0x1d0273d80:  1f 03 00 71   cmp	w24, #0
+0x1d0273d84:  e4 07 9f 1a   cset	w4, ne
+0x1d0273d88:  c8 6d e6 d0   adrp	x8, 0x19d02d000
+0x1d0273d8c:  01 55 05 91   add	x1, x8, #0x155 ; setCellState:animated:silent:
+0x1d0273d90:  e0 03 14 aa   mov	x0, x20
+0x1d0273d94:  62 00 80 52   mov	w2, #0x3
+0x1d0273d98:  ; loc_1d0273d98
+0x1d0273d98:  e3 03 15 aa   mov	x3, x21
+0x1d0273d9c:  ; loc_1d0273d9c
+0x1d0273d9c:  84 85 27 96   bl	j__objc_msgSend
+0x1d0273da0:  49 00 00 14   b	loc_1d0273ec4 ; ⤵ 0x124
+0x1d0273da4:  c9 2e 00 94   bl	j__airdrop_ui_log
+0x1d0273da8:  fd 03 1d aa   mov	fp, fp
+0x1d0273dac:  95 85 27 96   bl	j__objc_retainAutoreleasedReturnValue
+0x1d0273db0:  f6 03 00 aa   mov	x22, x0
+0x1d0273db4:  41 00 80 52   mov	w1, #0x2
+0x1d0273db8:  d3 c6 8e 96   bl	j__os_log_type_enabled
+0x1d0273dbc:  20 09 00 35   cbnz	w0, loc_1d0273ee0 ; ⤵ 0x124
+0x1d0273dc0:  ; loc_1d0273dc0
+0x1d0273dc0:  1f 03 00 71   cmp	w24, #0
+0x1d0273dc4:  f7 07 9f 1a   cset	w23, ne
+0x1d0273dc8:  e0 03 16 aa   mov	x0, x22
+0x1d0273dcc:  84 85 27 96   bl	j__objc_release
+0x1d0273dd0:  c8 6d e6 d0   adrp	x8, 0x19d02d000
+0x1d0273dd4:  01 55 05 91   add	x1, x8, #0x155 ; setCellState:animated:silent:
+0x1d0273dd8:  e0 03 14 aa   mov	x0, x20
+0x1d0273ddc:  a2 00 80 52   mov	w2, #0x5
+0x1d0273de0:  e3 03 15 aa   mov	x3, x21
+0x1d0273de4:  e4 03 17 aa   mov	x4, x23
+0x1d0273de8:  12 00 00 14   b	loc_1d0273e30 ; ⤵ 0x48
+0x1d0273dec:  b7 2e 00 94   bl	j__airdrop_ui_log
+0x1d0273df0:  fd 03 1d aa   mov	fp, fp
+0x1d0273df4:  83 85 27 96   bl	j__objc_retainAutoreleasedReturnValue
+0x1d0273df8:  f7 03 00 aa   mov	x23, x0
+0x1d0273dfc:  41 00 80 52   mov	w1, #0x2
+0x1d0273e00:  c1 c6 8e 96   bl	j__os_log_type_enabled
+0x1d0273e04:  60 07 00 35   cbnz	w0, loc_1d0273ef0 ; ⤵ 0xec
+0x1d0273e08:  ; loc_1d0273e08
+0x1d0273e08:  1f 03 00 71   cmp	w24, #0
+0x1d0273e0c:  f6 07 9f 1a   cset	w22, ne
+0x1d0273e10:  e0 03 17 aa   mov	x0, x23
+0x1d0273e14:  72 85 27 96   bl	j__objc_release
+0x1d0273e18:  c8 6d e6 d0   adrp	x8, 0x19d02d000
+0x1d0273e1c:  01 55 05 91   add	x1, x8, #0x155 ; setCellState:animated:silent:
+0x1d0273e20:  e0 03 14 aa   mov	x0, x20
+0x1d0273e24:  c2 00 80 52   mov	w2, #0x6
+0x1d0273e28:  e3 03 15 aa   mov	x3, x21
+0x1d0273e2c:  e4 03 16 aa   mov	x4, x22
+0x1d0273e30:  ; loc_1d0273e30
+0x1d0273e30:  5f 85 27 96   bl	j__objc_msgSend
+0x1d0273e34:  e8 c7 11 d0   adrp	x8, 0x1f3b71000
+0x1d0273e38:  08 39 81 b9   ldrsw	x8, [x8, #0x138] ; _OBJC_IVAR_$_SFPersonCollectionViewCell._circleProgressView
+0x1d0273e3c:  80 6a 68 f8   ldr	x0, [x20, x8]
+0x1d0273e40:  e8 58 e5 b0   adrp	x8, 0x19ad90000
+0x1d0273e44:  01 75 06 91   add	x1, x8, #0x19d ; setProgress:animated:completion:
+0x1d0273e48:  e0 03 67 9e   fmov	d0, xzr
+0x1d0273e4c:  e2 03 15 aa   mov	x2, x21
+0x1d0273e50:  03 00 80 d2   mov	x3, #0
+0x1d0273e54:  56 85 27 96   bl	j__objc_msgSend
+0x1d0273e58:  e8 c7 11 d0   adrp	x8, 0x1f3b71000
+0x1d0273e5c:  08 4d 81 b9   ldrsw	x8, [x8, #0x14c] ; _OBJC_IVAR_$_SFPersonCollectionViewCell._delegate
+0x1d0273e60:  80 02 08 8b   add	x0, x20, x8
+0x1d0273e64:  5d c7 65 96   bl	j__objc_loadWeakRetained
+0x1d0273e68:  f5 03 00 aa   mov	x21, x0
+0x1d0273e6c:  c8 6d e6 b0   adrp	x8, 0x19d02c000
+0x1d0273e70:  01 61 15 91   add	x1, x8, #0x558 ; personCollectionViewCellDidTerminateTransfer:
+0x1d0273e74:  10 00 00 14   b	loc_1d0273eb4 ; ⤵ 0x40
+0x1d0273e78:  1f 03 00 71   cmp	w24, #0
+0x1d0273e7c:  e4 07 9f 1a   cset	w4, ne
+0x1d0273e80:  c8 6d e6 d0   adrp	x8, 0x19d02d000
+0x1d0273e84:  01 55 05 91   add	x1, x8, #0x155 ; setCellState:animated:silent:
+0x1d0273e88:  e0 03 14 aa   mov	x0, x20
+0x1d0273e8c:  82 00 80 52   mov	w2, #0x4
+0x1d0273e90:  e3 03 15 aa   mov	x3, x21
+0x1d0273e94:  46 85 27 96   bl	j__objc_msgSend
+0x1d0273e98:  e8 c7 11 d0   adrp	x8, 0x1f3b71000
+0x1d0273e9c:  08 4d 81 b9   ldrsw	x8, [x8, #0x14c] ; _OBJC_IVAR_$_SFPersonCollectionViewCell._delegate
+0x1d0273ea0:  80 02 08 8b   add	x0, x20, x8
+0x1d0273ea4:  4d c7 65 96   bl	j__objc_loadWeakRetained
+0x1d0273ea8:  f5 03 00 aa   mov	x21, x0
+0x1d0273eac:  c8 6d e6 b0   adrp	x8, 0x19d02c000
+0x1d0273eb0:  01 19 16 91   add	x1, x8, #0x586 ; personCollectionViewCellDidFinishTransfer:
+0x1d0273eb4:  ; loc_1d0273eb4
+0x1d0273eb4:  e2 03 14 aa   mov	x2, x20
+0x1d0273eb8:  3d 85 27 96   bl	j__objc_msgSend
+0x1d0273ebc:  e0 03 15 aa   mov	x0, x21
+0x1d0273ec0:  47 85 27 96   bl	j__objc_release
+0x1d0273ec4:  ; loc_1d0273ec4
+0x1d0273ec4:  e0 03 13 aa   mov	x0, x19
+0x1d0273ec8:  45 85 27 96   bl	j__objc_release
+0x1d0273ecc:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0x1d0273ed0:  f4 4f 42 a9   ldp	x20, x19, [sp, #0x20]
+0x1d0273ed4:  f6 57 41 a9   ldp	x22, x21, [sp, #0x10]
+0x1d0273ed8:  f8 5f c4 a8   ldp	x24, x23, [sp], #0x40
+0x1d0273edc:  c0 03 5f d6   ret
+0x1d0273ee0:  ; loc_1d0273ee0
+0x1d0273ee0:  e0 03 14 aa   mov	x0, x20
+0x1d0273ee4:  e1 03 16 aa   mov	x1, x22
+0x1d0273ee8:  8c 2c 00 94   bl	-[SFPersonCollectionViewCell handleKVOUpdateForProgress:keyPath:].cold.1
+0x1d0273eec:  b5 ff ff 17   b	loc_1d0273dc0 ; ⤴ -0x12c
+0x1d0273ef0:  ; loc_1d0273ef0
+0x1d0273ef0:  e0 03 16 aa   mov	x0, x22
+0x1d0273ef4:  e1 03 17 aa   mov	x1, x23
+0x1d0273ef8:  ab 2c 00 94   bl	-[SFPersonCollectionViewCell handleKVOUpdateForProgress:keyPath:].cold.2
+0x1d0273efc:  c3 ff ff 17   b	loc_1d0273e08 ; ⤴ -0xf4
+

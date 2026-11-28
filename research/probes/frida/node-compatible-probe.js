@@ -1,0 +1,17 @@
+const Node = ObjC.classes.SFAirDropNode;
+const node = Node.alloc().init();
+const uuid = ObjC.classes.NSUUID.UUID();
+node.setNodeIdentifier_(uuid);
+node.setEndpointUUID_(uuid);
+node.setDisplayName_('AirQuick Probe');
+node.setRealName_('AirQuick Probe');
+node.setModel_('Android');
+send({step:'node',className:node.$className,id:node.nodeIdentifier().toString(),display:node.displayName().toString()});
+const create = new NativeFunction(Module.getGlobalExportByName('dispatch_queue_create'),'pointer',['pointer','pointer']);
+const queue = create(Memory.allocUtf8String('dev.airquick.node-probe'),ptr(0));
+const controller = ObjC.classes.SDShareSheetAirDropController.alloc().initWithSessionID_queue_('airquick-probe',queue);
+const arr=ObjC.classes.NSArray.arrayWithObject_(node);
+send({step:'before-set',controller:controller.$className});
+controller.setAvailableNodes_(arr);
+const result=controller.availableNodes();
+send({step:'after-set',count:Number(result.count()),className:result.objectAtIndex_(0).$className,id:result.objectAtIndex_(0).nodeIdentifier().toString()});

@@ -1,0 +1,60 @@
+
+-[SFAirDropActivityViewController subscribeToProgresses]:
+0x1d02656a0:  ff 83 01 d1   sub	sp, sp, #0x60
+0x1d02656a4:  f6 57 03 a9   stp	x22, x21, [sp, #0x30]
+0x1d02656a8:  f4 4f 04 a9   stp	x20, x19, [sp, #0x40]
+0x1d02656ac:  fd 7b 05 a9   stp	fp, lr, [sp, #0x50]
+0x1d02656b0:  fd 43 01 91   add	fp, sp, #0x50
+0x1d02656b4:  68 c8 11 90   adrp	x8, 0x1f3b71000
+0x1d02656b8:  16 dd 80 b9   ldrsw	x22, [x8, #0xdc] ; _OBJC_IVAR_$_SFAirDropActivityViewController._progressToken
+0x1d02656bc:  08 68 76 f8   ldr	x8, [x0, x22]
+0x1d02656c0:  68 05 00 b5   cbnz	x8, loc_1d026576c ; ⤵ 0xac
+0x1d02656c4:  f3 03 00 aa   mov	x19, x0
+0x1d02656c8:  48 c8 11 f0   adrp	x8, 0x1f3b70000
+0x1d02656cc:  14 11 46 f9   ldr	x20, [x8, #0xc20] ; NSProgress
+0x1d02656d0:  48 c8 11 f0   adrp	x8, 0x1f3b70000
+0x1d02656d4:  08 dd 8f b9   ldrsw	x8, [x8, #0xfdc] ; _OBJC_IVAR_$_SFAirDropActivityViewController._sendingAppBundleID
+0x1d02656d8:  02 68 68 f8   ldr	x2, [x0, x8]
+0x1d02656dc:  48 c8 11 f0   adrp	x8, 0x1f3b70000
+0x1d02656e0:  08 fd 8f b9   ldrsw	x8, [x8, #0xffc] ; _OBJC_IVAR_$_SFAirDropActivityViewController._sessionID
+0x1d02656e4:  03 68 68 f8   ldr	x3, [x0, x8]
+0x1d02656e8:  28 6e e6 f0   adrp	x8, 0x19d02c000
+0x1d02656ec:  01 a5 06 91   add	x1, x8, #0x1a9 ; sf_publishingKeyForApp:sessionID:
+0x1d02656f0:  e0 03 14 aa   mov	x0, x20
+0x1d02656f4:  2e bf 27 96   bl	j__objc_msgSend
+0x1d02656f8:  fd 03 1d aa   mov	fp, fp
+0x1d02656fc:  41 bf 27 96   bl	j__objc_retainAutoreleasedReturnValue
+0x1d0265700:  f5 03 00 aa   mov	x21, x0
+0x1d0265704:  c8 7b 0e b0   adrp	x8, 0x1ed1de000
+0x1d0265708:  08 41 44 f9   ldr	x8, [x8, #0x880] ; __got._OBJC_CLASS_$___NSStackBlock__
+0x1d026570c:  e8 07 00 f9   str	x8, [sp, #0x8]
+0x1d0265710:  e8 00 00 b0   adrp	x8, 0x1d0282000
+0x1d0265714:  00 f9 43 fd   ldr	d0, [x8, #0x7f0]
+0x1d0265718:  08 00 00 90   adrp	x8, 0x1d0265000
+0x1d026571c:  08 01 1e 91   add	x8, x8, #0x780 ; ___56-[SFAirDropActivityViewController subscribeToProgresses]_block_invoke
+0x1d0265720:  c9 7b 0e d0   adrp	x9, 0x1ed1df000
+0x1d0265724:  29 41 1c 91   add	x9, x9, #0x710 ; ___block_descriptor_40_e8_32s_e26_?<v?>16?0"NSProgress"8l
+0x1d0265728:  e0 0b 00 fd   str	d0, [sp, #0x10]
+0x1d026572c:  e8 a7 01 a9   stp	x8, x9, [sp, #0x18]
+0x1d0265730:  f3 17 00 f9   str	x19, [sp, #0x28]
+0x1d0265734:  08 44 e5 90   adrp	x8, 0x19aae5000
+0x1d0265738:  01 49 34 91   add	x1, x8, #0xd12 ; _addSubscriberForCategory:usingPublishingHandler:
+0x1d026573c:  e3 23 00 91   add	x3, sp, #0x8
+0x1d0265740:  e0 03 14 aa   mov	x0, x20
+0x1d0265744:  e2 03 15 aa   mov	x2, x21
+0x1d0265748:  19 bf 27 96   bl	j__objc_msgSend
+0x1d026574c:  fd 03 1d aa   mov	fp, fp
+0x1d0265750:  2c bf 27 96   bl	j__objc_retainAutoreleasedReturnValue
+0x1d0265754:  68 6a 76 f8   ldr	x8, [x19, x22]
+0x1d0265758:  60 6a 36 f8   str	x0, [x19, x22]
+0x1d026575c:  e0 03 08 aa   mov	x0, x8
+0x1d0265760:  1f bf 27 96   bl	j__objc_release
+0x1d0265764:  e0 03 15 aa   mov	x0, x21
+0x1d0265768:  1d bf 27 96   bl	j__objc_release
+0x1d026576c:  ; loc_1d026576c
+0x1d026576c:  fd 7b 45 a9   ldp	fp, lr, [sp, #0x50]
+0x1d0265770:  f4 4f 44 a9   ldp	x20, x19, [sp, #0x40]
+0x1d0265774:  f6 57 43 a9   ldp	x22, x21, [sp, #0x30]
+0x1d0265778:  ff 83 01 91   add	sp, sp, #0x60
+0x1d026577c:  c0 03 5f d6   ret
+

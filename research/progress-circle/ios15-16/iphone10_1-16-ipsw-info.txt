@@ -1,0 +1,38 @@
+
+[IPSW Info]
+===========
+Version        = 16.7.9
+BuildVersion   = 20H348
+OS Type        = Production
+FileSystem     = 087-86684-031.dmg
+SystemOS       = 087-86580-034.dmg
+AppOS          = 087-86715-034.dmg
+RestoreRamDisk = [087-86719-034.dmg 087-86622-034.dmg]
+
+Devices
+-------
+
+iPhone 8
+ > iPhone10,4_D201AP_20H348
+   - TimeStamp: 13 Feb 2024 21:16:15 PST
+   - KernelCache: kernelcache.release.iphone10
+   - CPU: A11 Bionic (ARMv8.2-A), ID: t8015
+   - BootLoaders
+       * iBEC.d20.RELEASE.im4p
+       * iBoot.d20.RELEASE.im4p
+       * iBSS.d20.RELEASE.im4p
+       * LLB.d20.RELEASE.im4p
+       * sep-firmware.d201.RELEASE.im4p
+
+iPhone 8
+ > iPhone10,1_D20AP_20H348
+   - TimeStamp: 13 Feb 2024 21:16:11 PST
+   - KernelCache: kernelcache.release.iphone10
+   - CPU: A11 Bionic (ARMv8.2-A), ID: t8015
+   - BootLoaders
+       * iBEC.d20.RELEASE.im4p
+       * iBoot.d20.RELEASE.im4p
+       * iBSS.d20.RELEASE.im4p
+       * LLB.d20.RELEASE.im4p
+       * sep-firmware.d20.RELEASE.im4p
+

@@ -1,0 +1,821 @@
+
+sub_24921d0cc:
+0x24921d0cc:  7f 23 03 d5   pacibsp
+0x24921d0d0:  fc 6f ba a9   stp	x28, x27, [sp, #-0x60]!
+0x24921d0d4:  fa 67 01 a9   stp	x26, x25, [sp, #0x10]
+0x24921d0d8:  f8 5f 02 a9   stp	x24, x23, [sp, #0x20]
+0x24921d0dc:  f6 57 03 a9   stp	x22, x21, [sp, #0x30]
+0x24921d0e0:  f4 4f 04 a9   stp	x20, x19, [sp, #0x40]
+0x24921d0e4:  fd 7b 05 a9   stp	fp, lr, [sp, #0x50]
+0x24921d0e8:  fd 43 01 91   add	fp, sp, #0x50
+0x24921d0ec:  ff 03 04 d1   sub	sp, sp, #0x100
+0x24921d0f0:  b4 83 15 f8   stur	x20, [fp, #-0xa8]
+0x24921d0f4:  a8 43 00 d1   sub	x8, fp, #0x10
+0x24921d0f8:  01 01 10 f8   stur	x1, [x8, #-0x100]
+0x24921d0fc:  f9 03 00 aa   mov	x25, x0
+0x24921d100:  00 00 80 d2   mov	x0, #0
+0x24921d104:  6e 2b 00 94   bl	sub_249227ebc
+0x24921d108:  a8 a3 00 d1   sub	x8, fp, #0x28
+0x24921d10c:  00 01 10 f8   stur	x0, [x8, #-0x100]
+0x24921d110:  e8 03 00 aa   mov	x8, x0
+0x24921d114:  10 8d 5f f8   ldr	x16, [x8, #-0x8]!
+0x24921d118:  f1 03 08 aa   mov	x17, x8
+0x24921d11c:  f1 c7 e5 f2   movk	x17, #0x2e3f, lsl #0x30
+0x24921d120:  30 1a c1 da   autda	x16, x17
+0x24921d124:  08 22 40 f9   ldr	x8, [x16, #0x40]
+0x24921d128:  e9 03 08 aa   mov	x9, x8
+0x24921d12c:  71 51 14 d0   adrp	x17, 0x271c4b000
+0x24921d130:  31 62 13 91   add	x17, x17, #0x4d8 ; _ptr._thread_chkstk_darwin
+0x24921d134:  30 02 40 f9   ldr	x16, [x17]
+0x24921d138:  11 0a 3f d7   blraa	x16, x17
+0x24921d13c:  e9 03 00 91   mov	x9, sp
+0x24921d140:  08 3d 00 91   add	x8, x8, #0xf
+0x24921d144:  08 ed 7c 92   and	x8, x8, #0xfffffffffffffff0
+0x24921d148:  28 01 08 cb   sub	x8, x9, x8
+0x24921d14c:  a9 23 00 d1   sub	x9, fp, #0x8
+0x24921d150:  28 01 10 f8   stur	x8, [x9, #-0x100]
+0x24921d154:  1f 01 00 91   mov	sp, x8
+0x24921d158:  20 52 12 b0   adrp	x0, 0x26dc62000
+0x24921d15c:  00 00 00 91   add	x0, x0, #0 ; data_26dc62000 (DeviceDiscoveryUI/__DATA.__data)
+0x24921d160:  41 01 00 b0   adrp	x1, 0x249246000
+0x24921d164:  21 c0 29 91   add	x1, x1, #0xa70
+0x24921d168:  64 d6 fb 97   bl	___swift_instantiateConcreteTypeFromMangledNameV2
+0x24921d16c:  10 8c 5f f8   ldr	x16, [x0, #-0x8]!
+0x24921d170:  f1 03 00 aa   mov	x17, x0
+0x24921d174:  f1 c7 e5 f2   movk	x17, #0x2e3f, lsl #0x30
+0x24921d178:  30 1a c1 da   autda	x16, x17
+0x24921d17c:  09 22 40 f9   ldr	x9, [x16, #0x40]
+0x24921d180:  28 3d 00 91   add	x8, x9, #0xf
+0x24921d184:  08 ed 7c 92   and	x8, x8, #0xfffffffffffffff0
+0x24921d188:  71 51 14 d0   adrp	x17, 0x271c4b000
+0x24921d18c:  31 62 13 91   add	x17, x17, #0x4d8 ; _ptr._thread_chkstk_darwin
+0x24921d190:  30 02 40 f9   ldr	x16, [x17]
+0x24921d194:  11 0a 3f d7   blraa	x16, x17
+0x24921d198:  e9 03 00 91   mov	x9, sp
+0x24921d19c:  28 01 08 cb   sub	x8, x9, x8
+0x24921d1a0:  a9 63 00 d1   sub	x9, fp, #0x18
+0x24921d1a4:  28 01 10 f8   stur	x8, [x9, #-0x100]
+0x24921d1a8:  1f 01 00 91   mov	sp, x8
+0x24921d1ac:  00 00 80 d2   mov	x0, #0
+0x24921d1b0:  30 07 ba 95   bl	_$s10Foundation4UUIDVMa_stub
+0x24921d1b4:  f7 03 00 aa   mov	x23, x0
+0x24921d1b8:  e9 03 00 aa   mov	x9, x0
+0x24921d1bc:  28 8d 5f f8   ldr	x8, [x9, #-0x8]!
+0x24921d1c0:  f0 03 08 aa   mov	x16, x8
+0x24921d1c4:  f1 03 09 aa   mov	x17, x9
+0x24921d1c8:  f1 c7 e5 f2   movk	x17, #0x2e3f, lsl #0x30
+0x24921d1cc:  30 1a c1 da   autda	x16, x17
+0x24921d1d0:  f1 03 10 aa   mov	x17, x16
+0x24921d1d4:  f1 47 c1 da   xpacd	x17
+0x24921d1d8:  1f 02 11 eb   cmp	x16, x17
+0x24921d1dc:  40 00 00 54   b.eq	loc_24921d1e4 ; ⤵ 0x8
+0x24921d1e0:  40 8e 38 d4   brk	#0xc472
+0x24921d1e4:  ; loc_24921d1e4
+0x24921d1e4:  f4 03 10 aa   mov	x20, x16
+0x24921d1e8:  f0 03 08 aa   mov	x16, x8
+0x24921d1ec:  f1 03 09 aa   mov	x17, x9
+0x24921d1f0:  f1 c7 e5 f2   movk	x17, #0x2e3f, lsl #0x30
+0x24921d1f4:  30 1a c1 da   autda	x16, x17
+0x24921d1f8:  08 22 40 f9   ldr	x8, [x16, #0x40]
+0x24921d1fc:  e9 03 08 aa   mov	x9, x8
+0x24921d200:  71 51 14 d0   adrp	x17, 0x271c4b000
+0x24921d204:  31 62 13 91   add	x17, x17, #0x4d8 ; _ptr._thread_chkstk_darwin
+0x24921d208:  30 02 40 f9   ldr	x16, [x17]
+0x24921d20c:  11 0a 3f d7   blraa	x16, x17
+0x24921d210:  e9 03 00 91   mov	x9, sp
+0x24921d214:  0a 3d 00 91   add	x10, x8, #0xf
+0x24921d218:  4c ed 7c 92   and	x12, x10, #0xfffffffffffffff0
+0x24921d21c:  29 01 0c cb   sub	x9, x9, x12
+0x24921d220:  a9 03 10 f8   stur	x9, [fp, #-0x100]
+0x24921d224:  3f 01 00 91   mov	sp, x9
+0x24921d228:  e9 03 08 aa   mov	x9, x8
+0x24921d22c:  71 51 14 d0   adrp	x17, 0x271c4b000
+0x24921d230:  31 62 13 91   add	x17, x17, #0x4d8 ; _ptr._thread_chkstk_darwin
+0x24921d234:  30 02 40 f9   ldr	x16, [x17]
+0x24921d238:  11 0a 3f d7   blraa	x16, x17
+0x24921d23c:  e9 03 00 91   mov	x9, sp
+0x24921d240:  29 01 0c cb   sub	x9, x9, x12
+0x24921d244:  a9 83 10 f8   stur	x9, [fp, #-0xf8]
+0x24921d248:  3f 01 00 91   mov	sp, x9
+0x24921d24c:  e9 03 08 aa   mov	x9, x8
+0x24921d250:  71 51 14 d0   adrp	x17, 0x271c4b000
+0x24921d254:  31 62 13 91   add	x17, x17, #0x4d8 ; _ptr._thread_chkstk_darwin
+0x24921d258:  30 02 40 f9   ldr	x16, [x17]
+0x24921d25c:  11 0a 3f d7   blraa	x16, x17
+0x24921d260:  e9 03 00 91   mov	x9, sp
+0x24921d264:  29 01 0c cb   sub	x9, x9, x12
+0x24921d268:  aa 83 00 d1   sub	x10, fp, #0x20
+0x24921d26c:  49 01 10 f8   stur	x9, [x10, #-0x100]
+0x24921d270:  3f 01 00 91   mov	sp, x9
+0x24921d274:  e9 03 08 aa   mov	x9, x8
+0x24921d278:  71 51 14 d0   adrp	x17, 0x271c4b000
+0x24921d27c:  31 62 13 91   add	x17, x17, #0x4d8 ; _ptr._thread_chkstk_darwin
+0x24921d280:  30 02 40 f9   ldr	x16, [x17]
+0x24921d284:  11 0a 3f d7   blraa	x16, x17
+0x24921d288:  e9 03 00 91   mov	x9, sp
+0x24921d28c:  29 01 0c cb   sub	x9, x9, x12
+0x24921d290:  a9 83 17 f8   stur	x9, [fp, #-0x88]
+0x24921d294:  3f 01 00 91   mov	sp, x9
+0x24921d298:  e9 03 08 aa   mov	x9, x8
+0x24921d29c:  71 51 14 d0   adrp	x17, 0x271c4b000
+0x24921d2a0:  31 62 13 91   add	x17, x17, #0x4d8 ; _ptr._thread_chkstk_darwin
+0x24921d2a4:  30 02 40 f9   ldr	x16, [x17]
+0x24921d2a8:  11 0a 3f d7   blraa	x16, x17
+0x24921d2ac:  e9 03 00 91   mov	x9, sp
+0x24921d2b0:  38 01 0c cb   sub	x24, x9, x12
+0x24921d2b4:  1f 03 00 91   mov	sp, x24
+0x24921d2b8:  e9 03 08 aa   mov	x9, x8
+0x24921d2bc:  71 51 14 d0   adrp	x17, 0x271c4b000
+0x24921d2c0:  31 62 13 91   add	x17, x17, #0x4d8 ; _ptr._thread_chkstk_darwin
+0x24921d2c4:  30 02 40 f9   ldr	x16, [x17]
+0x24921d2c8:  11 0a 3f d7   blraa	x16, x17
+0x24921d2cc:  e8 03 00 91   mov	x8, sp
+0x24921d2d0:  13 01 0c cb   sub	x19, x8, x12
+0x24921d2d4:  7f 02 00 91   mov	sp, x19
+0x24921d2d8:  00 00 80 d2   mov	x0, #0
+0x24921d2dc:  f1 06 ba 95   bl	_$s2os6LoggerVMa_stub
+0x24921d2e0:  f5 03 00 aa   mov	x21, x0
+0x24921d2e4:  e9 03 00 aa   mov	x9, x0
+0x24921d2e8:  28 8d 5f f8   ldr	x8, [x9, #-0x8]!
+0x24921d2ec:  f0 03 08 aa   mov	x16, x8
+0x24921d2f0:  f1 03 09 aa   mov	x17, x9
+0x24921d2f4:  f1 c7 e5 f2   movk	x17, #0x2e3f, lsl #0x30
+0x24921d2f8:  30 1a c1 da   autda	x16, x17
+0x24921d2fc:  f1 03 10 aa   mov	x17, x16
+0x24921d300:  f1 47 c1 da   xpacd	x17
+0x24921d304:  1f 02 11 eb   cmp	x16, x17
+0x24921d308:  40 00 00 54   b.eq	loc_24921d310 ; ⤵ 0x8
+0x24921d30c:  40 8e 38 d4   brk	#0xc472
+0x24921d310:  ; loc_24921d310
+0x24921d310:  fa 03 10 aa   mov	x26, x16
+0x24921d314:  f0 03 08 aa   mov	x16, x8
+0x24921d318:  f1 03 09 aa   mov	x17, x9
+0x24921d31c:  f1 c7 e5 f2   movk	x17, #0x2e3f, lsl #0x30
+0x24921d320:  30 1a c1 da   autda	x16, x17
+0x24921d324:  08 22 40 f9   ldr	x8, [x16, #0x40]
+0x24921d328:  e9 03 08 aa   mov	x9, x8
+0x24921d32c:  71 51 14 d0   adrp	x17, 0x271c4b000
+0x24921d330:  31 62 13 91   add	x17, x17, #0x4d8 ; _ptr._thread_chkstk_darwin
+0x24921d334:  30 02 40 f9   ldr	x16, [x17]
+0x24921d338:  11 0a 3f d7   blraa	x16, x17
+0x24921d33c:  e9 03 00 91   mov	x9, sp
+0x24921d340:  0a 3d 00 91   add	x10, x8, #0xf
+0x24921d344:  4c ed 7c 92   and	x12, x10, #0xfffffffffffffff0
+0x24921d348:  29 01 0c cb   sub	x9, x9, x12
+0x24921d34c:  a9 03 12 f8   stur	x9, [fp, #-0xe0]
+0x24921d350:  3f 01 00 91   mov	sp, x9
+0x24921d354:  e9 03 08 aa   mov	x9, x8
+0x24921d358:  71 51 14 d0   adrp	x17, 0x271c4b000
+0x24921d35c:  31 62 13 91   add	x17, x17, #0x4d8 ; _ptr._thread_chkstk_darwin
+0x24921d360:  30 02 40 f9   ldr	x16, [x17]
+0x24921d364:  11 0a 3f d7   blraa	x16, x17
+0x24921d368:  e9 03 00 91   mov	x9, sp
+0x24921d36c:  29 01 0c cb   sub	x9, x9, x12
+0x24921d370:  a9 83 11 f8   stur	x9, [fp, #-0xe8]
+0x24921d374:  3f 01 00 91   mov	sp, x9
+0x24921d378:  e9 03 08 aa   mov	x9, x8
+0x24921d37c:  71 51 14 d0   adrp	x17, 0x271c4b000
+0x24921d380:  31 62 13 91   add	x17, x17, #0x4d8 ; _ptr._thread_chkstk_darwin
+0x24921d384:  30 02 40 f9   ldr	x16, [x17]
+0x24921d388:  11 0a 3f d7   blraa	x16, x17
+0x24921d38c:  e8 03 00 91   mov	x8, sp
+0x24921d390:  1b 01 0c cb   sub	x27, x8, x12
+0x24921d394:  7f 03 00 91   mov	sp, x27
+0x24921d398:  28 52 12 b0   adrp	x8, 0x26dc62000
+0x24921d39c:  08 c5 45 f9   ldr	x8, [x8, #0xb88] ; data_26dc62b88 (DeviceDiscoveryUI/__DATA.__data)
+0x24921d3a0:  1f 05 00 b1   cmn	x8, #0x1
+0x24921d3a4:  21 4d 00 54   b.ne	loc_24921dd48 ; ⤵ 0x9a4
+0x24921d3a8:  ; loc_24921d3a8
+0x24921d3a8:  21 52 12 b0   adrp	x1, 0x26dc62000
+0x24921d3ac:  21 40 2e 91   add	x1, x1, #0xb90 ; data_26dc62b90 (DeviceDiscoveryUI/__DATA.__data)
+0x24921d3b0:  e0 03 15 aa   mov	x0, x21
+0x24921d3b4:  a0 d3 fb 97   bl	___swift_project_value_buffer
+0x24921d3b8:  e1 03 00 aa   mov	x1, x0
+0x24921d3bc:  e8 03 1a aa   mov	x8, x26
+0x24921d3c0:  09 0d 41 f8   ldr	x9, [x8, #0x10]!
+0x24921d3c4:  e0 03 1b aa   mov	x0, x27
+0x24921d3c8:  a1 a7 33 a9   stp	x1, x9, [fp, #-0xc8]
+0x24921d3cc:  e2 03 15 aa   mov	x2, x21
+0x24921d3d0:  a8 03 17 f8   stur	x8, [fp, #-0x90]
+0x24921d3d4:  f1 03 08 aa   mov	x17, x8
+0x24921d3d8:  51 77 fc f2   movk	x17, #0xe3ba, lsl #0x30
+0x24921d3dc:  31 09 3f d7   blraa	x9, x17
+0x24921d3e0:  fc 03 14 aa   mov	x28, x20
+0x24921d3e4:  96 0f 41 f8   ldr	x22, [x28, #0x10]!
+0x24921d3e8:  e0 03 13 aa   mov	x0, x19
+0x24921d3ec:  b9 03 13 f8   stur	x25, [fp, #-0xd0]
+0x24921d3f0:  e1 03 19 aa   mov	x1, x25
+0x24921d3f4:  e2 03 17 aa   mov	x2, x23
+0x24921d3f8:  f1 03 1c aa   mov	x17, x28
+0x24921d3fc:  51 77 fc f2   movk	x17, #0xe3ba, lsl #0x30
+0x24921d400:  d1 0a 3f d7   blraa	x22, x17
+0x24921d404:  e0 03 18 aa   mov	x0, x24
+0x24921d408:  e1 03 13 aa   mov	x1, x19
+0x24921d40c:  e2 03 17 aa   mov	x2, x23
+0x24921d410:  bc 03 15 f8   stur	x28, [fp, #-0xb0]
+0x24921d414:  b6 83 12 f8   stur	x22, [fp, #-0xd8]
+0x24921d418:  f1 03 1c aa   mov	x17, x28
+0x24921d41c:  51 77 fc f2   movk	x17, #0xe3ba, lsl #0x30
+0x24921d420:  d1 0a 3f d7   blraa	x22, x17
+0x24921d424:  e8 03 14 aa   mov	x8, x20
+0x24921d428:  09 0d 42 f8   ldr	x9, [x8, #0x20]!
+0x24921d42c:  a0 83 57 f8   ldur	x0, [fp, #-0x88]
+0x24921d430:  e1 03 13 aa   mov	x1, x19
+0x24921d434:  e2 03 17 aa   mov	x2, x23
+0x24921d438:  a8 83 14 f8   stur	x8, [fp, #-0xb8]
+0x24921d43c:  aa c3 00 d1   sub	x10, fp, #0x30
+0x24921d440:  49 01 10 f8   stur	x9, [x10, #-0x100]
+0x24921d444:  f1 03 08 aa   mov	x17, x8
+0x24921d448:  11 1b e9 f2   movk	x17, #0x48d8, lsl #0x30
+0x24921d44c:  31 09 3f d7   blraa	x9, x17
+0x24921d450:  b6 83 55 f8   ldur	x22, [fp, #-0xa8]
+0x24921d454:  ef 17 ba 95   bl	_swift_retain_x22_stub
+0x24921d458:  fc 03 14 aa   mov	x28, x20
+0x24921d45c:  f4 03 1b aa   mov	x20, x27
+0x24921d460:  88 06 ba 95   bl	_$s2os6LoggerV9logObjectSo03OS_a1_C0Cvg_stub
+0x24921d464:  f9 03 00 aa   mov	x25, x0
+0x24921d468:  aa 06 ba 95   bl	_$sSo13os_log_type_ta0A0E7defaultABvg_Z_stub
+0x24921d46c:  ba 03 16 f8   stur	x26, [fp, #-0xa0]
+0x24921d470:  fa 03 00 aa   mov	x26, x0
+0x24921d474:  01 1c 00 12   and	w1, w0, #0xff
+0x24921d478:  e0 03 19 aa   mov	x0, x25
+0x24921d47c:  c9 e0 b9 95   bl	_os_log_type_enabled_stub
+0x24921d480:  b5 83 16 f8   stur	x21, [fp, #-0x98]
+0x24921d484:  bc 03 11 f8   stur	x28, [fp, #-0xf0]
+0x24921d488:  a0 0d 00 34   cbz	w0, loc_24921d63c ; ⤵ 0x1b4
+0x24921d48c:  c0 02 80 52   mov	w0, #0x16
+0x24921d490:  01 00 80 92   mov	x1, #0xffffffffffffffff
+0x24921d494:  c3 07 ba 95   bl	_swift_slowAlloc_stub
+0x24921d498:  f5 03 00 aa   mov	x21, x0
+0x24921d49c:  00 08 80 52   mov	w0, #0x40
+0x24921d4a0:  01 00 80 92   mov	x1, #0xffffffffffffffff
+0x24921d4a4:  bf 07 ba 95   bl	_swift_slowAlloc_stub
+0x24921d4a8:  a8 e3 00 d1   sub	x8, fp, #0x38
+0x24921d4ac:  00 01 10 f8   stur	x0, [x8, #-0x100]
+0x24921d4b0:  a0 83 18 f8   stur	x0, [fp, #-0x78]
+0x24921d4b4:  08 01 00 d0   adrp	x8, 0x24923f000
+0x24921d4b8:  00 c1 42 fd   ldr	d0, [x8, #0x580]
+0x24921d4bc:  a0 02 00 bd   str	s0, [x21]
+0x24921d4c0:  00 52 12 d0   adrp	x0, 0x26dc5f000
+0x24921d4c4:  00 20 0e 91   add	x0, x0, #0x388 ; data_26dc5f388 (DeviceDiscoveryUI/__DATA.__data)
+0x24921d4c8:  10 76 0f b0   adrp	x16, 0x2680de000
+0x24921d4cc:  10 26 40 f9   ldr	x16, [x16, #0x48] ; _ptr.type metadata accessor for Foundation.UUID
+0x24921d4d0:  31 80 99 d2   mov	x17, #0xcc01
+0x24921d4d4:  30 02 c1 da   pacia	x16, x17
+0x24921d4d8:  e1 03 10 aa   mov	x1, x16
+0x24921d4dc:  10 76 0f b0   adrp	x16, 0x2680de000
+0x24921d4e0:  10 42 40 f9   ldr	x16, [x16, #0x80] ; _ptr.protocol conformance descriptor for Foundation.UUID : Swift.CustomStringConvertible in Foundation
+0x24921d4e4:  71 dd 98 d2   mov	x17, #0xc6eb
+0x24921d4e8:  30 0a c1 da   pacda	x16, x17
+0x24921d4ec:  e2 03 10 aa   mov	x2, x16
+0x24921d4f0:  2e 2b 00 94   bl	sub_2492281a8
+0x24921d4f4:  e1 03 00 aa   mov	x1, x0
+0x24921d4f8:  f4 03 18 aa   mov	x20, x24
+0x24921d4fc:  e0 03 17 aa   mov	x0, x23
+0x24921d500:  fc 15 ba 95   bl	_$ss23CustomStringConvertibleP11descriptionSSvgTj_stub
+0x24921d504:  f4 03 01 aa   mov	x20, x1
+0x24921d508:  a2 e3 01 d1   sub	x2, fp, #0x78
+0x24921d50c:  98 e4 fb 97   bl	sub_24911676c
+0x24921d510:  f3 03 16 aa   mov	x19, x22
+0x24921d514:  f6 03 00 aa   mov	x22, x0
+0x24921d518:  e0 03 14 aa   mov	x0, x20
+0x24921d51c:  15 07 ba 95   bl	_swift_bridgeObjectRelease_stub
+0x24921d520:  b6 42 00 f8   stur	x22, [x21, #0x4]
+0x24921d524:  08 04 81 52   mov	w8, #0x820
+0x24921d528:  a8 1a 00 79   strh	w8, [x21, #0xc]
+0x24921d52c:  68 0a 40 f9   ldr	x8, [x19, #0x10]
+0x24921d530:  49 52 12 f0   adrp	x9, 0x26dc68000
+0x24921d534:  29 e1 3d 91   add	x9, x9, #0xf78 ; data_26dc68f78 (DeviceDiscoveryUI/__DATA.__common)
+0x24921d538:  29 01 40 f9   ldr	x9, [x9]
+0x24921d53c:  08 69 69 38   ldrb	w8, [x8, x9]
+0x24921d540:  69 01 00 d0   adrp	x9, 0x24924b000
+0x24921d544:  29 01 26 91   add	x9, x9, #0x980 ; "applicationService"
+0x24921d548:  29 81 00 d1   sub	x9, x9, #0x20
+0x24921d54c:  29 01 41 b2   orr	x9, x9, #0x8000000000000000
+0x24921d550:  1f 05 00 71   cmp	w8, #0x1
+0x24921d554:  48 02 80 d2   mov	x8, #0x12
+0x24921d558:  08 00 fa f2   movk	x8, #0xd000, lsl #0x30
+0x24921d55c:  ea 2e 8d d2   mov	x10, #0x6977
+0x24921d560:  ca 2c ad f2   movk	x10, #0x6966, lsl #0x10
+0x24921d564:  2a e8 ce f2   movk	x10, #0x7741, lsl #0x20
+0x24921d568:  2a 4c ee f2   movk	x10, #0x7261, lsl #0x30
+0x24921d56c:  40 01 88 9a   csel	x0, x10, x8, eq
+0x24921d570:  a8 0c 80 d2   mov	x8, #0x65
+0x24921d574:  08 20 fd f2   movk	x8, #0xe900, lsl #0x30
+0x24921d578:  14 01 89 9a   csel	x20, x8, x9, eq
+0x24921d57c:  a2 e3 01 d1   sub	x2, fp, #0x78
+0x24921d580:  e1 03 14 aa   mov	x1, x20
+0x24921d584:  7a e4 fb 97   bl	sub_24911676c
+0x24921d588:  f6 03 00 aa   mov	x22, x0
+0x24921d58c:  e0 03 14 aa   mov	x0, x20
+0x24921d590:  f8 06 ba 95   bl	_swift_bridgeObjectRelease_stub
+0x24921d594:  b6 e2 00 f8   stur	x22, [x21, #0xe]
+0x24921d598:  f6 03 13 aa   mov	x22, x19
+0x24921d59c:  65 07 ba 95   bl	_swift_release_x22_stub
+0x24921d5a0:  93 8f 40 f8   ldr	x19, [x28, #0x8]!
+0x24921d5a4:  a0 83 57 f8   ldur	x0, [fp, #-0x88]
+0x24921d5a8:  e1 03 17 aa   mov	x1, x23
+0x24921d5ac:  f1 03 1c aa   mov	x17, x28
+0x24921d5b0:  11 9f e0 f2   movk	x17, #0x4f8, lsl #0x30
+0x24921d5b4:  71 0a 3f d7   blraa	x19, x17
+0x24921d5b8:  e0 03 18 aa   mov	x0, x24
+0x24921d5bc:  e1 03 17 aa   mov	x1, x23
+0x24921d5c0:  f1 03 1c aa   mov	x17, x28
+0x24921d5c4:  11 9f e0 f2   movk	x17, #0x4f8, lsl #0x30
+0x24921d5c8:  71 0a 3f d7   blraa	x19, x17
+0x24921d5cc:  60 f7 ff d0   adrp	x0, 0x24910b000
+0x24921d5d0:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x24921d5d4:  83 01 00 f0   adrp	x3, 0x249250000
+0x24921d5d8:  63 40 32 91   add	x3, x3, #0xc90 ; "decorate: nodeID=%s, serviceType=%s"
+0x24921d5dc:  42 1f 00 12   and	w2, w26, #0xff
+0x24921d5e0:  e1 03 19 aa   mov	x1, x25
+0x24921d5e4:  e4 03 15 aa   mov	x4, x21
+0x24921d5e8:  c5 02 80 52   mov	w5, #0x16
+0x24921d5ec:  39 df b9 95   bl	__os_log_impl_stub
+0x24921d5f0:  a8 7c 0f f0   adrp	x8, 0x2681b4000
+0x24921d5f4:  08 b1 42 f9   ldr	x8, [x8, #0x560] ; _ptr.type metadata for Any
+0x24921d5f8:  02 21 00 91   add	x2, x8, #0x8
+0x24921d5fc:  a8 e3 00 d1   sub	x8, fp, #0x38
+0x24921d600:  14 01 50 f8   ldur	x20, [x8, #-0x100]
+0x24921d604:  e0 03 14 aa   mov	x0, x20
+0x24921d608:  41 00 80 52   mov	w1, #0x2
+0x24921d60c:  b9 16 ba 95   bl	_swift_arrayDestroy_stub
+0x24921d610:  e0 03 14 aa   mov	x0, x20
+0x24921d614:  01 00 80 92   mov	x1, #0xffffffffffffffff
+0x24921d618:  02 00 80 92   mov	x2, #0xffffffffffffffff
+0x24921d61c:  65 07 ba 95   bl	_swift_slowDealloc_stub
+0x24921d620:  e0 03 15 aa   mov	x0, x21
+0x24921d624:  b5 83 56 f8   ldur	x21, [fp, #-0x98]
+0x24921d628:  01 00 80 92   mov	x1, #0xffffffffffffffff
+0x24921d62c:  02 00 80 92   mov	x2, #0xffffffffffffffff
+0x24921d630:  60 07 ba 95   bl	_swift_slowDealloc_stub
+0x24921d634:  c3 05 ba 95   bl	_objc_release_x25_stub
+0x24921d638:  0e 00 00 14   b	loc_24921d670 ; ⤵ 0x38
+0x24921d63c:  ; loc_24921d63c
+0x24921d63c:  3d 07 ba 95   bl	_swift_release_x22_stub
+0x24921d640:  c0 05 ba 95   bl	_objc_release_x25_stub
+0x24921d644:  93 8f 40 f8   ldr	x19, [x28, #0x8]!
+0x24921d648:  a0 83 57 f8   ldur	x0, [fp, #-0x88]
+0x24921d64c:  e1 03 17 aa   mov	x1, x23
+0x24921d650:  f1 03 1c aa   mov	x17, x28
+0x24921d654:  11 9f e0 f2   movk	x17, #0x4f8, lsl #0x30
+0x24921d658:  71 0a 3f d7   blraa	x19, x17
+0x24921d65c:  e0 03 18 aa   mov	x0, x24
+0x24921d660:  e1 03 17 aa   mov	x1, x23
+0x24921d664:  f1 03 1c aa   mov	x17, x28
+0x24921d668:  11 9f e0 f2   movk	x17, #0x4f8, lsl #0x30
+0x24921d66c:  71 0a 3f d7   blraa	x19, x17
+0x24921d670:  ; loc_24921d670
+0x24921d670:  bc 03 56 f8   ldur	x28, [fp, #-0xa0]
+0x24921d674:  e8 03 1c aa   mov	x8, x28
+0x24921d678:  1a 8d 40 f8   ldr	x26, [x8, #0x8]!
+0x24921d67c:  e0 03 1b aa   mov	x0, x27
+0x24921d680:  e1 03 15 aa   mov	x1, x21
+0x24921d684:  f1 03 08 aa   mov	x17, x8
+0x24921d688:  11 9f e0 f2   movk	x17, #0x4f8, lsl #0x30
+0x24921d68c:  51 0b 3f d7   blraa	x26, x17
+0x24921d690:  a9 03 57 f8   ldur	x9, [fp, #-0x90]
+0x24921d694:  49 77 fc f2   movk	x9, #0xe3ba, lsl #0x30
+0x24921d698:  d8 0a 40 f9   ldr	x24, [x22, #0x10]
+0x24921d69c:  48 52 12 f0   adrp	x8, 0x26dc68000
+0x24921d6a0:  08 e1 3d 91   add	x8, x8, #0xf78 ; data_26dc68f78 (DeviceDiscoveryUI/__DATA.__common)
+0x24921d6a4:  19 01 40 f9   ldr	x25, [x8]
+0x24921d6a8:  08 6b 79 38   ldrb	w8, [x24, x25]
+0x24921d6ac:  48 0a 00 34   cbz	w8, loc_24921d7f4 ; ⤵ 0x148
+0x24921d6b0:  b7 03 52 f8   ldur	x23, [fp, #-0xe0]
+0x24921d6b4:  e0 03 17 aa   mov	x0, x23
+0x24921d6b8:  a1 a3 73 a9   ldp	x1, x8, [fp, #-0xc8]
+0x24921d6bc:  e2 03 15 aa   mov	x2, x21
+0x24921d6c0:  09 09 3f d7   blraa	x8, x9
+0x24921d6c4:  53 17 ba 95   bl	_swift_retain_x22_stub
+0x24921d6c8:  f4 03 17 aa   mov	x20, x23
+0x24921d6cc:  ed 05 ba 95   bl	_$s2os6LoggerV9logObjectSo03OS_a1_C0Cvg_stub
+0x24921d6d0:  f3 03 00 aa   mov	x19, x0
+0x24921d6d4:  0b 06 ba 95   bl	_$sSo13os_log_type_ta0A0E5errorABvg_Z_stub
+0x24921d6d8:  f4 03 00 aa   mov	x20, x0
+0x24921d6dc:  01 1c 00 12   and	w1, w0, #0xff
+0x24921d6e0:  e0 03 13 aa   mov	x0, x19
+0x24921d6e4:  2f e0 b9 95   bl	_os_log_type_enabled_stub
+0x24921d6e8:  00 2e 00 34   cbz	w0, loc_24921dca8 ; ⤵ 0x5c0
+0x24921d6ec:  80 01 80 52   mov	w0, #0xc
+0x24921d6f0:  01 00 80 92   mov	x1, #0xffffffffffffffff
+0x24921d6f4:  2b 07 ba 95   bl	_swift_slowAlloc_stub
+0x24921d6f8:  f5 03 00 aa   mov	x21, x0
+0x24921d6fc:  00 04 80 52   mov	w0, #0x20
+0x24921d700:  01 00 80 92   mov	x1, #0xffffffffffffffff
+0x24921d704:  27 07 ba 95   bl	_swift_slowAlloc_stub
+0x24921d708:  fb 03 1a aa   mov	x27, x26
+0x24921d70c:  fa 03 16 aa   mov	x26, x22
+0x24921d710:  f6 03 00 aa   mov	x22, x0
+0x24921d714:  a0 83 18 f8   stur	x0, [fp, #-0x78]
+0x24921d718:  08 01 00 d0   adrp	x8, 0x24923f000
+0x24921d71c:  00 d1 43 fd   ldr	d0, [x8, #0x7a0]
+0x24921d720:  a0 02 00 bd   str	s0, [x21]
+0x24921d724:  08 6b 79 38   ldrb	w8, [x24, x25]
+0x24921d728:  69 01 00 d0   adrp	x9, 0x24924b000
+0x24921d72c:  29 01 26 91   add	x9, x9, #0x980 ; "applicationService"
+0x24921d730:  29 81 00 d1   sub	x9, x9, #0x20
+0x24921d734:  29 01 41 b2   orr	x9, x9, #0x8000000000000000
+0x24921d738:  1f 05 00 71   cmp	w8, #0x1
+0x24921d73c:  48 02 80 d2   mov	x8, #0x12
+0x24921d740:  08 00 fa f2   movk	x8, #0xd000, lsl #0x30
+0x24921d744:  ea 2e 8d d2   mov	x10, #0x6977
+0x24921d748:  ca 2c ad f2   movk	x10, #0x6966, lsl #0x10
+0x24921d74c:  2a e8 ce f2   movk	x10, #0x7741, lsl #0x20
+0x24921d750:  2a 4c ee f2   movk	x10, #0x7261, lsl #0x30
+0x24921d754:  40 01 88 9a   csel	x0, x10, x8, eq
+0x24921d758:  a8 0c 80 d2   mov	x8, #0x65
+0x24921d75c:  08 20 fd f2   movk	x8, #0xe900, lsl #0x30
+0x24921d760:  f9 03 17 aa   mov	x25, x23
+0x24921d764:  17 01 89 9a   csel	x23, x8, x9, eq
+0x24921d768:  a2 e3 01 d1   sub	x2, fp, #0x78
+0x24921d76c:  e1 03 17 aa   mov	x1, x23
+0x24921d770:  ff e3 fb 97   bl	sub_24911676c
+0x24921d774:  f8 03 00 aa   mov	x24, x0
+0x24921d778:  e0 03 17 aa   mov	x0, x23
+0x24921d77c:  7d 06 ba 95   bl	_swift_bridgeObjectRelease_stub
+0x24921d780:  b8 42 00 f8   stur	x24, [x21, #0x4]
+0x24921d784:  07 17 ba 95   bl	_swift_release_x26_stub
+0x24921d788:  60 f7 ff d0   adrp	x0, 0x24910b000
+0x24921d78c:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x24921d790:  83 01 00 f0   adrp	x3, 0x249250000
+0x24921d794:  63 40 30 91   add	x3, x3, #0xc10 ; "decoration is not supported for %s"
+0x24921d798:  82 1e 00 12   and	w2, w20, #0xff
+0x24921d79c:  e1 03 13 aa   mov	x1, x19
+0x24921d7a0:  e4 03 15 aa   mov	x4, x21
+0x24921d7a4:  85 01 80 52   mov	w5, #0xc
+0x24921d7a8:  ca de b9 95   bl	__os_log_impl_stub
+0x24921d7ac:  e0 03 16 aa   mov	x0, x22
+0x24921d7b0:  ef d8 fb 97   bl	___swift_destroy_boxed_opaque_existential_0
+0x24921d7b4:  e0 03 16 aa   mov	x0, x22
+0x24921d7b8:  01 00 80 92   mov	x1, #0xffffffffffffffff
+0x24921d7bc:  02 00 80 92   mov	x2, #0xffffffffffffffff
+0x24921d7c0:  fc 06 ba 95   bl	_swift_slowDealloc_stub
+0x24921d7c4:  e0 03 15 aa   mov	x0, x21
+0x24921d7c8:  01 00 80 92   mov	x1, #0xffffffffffffffff
+0x24921d7cc:  02 00 80 92   mov	x2, #0xffffffffffffffff
+0x24921d7d0:  f8 06 ba 95   bl	_swift_slowDealloc_stub
+0x24921d7d4:  af df b9 95   bl	_objc_release_x19_stub
+0x24921d7d8:  88 23 00 91   add	x8, x28, #0x8
+0x24921d7dc:  e0 03 19 aa   mov	x0, x25
+0x24921d7e0:  a1 83 56 f8   ldur	x1, [fp, #-0x98]
+0x24921d7e4:  f1 03 08 aa   mov	x17, x8
+0x24921d7e8:  11 9f e0 f2   movk	x17, #0x4f8, lsl #0x30
+0x24921d7ec:  71 0b 3f d7   blraa	x27, x17
+0x24921d7f0:  4e 01 00 14   b	loc_24921dd28 ; ⤵ 0x538
+0x24921d7f4:  ; loc_24921d7f4
+0x24921d7f4:  b3 03 12 f8   stur	x19, [fp, #-0xe0]
+0x24921d7f8:  a9 6b 37 a9   stp	x9, x26, [fp, #-0x90]
+0x24921d7fc:  a8 03 55 f8   ldur	x8, [fp, #-0xb0]
+0x24921d800:  48 77 fc f2   movk	x8, #0xe3ba, lsl #0x30
+0x24921d804:  f4 03 08 aa   mov	x20, x8
+0x24921d808:  a8 03 15 f8   stur	x8, [fp, #-0xb0]
+0x24921d80c:  a8 83 54 f8   ldur	x8, [fp, #-0xb8]
+0x24921d810:  08 1b e9 f2   movk	x8, #0x48d8, lsl #0x30
+0x24921d814:  a8 83 14 f8   stur	x8, [fp, #-0xb8]
+0x24921d818:  20 52 12 b0   adrp	x0, 0x26dc62000
+0x24921d81c:  00 60 10 91   add	x0, x0, #0x418 ; data_26dc62418 (DeviceDiscoveryUI/__DATA.__data)
+0x24921d820:  41 01 00 d0   adrp	x1, 0x249247000
+0x24921d824:  21 60 11 91   add	x1, x1, #0x458
+0x24921d828:  b4 d4 fb 97   bl	___swift_instantiateConcreteTypeFromMangledNameV2
+0x24921d82c:  f3 03 00 aa   mov	x19, x0
+0x24921d830:  e8 03 00 aa   mov	x8, x0
+0x24921d834:  10 8d 5f f8   ldr	x16, [x8, #-0x8]!
+0x24921d838:  f1 03 08 aa   mov	x17, x8
+0x24921d83c:  f1 c7 e5 f2   movk	x17, #0x2e3f, lsl #0x30
+0x24921d840:  30 1a c1 da   autda	x16, x17
+0x24921d844:  08 8e 43 f8   ldr	x8, [x16, #0x38]!
+0x24921d848:  a9 03 01 d1   sub	x9, fp, #0x40
+0x24921d84c:  28 01 10 f8   stur	x8, [x9, #-0x100]
+0x24921d850:  a9 e3 00 d1   sub	x9, fp, #0x38
+0x24921d854:  30 01 10 f8   stur	x16, [x9, #-0x100]
+0x24921d858:  a9 23 00 d1   sub	x9, fp, #0x8
+0x24921d85c:  3c 01 50 f8   ldur	x28, [x9, #-0x100]
+0x24921d860:  e0 03 1c aa   mov	x0, x28
+0x24921d864:  21 00 80 52   mov	w1, #0x1
+0x24921d868:  22 00 80 52   mov	w2, #0x1
+0x24921d86c:  e3 03 13 aa   mov	x3, x19
+0x24921d870:  30 1a f4 f2   movk	x16, #0xa0d1, lsl #0x30
+0x24921d874:  10 09 3f d7   blraa	x8, x16
+0x24921d878:  a8 a3 00 d1   sub	x8, fp, #0x28
+0x24921d87c:  15 01 50 f8   ldur	x21, [x8, #-0x100]
+0x24921d880:  a8 16 80 b9   ldrsw	x8, [x21, #0x14]
+0x24921d884:  80 03 08 8b   add	x0, x28, x8
+0x24921d888:  a8 87 72 a9   ldp	x8, x1, [fp, #-0xd8]
+0x24921d88c:  e2 03 17 aa   mov	x2, x23
+0x24921d890:  14 09 3f d7   blraa	x8, x20
+0x24921d894:  40 01 00 f0   adrp	x0, 0x249248000
+0x24921d898:  00 a0 3f 91   add	x0, x0, #0xfe8 ; "H\xf8\xa1$"
+0x24921d89c:  7d 16 ba 95   bl	_swift_getKeyPath_stub
+0x24921d8a0:  f9 03 00 aa   mov	x25, x0
+0x24921d8a4:  f4 03 16 aa   mov	x20, x22
+0x24921d8a8:  60 01 00 90   adrp	x0, 0x249249000
+0x24921d8ac:  00 40 00 91   add	x0, x0, #0x10 ; "(\xf8\xa1$"
+0x24921d8b0:  78 16 ba 95   bl	_swift_getKeyPath_stub
+0x24921d8b4:  fa 03 00 aa   mov	x26, x0
+0x24921d8b8:  b6 e3 01 d1   sub	x22, fp, #0x78
+0x24921d8bc:  a0 e3 01 d1   sub	x0, fp, #0x78
+0x24921d8c0:  e1 03 14 aa   mov	x1, x20
+0x24921d8c4:  e2 03 19 aa   mov	x2, x25
+0x24921d8c8:  e3 03 1a aa   mov	x3, x26
+0x24921d8cc:  45 27 ba 95   bl	_$s7Combine9PublishedV18_enclosingInstance7wrapped7storagexqd___s24ReferenceWritableKeyPathCyqd__xGAHyqd__ACyxGGtcRld__CluiM_Z_stub
+0x24921d8d0:  fb 03 00 aa   mov	x27, x0
+0x24921d8d4:  a8 63 00 d1   sub	x8, fp, #0x18
+0x24921d8d8:  18 01 50 f8   ldur	x24, [x8, #-0x100]
+0x24921d8dc:  e8 03 18 aa   mov	x8, x24
+0x24921d8e0:  e0 03 1c aa   mov	x0, x28
+0x24921d8e4:  a9 23 01 d1   sub	x9, fp, #0x48
+0x24921d8e8:  37 01 10 f8   stur	x23, [x9, #-0x100]
+0x24921d8ec:  f4 03 01 aa   mov	x20, x1
+0x24921d8f0:  5d f7 ff 97   bl	sub_24921b664
+0x24921d8f4:  a0 e3 01 d1   sub	x0, fp, #0x78
+0x24921d8f8:  01 00 80 52   mov	w1, #0
+0x24921d8fc:  f1 03 16 aa   mov	x17, x22
+0x24921d900:  b1 e8 e1 f2   movk	x17, #0xf45, lsl #0x30
+0x24921d904:  71 0b 3f d7   blraa	x27, x17
+0x24921d908:  92 06 ba 95   bl	_swift_release_x25_stub
+0x24921d90c:  a5 16 ba 95   bl	_swift_release_x26_stub
+0x24921d910:  50 00 00 d0   adrp	x16, 0x249227000
+0x24921d914:  10 f2 3a 91   add	x16, x16, #0xebc ; sub_249227ebc
+0x24921d918:  11 ed 91 d2   mov	x17, #0x8f68
+0x24921d91c:  30 02 c1 da   pacia	x16, x17
+0x24921d920:  e1 03 10 aa   mov	x1, x16
+0x24921d924:  e0 03 1c aa   mov	x0, x28
+0x24921d928:  51 55 00 94   bl	sub_249232e6c
+0x24921d92c:  21 52 12 b0   adrp	x1, 0x26dc62000
+0x24921d930:  21 00 00 91   add	x1, x1, #0 ; data_26dc62000 (DeviceDiscoveryUI/__DATA.__data)
+0x24921d934:  42 01 00 b0   adrp	x2, 0x249246000
+0x24921d938:  42 c0 29 91   add	x2, x2, #0xa70
+0x24921d93c:  e0 03 18 aa   mov	x0, x24
+0x24921d940:  72 d8 fb 97   bl	sub_249113b08
+0x24921d944:  00 00 80 d2   mov	x0, #0
+0x24921d948:  27 78 fe 97   bl	type metadata accessor for DeviceDiscoveryUI._DDNodeDecoration
+0x24921d94c:  f4 03 00 aa   mov	x20, x0
+0x24921d950:  19 18 80 b9   ldrsw	x25, [x0, #0x18]
+0x24921d954:  00 00 80 d2   mov	x0, #0
+0x24921d958:  ea 2a ba 95   bl	_$s7Sharing9SFAirDropO18TransferIdentifierVMa_stub
+0x24921d95c:  e2 03 00 aa   mov	x2, x0
+0x24921d960:  e8 03 00 aa   mov	x8, x0
+0x24921d964:  10 8d 5f f8   ldr	x16, [x8, #-0x8]!
+0x24921d968:  f1 03 08 aa   mov	x17, x8
+0x24921d96c:  f1 c7 e5 f2   movk	x17, #0x2e3f, lsl #0x30
+0x24921d970:  30 1a c1 da   autda	x16, x17
+0x24921d974:  08 0e 41 f8   ldr	x8, [x16, #0x10]!
+0x24921d978:  a9 43 00 d1   sub	x9, fp, #0x10
+0x24921d97c:  3a 01 50 f8   ldur	x26, [x9, #-0x100]
+0x24921d980:  41 03 19 8b   add	x1, x26, x25
+0x24921d984:  e0 03 1c aa   mov	x0, x28
+0x24921d988:  50 77 fc f2   movk	x16, #0xe3ba, lsl #0x30
+0x24921d98c:  10 09 3f d7   blraa	x8, x16
+0x24921d990:  e0 03 1c aa   mov	x0, x28
+0x24921d994:  01 00 80 52   mov	w1, #0
+0x24921d998:  22 00 80 52   mov	w2, #0x1
+0x24921d99c:  e3 03 13 aa   mov	x3, x19
+0x24921d9a0:  a8 e3 00 d1   sub	x8, fp, #0x38
+0x24921d9a4:  08 01 50 f8   ldur	x8, [x8, #-0x100]
+0x24921d9a8:  a9 03 01 d1   sub	x9, fp, #0x40
+0x24921d9ac:  29 01 50 f8   ldur	x9, [x9, #-0x100]
+0x24921d9b0:  f1 03 08 aa   mov	x17, x8
+0x24921d9b4:  31 1a f4 f2   movk	x17, #0xa0d1, lsl #0x30
+0x24921d9b8:  31 09 3f d7   blraa	x9, x17
+0x24921d9bc:  a8 16 80 b9   ldrsw	x8, [x21, #0x14]
+0x24921d9c0:  80 03 08 8b   add	x0, x28, x8
+0x24921d9c4:  b9 ef 72 a9   ldp	x25, x27, [fp, #-0xd8]
+0x24921d9c8:  e1 03 1b aa   mov	x1, x27
+0x24921d9cc:  e2 03 17 aa   mov	x2, x23
+0x24921d9d0:  b7 03 55 f8   ldur	x23, [fp, #-0xb0]
+0x24921d9d4:  37 0b 3f d7   blraa	x25, x23
+0x24921d9d8:  f0 fc ff d0   adrp	x16, 0x2491bb000
+0x24921d9dc:  10 92 27 91   add	x16, x16, #0x9e4 ; type metadata accessor for DeviceDiscoveryUI._DDNodeDecoration
+0x24921d9e0:  f1 d4 86 d2   mov	x17, #0x36a7
+0x24921d9e4:  30 02 c1 da   pacia	x16, x17
+0x24921d9e8:  e2 03 10 aa   mov	x2, x16
+0x24921d9ec:  e0 03 1a aa   mov	x0, x26
+0x24921d9f0:  e1 03 18 aa   mov	x1, x24
+0x24921d9f4:  c8 55 00 94   bl	sub_249233114
+0x24921d9f8:  e8 03 14 aa   mov	x8, x20
+0x24921d9fc:  10 8d 5f f8   ldr	x16, [x8, #-0x8]!
+0x24921da00:  f1 03 08 aa   mov	x17, x8
+0x24921da04:  f1 c7 e5 f2   movk	x17, #0x2e3f, lsl #0x30
+0x24921da08:  30 1a c1 da   autda	x16, x17
+0x24921da0c:  08 8e 43 f8   ldr	x8, [x16, #0x38]!
+0x24921da10:  e0 03 18 aa   mov	x0, x24
+0x24921da14:  01 00 80 52   mov	w1, #0
+0x24921da18:  22 00 80 52   mov	w2, #0x1
+0x24921da1c:  e3 03 14 aa   mov	x3, x20
+0x24921da20:  30 1a f4 f2   movk	x16, #0xa0d1, lsl #0x30
+0x24921da24:  10 09 3f d7   blraa	x8, x16
+0x24921da28:  40 01 00 f0   adrp	x0, 0x249248000
+0x24921da2c:  00 a0 3f 91   add	x0, x0, #0xfe8 ; "H\xf8\xa1$"
+0x24921da30:  18 16 ba 95   bl	_swift_getKeyPath_stub
+0x24921da34:  f3 03 00 aa   mov	x19, x0
+0x24921da38:  60 01 00 90   adrp	x0, 0x249249000
+0x24921da3c:  00 40 00 91   add	x0, x0, #0x10 ; "(\xf8\xa1$"
+0x24921da40:  14 16 ba 95   bl	_swift_getKeyPath_stub
+0x24921da44:  f5 03 00 aa   mov	x21, x0
+0x24921da48:  a0 e3 01 d1   sub	x0, fp, #0x78
+0x24921da4c:  ba 83 55 f8   ldur	x26, [fp, #-0xa8]
+0x24921da50:  e1 03 1a aa   mov	x1, x26
+0x24921da54:  e2 03 13 aa   mov	x2, x19
+0x24921da58:  e3 03 15 aa   mov	x3, x21
+0x24921da5c:  e1 26 ba 95   bl	_$s7Combine9PublishedV18_enclosingInstance7wrapped7storagexqd___s24ReferenceWritableKeyPathCyqd__xGAHyqd__ACyxGGtcRld__CluiM_Z_stub
+0x24921da60:  f6 03 00 aa   mov	x22, x0
+0x24921da64:  f4 03 01 aa   mov	x20, x1
+0x24921da68:  e0 03 18 aa   mov	x0, x24
+0x24921da6c:  e1 03 1c aa   mov	x1, x28
+0x24921da70:  21 e9 fe 97   bl	sub_2491d7ef4
+0x24921da74:  a0 e3 01 d1   sub	x0, fp, #0x78
+0x24921da78:  01 00 80 52   mov	w1, #0
+0x24921da7c:  a8 e3 01 d1   sub	x8, fp, #0x78
+0x24921da80:  f1 03 08 aa   mov	x17, x8
+0x24921da84:  b1 e8 e1 f2   movk	x17, #0xf45, lsl #0x30
+0x24921da88:  d1 0a 3f d7   blraa	x22, x17
+0x24921da8c:  1d 06 ba 95   bl	_swift_release_x19_stub
+0x24921da90:  24 06 ba 95   bl	_swift_release_x21_stub
+0x24921da94:  b5 a7 76 a9   ldp	x21, x9, [fp, #-0x98]
+0x24921da98:  b4 83 51 f8   ldur	x20, [fp, #-0xe8]
+0x24921da9c:  e0 03 14 aa   mov	x0, x20
+0x24921daa0:  a1 a3 73 a9   ldp	x1, x8, [fp, #-0xc8]
+0x24921daa4:  e2 03 15 aa   mov	x2, x21
+0x24921daa8:  09 09 3f d7   blraa	x8, x9
+0x24921daac:  a8 83 00 d1   sub	x8, fp, #0x20
+0x24921dab0:  13 01 50 f8   ldur	x19, [x8, #-0x100]
+0x24921dab4:  e0 03 13 aa   mov	x0, x19
+0x24921dab8:  e1 03 1b aa   mov	x1, x27
+0x24921dabc:  a8 23 01 d1   sub	x8, fp, #0x48
+0x24921dac0:  02 01 50 f8   ldur	x2, [x8, #-0x100]
+0x24921dac4:  f6 03 17 aa   mov	x22, x23
+0x24921dac8:  f7 03 02 aa   mov	x23, x2
+0x24921dacc:  36 0b 3f d7   blraa	x25, x22
+0x24921dad0:  bb 83 50 f8   ldur	x27, [fp, #-0xf8]
+0x24921dad4:  e0 03 1b aa   mov	x0, x27
+0x24921dad8:  e1 03 13 aa   mov	x1, x19
+0x24921dadc:  e2 03 17 aa   mov	x2, x23
+0x24921dae0:  36 0b 3f d7   blraa	x25, x22
+0x24921dae4:  b8 03 50 f8   ldur	x24, [fp, #-0x100]
+0x24921dae8:  e0 03 18 aa   mov	x0, x24
+0x24921daec:  e1 03 13 aa   mov	x1, x19
+0x24921daf0:  e2 03 17 aa   mov	x2, x23
+0x24921daf4:  a8 c3 00 d1   sub	x8, fp, #0x30
+0x24921daf8:  08 01 50 f8   ldur	x8, [x8, #-0x100]
+0x24921dafc:  a9 83 54 f8   ldur	x9, [fp, #-0xb8]
+0x24921db00:  09 09 3f d7   blraa	x8, x9
+0x24921db04:  fc 03 1a aa   mov	x28, x26
+0x24921db08:  52 16 ba 95   bl	_swift_retain_x26_stub
+0x24921db0c:  dd 04 ba 95   bl	_$s2os6LoggerV9logObjectSo03OS_a1_C0Cvg_stub
+0x24921db10:  f6 03 00 aa   mov	x22, x0
+0x24921db14:  ff 04 ba 95   bl	_$sSo13os_log_type_ta0A0E7defaultABvg_Z_stub
+0x24921db18:  fa 03 00 aa   mov	x26, x0
+0x24921db1c:  01 1c 00 12   and	w1, w0, #0xff
+0x24921db20:  e0 03 16 aa   mov	x0, x22
+0x24921db24:  1f df b9 95   bl	_os_log_type_enabled_stub
+0x24921db28:  20 0d 00 34   cbz	w0, loc_24921dccc ; ⤵ 0x1a4
+0x24921db2c:  c0 02 80 52   mov	w0, #0x16
+0x24921db30:  01 00 80 92   mov	x1, #0xffffffffffffffff
+0x24921db34:  1b 06 ba 95   bl	_swift_slowAlloc_stub
+0x24921db38:  f5 03 00 aa   mov	x21, x0
+0x24921db3c:  00 04 80 52   mov	w0, #0x20
+0x24921db40:  01 00 80 92   mov	x1, #0xffffffffffffffff
+0x24921db44:  17 06 ba 95   bl	_swift_slowAlloc_stub
+0x24921db48:  f3 03 00 aa   mov	x19, x0
+0x24921db4c:  a0 83 18 f8   stur	x0, [fp, #-0x78]
+0x24921db50:  08 01 00 d0   adrp	x8, 0x24923f000
+0x24921db54:  00 c1 42 fd   ldr	d0, [x8, #0x580]
+0x24921db58:  a0 02 00 bd   str	s0, [x21]
+0x24921db5c:  00 52 12 d0   adrp	x0, 0x26dc5f000
+0x24921db60:  00 20 0e 91   add	x0, x0, #0x388 ; data_26dc5f388 (DeviceDiscoveryUI/__DATA.__data)
+0x24921db64:  10 76 0f b0   adrp	x16, 0x2680de000
+0x24921db68:  10 26 40 f9   ldr	x16, [x16, #0x48] ; _ptr.type metadata accessor for Foundation.UUID
+0x24921db6c:  31 80 99 d2   mov	x17, #0xcc01
+0x24921db70:  30 02 c1 da   pacia	x16, x17
+0x24921db74:  e1 03 10 aa   mov	x1, x16
+0x24921db78:  10 76 0f b0   adrp	x16, 0x2680de000
+0x24921db7c:  10 42 40 f9   ldr	x16, [x16, #0x80] ; _ptr.protocol conformance descriptor for Foundation.UUID : Swift.CustomStringConvertible in Foundation
+0x24921db80:  71 dd 98 d2   mov	x17, #0xc6eb
+0x24921db84:  30 0a c1 da   pacda	x16, x17
+0x24921db88:  e2 03 10 aa   mov	x2, x16
+0x24921db8c:  87 29 00 94   bl	sub_2492281a8
+0x24921db90:  e1 03 00 aa   mov	x1, x0
+0x24921db94:  f4 03 1b aa   mov	x20, x27
+0x24921db98:  e0 03 17 aa   mov	x0, x23
+0x24921db9c:  55 14 ba 95   bl	_$ss23CustomStringConvertibleP11descriptionSSvgTj_stub
+0x24921dba0:  f4 03 01 aa   mov	x20, x1
+0x24921dba4:  a2 e3 01 d1   sub	x2, fp, #0x78
+0x24921dba8:  f1 e2 fb 97   bl	sub_24911676c
+0x24921dbac:  f9 03 00 aa   mov	x25, x0
+0x24921dbb0:  e0 03 14 aa   mov	x0, x20
+0x24921dbb4:  6f 05 ba 95   bl	_swift_bridgeObjectRelease_stub
+0x24921dbb8:  b9 42 00 f8   stur	x25, [x21, #0x4]
+0x24921dbbc:  08 00 81 52   mov	w8, #0x800
+0x24921dbc0:  a8 1a 00 79   strh	w8, [x21, #0xc]
+0x24921dbc4:  40 01 00 f0   adrp	x0, 0x249248000
+0x24921dbc8:  00 a0 3f 91   add	x0, x0, #0xfe8 ; "H\xf8\xa1$"
+0x24921dbcc:  b1 15 ba 95   bl	_swift_getKeyPath_stub
+0x24921dbd0:  f4 03 00 aa   mov	x20, x0
+0x24921dbd4:  60 01 00 90   adrp	x0, 0x249249000
+0x24921dbd8:  00 40 00 91   add	x0, x0, #0x10 ; "(\xf8\xa1$"
+0x24921dbdc:  ad 15 ba 95   bl	_swift_getKeyPath_stub
+0x24921dbe0:  f9 03 00 aa   mov	x25, x0
+0x24921dbe4:  a8 03 02 d1   sub	x8, fp, #0x80
+0x24921dbe8:  e0 03 1c aa   mov	x0, x28
+0x24921dbec:  e1 03 14 aa   mov	x1, x20
+0x24921dbf0:  e2 03 19 aa   mov	x2, x25
+0x24921dbf4:  7f 26 ba 95   bl	_$s7Combine9PublishedV18_enclosingInstance7wrapped7storagexqd___s24ReferenceWritableKeyPathCyqd__xGAHyqd__ACyxGGtcRld__Cluig_Z_stub
+0x24921dbf8:  c6 05 ba 95   bl	_swift_release_x20_stub
+0x24921dbfc:  d5 05 ba 95   bl	_swift_release_x25_stub
+0x24921dc00:  a0 03 58 f8   ldur	x0, [fp, #-0x80]
+0x24921dc04:  14 08 40 f9   ldr	x20, [x0, #0x10]
+0x24921dc08:  5a 05 ba 95   bl	_swift_bridgeObjectRelease_stub
+0x24921dc0c:  b4 e2 00 f8   stur	x20, [x21, #0xe]
+0x24921dc10:  ec 15 ba 95   bl	_swift_release_x28_stub
+0x24921dc14:  a8 03 51 f8   ldur	x8, [fp, #-0xf0]
+0x24921dc18:  14 21 00 91   add	x20, x8, #0x8
+0x24921dc1c:  e0 03 18 aa   mov	x0, x24
+0x24921dc20:  e1 03 17 aa   mov	x1, x23
+0x24921dc24:  b9 03 52 f8   ldur	x25, [fp, #-0xe0]
+0x24921dc28:  f1 03 14 aa   mov	x17, x20
+0x24921dc2c:  11 9f e0 f2   movk	x17, #0x4f8, lsl #0x30
+0x24921dc30:  31 0b 3f d7   blraa	x25, x17
+0x24921dc34:  e0 03 1b aa   mov	x0, x27
+0x24921dc38:  e1 03 17 aa   mov	x1, x23
+0x24921dc3c:  f1 03 14 aa   mov	x17, x20
+0x24921dc40:  11 9f e0 f2   movk	x17, #0x4f8, lsl #0x30
+0x24921dc44:  31 0b 3f d7   blraa	x25, x17
+0x24921dc48:  60 f7 ff d0   adrp	x0, 0x24910b000
+0x24921dc4c:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x24921dc50:  83 01 00 f0   adrp	x3, 0x249250000
+0x24921dc54:  63 00 31 91   add	x3, x3, #0xc40 ; "decorate: stored decoration for nodeID=%s, total decorations=%ld"
+0x24921dc58:  42 1f 00 12   and	w2, w26, #0xff
+0x24921dc5c:  e1 03 16 aa   mov	x1, x22
+0x24921dc60:  e4 03 15 aa   mov	x4, x21
+0x24921dc64:  c5 02 80 52   mov	w5, #0x16
+0x24921dc68:  9a dd b9 95   bl	__os_log_impl_stub
+0x24921dc6c:  e0 03 13 aa   mov	x0, x19
+0x24921dc70:  bf d7 fb 97   bl	___swift_destroy_boxed_opaque_existential_0
+0x24921dc74:  e0 03 13 aa   mov	x0, x19
+0x24921dc78:  01 00 80 92   mov	x1, #0xffffffffffffffff
+0x24921dc7c:  02 00 80 92   mov	x2, #0xffffffffffffffff
+0x24921dc80:  cc 05 ba 95   bl	_swift_slowDealloc_stub
+0x24921dc84:  e0 03 15 aa   mov	x0, x21
+0x24921dc88:  01 00 80 92   mov	x1, #0xffffffffffffffff
+0x24921dc8c:  02 00 80 92   mov	x2, #0xffffffffffffffff
+0x24921dc90:  c8 05 ba 95   bl	_swift_slowDealloc_stub
+0x24921dc94:  8b de b9 95   bl	_objc_release_x22_stub
+0x24921dc98:  a8 07 76 a9   ldp	x8, x1, [fp, #-0xa0]
+0x24921dc9c:  08 21 00 91   add	x8, x8, #0x8
+0x24921dca0:  a0 83 51 f8   ldur	x0, [fp, #-0xe8]
+0x24921dca4:  1d 00 00 14   b	loc_24921dd18 ; ⤵ 0x74
+0x24921dca8:  ; loc_24921dca8
+0x24921dca8:  88 23 00 91   add	x8, x28, #0x8
+0x24921dcac:  e0 03 17 aa   mov	x0, x23
+0x24921dcb0:  e1 03 15 aa   mov	x1, x21
+0x24921dcb4:  f1 03 08 aa   mov	x17, x8
+0x24921dcb8:  11 9f e0 f2   movk	x17, #0x4f8, lsl #0x30
+0x24921dcbc:  51 0b 3f d7   blraa	x26, x17
+0x24921dcc0:  9c 05 ba 95   bl	_swift_release_x22_stub
+0x24921dcc4:  73 de b9 95   bl	_objc_release_x19_stub
+0x24921dcc8:  18 00 00 14   b	loc_24921dd28 ; ⤵ 0x60
+0x24921dccc:  ; loc_24921dccc
+0x24921dccc:  bd 15 ba 95   bl	_swift_release_x28_stub
+0x24921dcd0:  7c de b9 95   bl	_objc_release_x22_stub
+0x24921dcd4:  a8 03 51 f8   ldur	x8, [fp, #-0xf0]
+0x24921dcd8:  13 21 00 91   add	x19, x8, #0x8
+0x24921dcdc:  e0 03 18 aa   mov	x0, x24
+0x24921dce0:  e1 03 17 aa   mov	x1, x23
+0x24921dce4:  b6 03 52 f8   ldur	x22, [fp, #-0xe0]
+0x24921dce8:  f1 03 13 aa   mov	x17, x19
+0x24921dcec:  11 9f e0 f2   movk	x17, #0x4f8, lsl #0x30
+0x24921dcf0:  d1 0a 3f d7   blraa	x22, x17
+0x24921dcf4:  e0 03 1b aa   mov	x0, x27
+0x24921dcf8:  e1 03 17 aa   mov	x1, x23
+0x24921dcfc:  f1 03 13 aa   mov	x17, x19
+0x24921dd00:  11 9f e0 f2   movk	x17, #0x4f8, lsl #0x30
+0x24921dd04:  d1 0a 3f d7   blraa	x22, x17
+0x24921dd08:  a8 03 56 f8   ldur	x8, [fp, #-0xa0]
+0x24921dd0c:  08 21 00 91   add	x8, x8, #0x8
+0x24921dd10:  e0 03 14 aa   mov	x0, x20
+0x24921dd14:  e1 03 15 aa   mov	x1, x21
+0x24921dd18:  ; loc_24921dd18
+0x24921dd18:  a9 83 57 f8   ldur	x9, [fp, #-0x88]
+0x24921dd1c:  f1 03 08 aa   mov	x17, x8
+0x24921dd20:  11 9f e0 f2   movk	x17, #0x4f8, lsl #0x30
+0x24921dd24:  31 09 3f d7   blraa	x9, x17
+0x24921dd28:  ; loc_24921dd28
+0x24921dd28:  bf 43 01 d1   sub	sp, fp, #0x50
+0x24921dd2c:  fd 7b 45 a9   ldp	fp, lr, [sp, #0x50]
+0x24921dd30:  f4 4f 44 a9   ldp	x20, x19, [sp, #0x40]
+0x24921dd34:  f6 57 43 a9   ldp	x22, x21, [sp, #0x30]
+0x24921dd38:  f8 5f 42 a9   ldp	x24, x23, [sp, #0x20]
+0x24921dd3c:  fa 67 41 a9   ldp	x26, x25, [sp, #0x10]
+0x24921dd40:  fc 6f c6 a8   ldp	x28, x27, [sp], #0x60
+0x24921dd44:  ff 0f 5f d6   retab
+0x24921dd48:  ; loc_24921dd48
+0x24921dd48:  20 52 12 b0   adrp	x0, 0x26dc62000
+0x24921dd4c:  00 20 2e 91   add	x0, x0, #0xb88 ; data_26dc62b88 (DeviceDiscoveryUI/__DATA.__data)
+0x24921dd50:  10 00 00 b0   adrp	x16, 0x24921e000
+0x24921dd54:  10 f2 20 91   add	x16, x16, #0x83c ; sub_24921e83c
+0x24921dd58:  f0 23 c1 da   paciza	x16
+0x24921dd5c:  e1 03 10 aa   mov	x1, x16
+0x24921dd60:  60 05 ba 95   bl	_swift_once_stub
+0x24921dd64:  91 fd ff 17   b	loc_24921d3a8 ; ⤴ -0x9bc
+

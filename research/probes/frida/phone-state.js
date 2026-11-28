@@ -1,0 +1,1 @@
+ObjC.schedule(ObjC.mainQueue,()=>{for(const [c,m] of [['SBLockScreenManager','isUILocked'],['SBBacklightController','screenIsOn']]){try{const o=ObjC.classes[c].sharedInstance();if(o.respondsToSelector_(ObjC.selector(m)))send({c,m,value:o[m]()});}catch(e){send(String(e));}}});

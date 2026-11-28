@@ -1,0 +1,2 @@
+let controller;ObjC.schedule(ObjC.mainQueue,()=>{controller=ObjC.classes.SFAirDropDiscoveryController.alloc().init();controller.setDiscoverableMode_(2);send({requested:'Everyone',current:controller.discoverableMode().toString()});});
+setTimeout(()=>ObjC.schedule(ObjC.mainQueue,()=>{const prefs=ObjC.classes.NSDictionary.dictionaryWithContentsOfFile_('/var/mobile/Library/Preferences/com.apple.sharingd.plist');send({pref:prefs?.objectForKey_('DiscoverableMode')?.toString()});controller.invalidate();controller=null;}),1800);

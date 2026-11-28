@@ -1,0 +1,1 @@
+ObjC.schedule(ObjC.mainQueue,()=>{let b=ObjC.classes.NSBundle.bundleWithPath_('/var/jb/Library/Frameworks/AirQuickCore.framework');send({bundle:b?b.toString():null});if(b){let err=Memory.alloc(8);err.writePointer(NULL);send({loaded:b.loadAndReturnError_(err),error:err.readPointer().isNull()?null:new ObjC.Object(err.readPointer()).toString()});}});

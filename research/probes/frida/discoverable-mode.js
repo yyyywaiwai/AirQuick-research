@@ -1,0 +1,1 @@
+ObjC.schedule(ObjC.mainQueue,()=>{const c=ObjC.classes.SFAirDropDiscoveryController;send({methods:c.$ownMethods.filter(x=>/iscoverable|init/.test(x)).map(x=>({m:x,types:c[x].types}))});const o=c.alloc().init();send({mode:o.discoverableMode(),visible:o.isVisible()});for(let i=0;i<5;i++)send({i,str:o.discoverableModeToString_(i)?.toString()});o.invalidate();});

@@ -1,0 +1,2 @@
+const n=ObjC.classes.SFAirDropNode.alloc().init(), u=ObjC.classes.NSUUID.UUID();n.setNodeIdentifier_(u);n.setEndpointUUID_(u);n.setDisplayName_('AirQuick Probe');n.setRealName_('AirQuick Probe');n.setModel_('Android');
+for(const x of ['description','hash','isDisabled','isSuggestion','isKnown','endpointUUID','nodeIdentifier','displayName','realName','model','formattedHandles','transportBundleID']){try{let v=n[x]();send({method:x,value:v===null?'nil':String(v)});}catch(e){send({method:x,error:String(e)});}}

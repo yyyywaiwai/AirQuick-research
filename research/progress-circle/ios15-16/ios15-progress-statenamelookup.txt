@@ -1,0 +1,34 @@
+
++[NSProgress(SFAirDropTransferProgressAdditions) sf_transferStateAsString:]:
+0x1d02770a8:  48 04 00 d1   sub	x8, x2, #0x1
+0x1d02770ac:  1f 15 00 f1   cmp	x8, #0x5
+0x1d02770b0:  48 01 00 54   b.hi	loc_1d02770d8 ; ⤵ 0x28
+0x1d02770b4:  49 00 00 f0   adrp	x9, 0x1d0282000
+0x1d02770b8:  29 81 2a 91   add	x9, x9, #0xaa0
+0x1d02770bc:  8a 00 00 10   adr	x10, 0x1d02770cc
+0x1d02770c0:  2b 69 68 38   ldrb	w11, [x9, x8]
+0x1d02770c4:  4a 09 0b 8b   add	x10, x10, x11, lsl #0x2
+0x1d02770c8:  40 01 1f d6   br	x10
+0x1d02770cc:  40 7b 0e b0   adrp	x0, 0x1ed1e0000
+0x1d02770d0:  00 00 14 91   add	x0, x0, #0x500 ; "Converting"
+0x1d02770d4:  c0 03 5f d6   ret
+0x1d02770d8:  ; loc_1d02770d8
+0x1d02770d8:  40 7b 0e d0   adrp	x0, 0x1ed1e1000
+0x1d02770dc:  00 00 01 91   add	x0, x0, #0x40 ; "Initialized"
+0x1d02770e0:  c0 03 5f d6   ret
+0x1d02770e4:  40 7b 0e b0   adrp	x0, 0x1ed1e0000
+0x1d02770e8:  00 80 3b 91   add	x0, x0, #0xee0 ; "Waiting"
+0x1d02770ec:  c0 03 5f d6   ret
+0x1d02770f0:  40 7b 0e b0   adrp	x0, 0x1ed1e0000
+0x1d02770f4:  00 80 0f 91   add	x0, x0, #0x3e0 ; "Started"
+0x1d02770f8:  c0 03 5f d6   ret
+0x1d02770fc:  40 7b 0e d0   adrp	x0, 0x1ed1e1000
+0x1d0277100:  00 80 01 91   add	x0, x0, #0x60 ; "Canceled"
+0x1d0277104:  c0 03 5f d6   ret
+0x1d0277108:  40 7b 0e b0   adrp	x0, 0x1ed1e0000
+0x1d027710c:  00 80 3d 91   add	x0, x0, #0xf60 ; "Failed"
+0x1d0277110:  c0 03 5f d6   ret
+0x1d0277114:  40 7b 0e b0   adrp	x0, 0x1ed1e0000
+0x1d0277118:  00 80 11 91   add	x0, x0, #0x460 ; "Finished"
+0x1d027711c:  c0 03 5f d6   ret
+

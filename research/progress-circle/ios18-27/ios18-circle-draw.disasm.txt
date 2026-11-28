@@ -1,0 +1,133 @@
+
+-[SFCircleProgressLayer drawInContext:]:
+0x21a1ff818:  7f 23 03 d5   pacibsp
+0x21a1ff81c:  ef 3b b8 6d   stp	d15, d14, [sp, #-0x80]!
+0x21a1ff820:  ed 33 01 6d   stp	d13, d12, [sp, #0x10]
+0x21a1ff824:  eb 2b 02 6d   stp	d11, d10, [sp, #0x20]
+0x21a1ff828:  e9 23 03 6d   stp	d9, d8, [sp, #0x30]
+0x21a1ff82c:  f8 5f 04 a9   stp	x24, x23, [sp, #0x40]
+0x21a1ff830:  f6 57 05 a9   stp	x22, x21, [sp, #0x50]
+0x21a1ff834:  f4 4f 06 a9   stp	x20, x19, [sp, #0x60]
+0x21a1ff838:  fd 7b 07 a9   stp	fp, lr, [sp, #0x70]
+0x21a1ff83c:  fd c3 01 91   add	fp, sp, #0x70
+0x21a1ff840:  f3 03 02 aa   mov	x19, x2
+0x21a1ff844:  f4 03 00 aa   mov	x20, x0
+0x21a1ff848:  16 48 02 94   bl	_objc_msgSend$bounds
+0x21a1ff84c:  88 d7 22 b0   adrp	x8, 0x25fcf0000
+0x21a1ff850:  16 5d 8e b9   ldrsw	x22, [x8, #0xe5c] ; _OBJC_IVAR_$_SFCircleProgressLayer._progressLineWidth
+0x21a1ff854:  84 6a 76 fc   ldr	d4, [x20, x22]
+0x21a1ff858:  85 40 60 1e   fmov	d5, d4
+0x21a1ff85c:  99 a1 30 95   bl	_CGRectInset_stub
+0x21a1ff860:  09 40 60 1e   fmov	d9, d0
+0x21a1ff864:  2a 40 60 1e   fmov	d10, d1
+0x21a1ff868:  4b 40 60 1e   fmov	d11, d2
+0x21a1ff86c:  6c 40 60 1e   fmov	d12, d3
+0x21a1ff870:  40 20 63 1e   fcmp	d2, d3
+0x21a1ff874:  80 6a 76 fc   ldr	d0, [x20, x22]
+0x21a1ff878:  41 4c 63 1e   fcsel	d1, d2, d3, mi
+0x21a1ff87c:  0d 10 6c 1e   fmov	d13, #0.50000000
+0x21a1ff880:  00 08 6d 1e   fmul	d0, d0, d13
+0x21a1ff884:  20 38 60 1e   fsub	d0, d1, d0
+0x21a1ff888:  01 10 6e 1e   fmov	d1, #1.00000000
+0x21a1ff88c:  0e 28 61 1e   fadd	d14, d0, d1
+0x21a1ff890:  20 41 60 1e   fmov	d0, d9
+0x21a1ff894:  41 41 60 1e   fmov	d1, d10
+0x21a1ff898:  76 a1 30 95   bl	_CGRectGetMidX_stub
+0x21a1ff89c:  08 40 60 1e   fmov	d8, d0
+0x21a1ff8a0:  20 41 60 1e   fmov	d0, d9
+0x21a1ff8a4:  41 41 60 1e   fmov	d1, d10
+0x21a1ff8a8:  62 41 60 1e   fmov	d2, d11
+0x21a1ff8ac:  83 41 60 1e   fmov	d3, d12
+0x21a1ff8b0:  74 a1 30 95   bl	_CGRectGetMidY_stub
+0x21a1ff8b4:  09 40 60 1e   fmov	d9, d0
+0x21a1ff8b8:  88 d7 22 b0   adrp	x8, 0x25fcf0000
+0x21a1ff8bc:  08 61 8e b9   ldrsw	x8, [x8, #0xe60] ; _OBJC_IVAR_$_SFCircleProgressLayer._progressStartPoint
+0x21a1ff8c0:  88 6a 68 f8   ldr	x8, [x20, x8]
+0x21a1ff8c4:  08 05 00 d1   sub	x8, x8, #0x1
+0x21a1ff8c8:  1f 09 00 f1   cmp	x8, #0x2
+0x21a1ff8cc:  a8 00 00 54   b.hi	loc_21a1ff8e0 ; ⤵ 0x14
+0x21a1ff8d0:  a9 03 00 90   adrp	x9, 0x21a273000
+0x21a1ff8d4:  29 01 28 91   add	x9, x9, #0xa00
+0x21a1ff8d8:  2a 79 68 fc   ldr	d10, [x9, x8, lsl #0x3]
+0x21a1ff8dc:  03 00 00 14   b	loc_21a1ff8e8 ; ⤵ 0xc
+0x21a1ff8e0:  ; loc_21a1ff8e0
+0x21a1ff8e0:  a8 03 00 90   adrp	x8, 0x21a273000
+0x21a1ff8e4:  0a f9 44 fd   ldr	d10, [x8, #0x9f0]
+0x21a1ff8e8:  ; loc_21a1ff8e8
+0x21a1ff8e8:  cb 09 6d 1e   fmul	d11, d14, d13
+0x21a1ff8ec:  88 d7 22 b0   adrp	x8, 0x25fcf0000
+0x21a1ff8f0:  17 59 8e b9   ldrsw	x23, [x8, #0xe58] ; _OBJC_IVAR_$_SFCircleProgressLayer._oneFullRotation
+0x21a1ff8f4:  8c 6a 77 fc   ldr	d12, [x20, x23]
+0x21a1ff8f8:  88 d7 22 b0   adrp	x8, 0x25fcf0000
+0x21a1ff8fc:  08 65 8e b9   ldrsw	x8, [x8, #0xe64] ; _OBJC_IVAR_$_SFCircleProgressLayer._usesRoundedLineCap
+0x21a1ff900:  95 6a 68 38   ldrb	w21, [x20, x8]
+0x21a1ff904:  e0 03 13 aa   mov	x0, x19
+0x21a1ff908:  e1 03 15 aa   mov	x1, x21
+0x21a1ff90c:  1d a1 30 95   bl	_CGContextSetLineCap_stub
+0x21a1ff910:  e0 03 13 aa   mov	x0, x19
+0x21a1ff914:  e1 03 15 aa   mov	x1, x21
+0x21a1ff918:  1e a1 30 95   bl	_CGContextSetLineJoin_stub
+0x21a1ff91c:  80 6a 76 fc   ldr	d0, [x20, x22]
+0x21a1ff920:  e0 03 13 aa   mov	x0, x19
+0x21a1ff924:  1f a1 30 95   bl	_CGContextSetLineWidth_stub
+0x21a1ff928:  88 d7 22 b0   adrp	x8, 0x25fcf0000
+0x21a1ff92c:  08 69 8e b9   ldrsw	x8, [x8, #0xe68] ; _OBJC_IVAR_$_SFCircleProgressLayer._showProgressTray
+0x21a1ff930:  88 6a 68 38   ldrb	w8, [x20, x8]
+0x21a1ff934:  a8 02 00 34   cbz	w8, loc_21a1ff988 ; ⤵ 0x54
+0x21a1ff938:  4c 29 6c 1e   fadd	d12, d10, d12
+0x21a1ff93c:  e0 03 13 aa   mov	x0, x19
+0x21a1ff940:  f0 a0 30 95   bl	_CGContextBeginPath_stub
+0x21a1ff944:  e0 03 13 aa   mov	x0, x19
+0x21a1ff948:  00 41 60 1e   fmov	d0, d8
+0x21a1ff94c:  21 41 60 1e   fmov	d1, d9
+0x21a1ff950:  62 41 60 1e   fmov	d2, d11
+0x21a1ff954:  43 41 60 1e   fmov	d3, d10
+0x21a1ff958:  01 00 80 52   mov	w1, #0
+0x21a1ff95c:  84 41 60 1e   fmov	d4, d12
+0x21a1ff960:  e4 a0 30 95   bl	_CGContextAddArc_stub
+0x21a1ff964:  88 d7 22 b0   adrp	x8, 0x25fcf0000
+0x21a1ff968:  08 6d 8e b9   ldrsw	x8, [x8, #0xe6c] ; _OBJC_IVAR_$_SFCircleProgressLayer._progressBackgroundColor
+0x21a1ff96c:  80 6a 68 f8   ldr	x0, [x20, x8]
+0x21a1ff970:  ac 40 02 94   bl	_objc_msgSend$CGColor
+0x21a1ff974:  e1 03 00 aa   mov	x1, x0
+0x21a1ff978:  e0 03 13 aa   mov	x0, x19
+0x21a1ff97c:  0d a1 30 95   bl	_CGContextSetStrokeColorWithColor_stub
+0x21a1ff980:  e0 03 13 aa   mov	x0, x19
+0x21a1ff984:  0f a1 30 95   bl	_CGContextStrokePath_stub
+0x21a1ff988:  ; loc_21a1ff988
+0x21a1ff988:  e0 03 13 aa   mov	x0, x19
+0x21a1ff98c:  dd a0 30 95   bl	_CGContextBeginPath_stub
+0x21a1ff990:  8c 6a 77 fc   ldr	d12, [x20, x23]
+0x21a1ff994:  e0 03 14 aa   mov	x0, x20
+0x21a1ff998:  da 57 02 94   bl	_objc_msgSend$progress
+0x21a1ff99c:  84 29 40 1f   fmadd	d4, d12, d0, d10
+0x21a1ff9a0:  e0 03 13 aa   mov	x0, x19
+0x21a1ff9a4:  00 41 60 1e   fmov	d0, d8
+0x21a1ff9a8:  21 41 60 1e   fmov	d1, d9
+0x21a1ff9ac:  62 41 60 1e   fmov	d2, d11
+0x21a1ff9b0:  43 41 60 1e   fmov	d3, d10
+0x21a1ff9b4:  01 00 80 52   mov	w1, #0
+0x21a1ff9b8:  ce a0 30 95   bl	_CGContextAddArc_stub
+0x21a1ff9bc:  88 d7 22 b0   adrp	x8, 0x25fcf0000
+0x21a1ff9c0:  08 71 8e b9   ldrsw	x8, [x8, #0xe70] ; _OBJC_IVAR_$_SFCircleProgressLayer._progressColor
+0x21a1ff9c4:  80 6a 68 f8   ldr	x0, [x20, x8]
+0x21a1ff9c8:  96 40 02 94   bl	_objc_msgSend$CGColor
+0x21a1ff9cc:  e1 03 00 aa   mov	x1, x0
+0x21a1ff9d0:  e0 03 13 aa   mov	x0, x19
+0x21a1ff9d4:  f7 a0 30 95   bl	_CGContextSetStrokeColorWithColor_stub
+0x21a1ff9d8:  e0 03 13 aa   mov	x0, x19
+0x21a1ff9dc:  fd 7b 47 a9   ldp	fp, lr, [sp, #0x70]
+0x21a1ff9e0:  f4 4f 46 a9   ldp	x20, x19, [sp, #0x60]
+0x21a1ff9e4:  f6 57 45 a9   ldp	x22, x21, [sp, #0x50]
+0x21a1ff9e8:  f8 5f 44 a9   ldp	x24, x23, [sp, #0x40]
+0x21a1ff9ec:  e9 23 43 6d   ldp	d9, d8, [sp, #0x30]
+0x21a1ff9f0:  eb 2b 42 6d   ldp	d11, d10, [sp, #0x20]
+0x21a1ff9f4:  ed 33 41 6d   ldp	d13, d12, [sp, #0x10]
+0x21a1ff9f8:  ef 3b c8 6c   ldp	d15, d14, [sp], #0x80
+0x21a1ff9fc:  ff 23 03 d5   autibsp
+0x21a1ffa00:  d0 07 1e ca   eor	x16, lr, lr, lsl #0x1
+0x21a1ffa04:  50 00 f0 b6   tbz	x16, #0x3e, loc_21a1ffa0c ; ⤵ 0x8
+0x21a1ffa08:  20 8e 38 d4   brk	#0xc471
+0x21a1ffa0c:  ; loc_21a1ffa0c
+0x21a1ffa0c:  ed a0 30 15   b	_CGContextStrokePath_stub
+

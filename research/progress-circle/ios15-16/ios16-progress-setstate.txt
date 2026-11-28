@@ -1,0 +1,23 @@
+
+-[NSProgress(SFAirDropTransferProgressAdditions) setSf_transferState:]:
+0x1edf3f1e0:  ff c3 00 d1   sub	sp, sp, #0x30
+0x1edf3f1e4:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x1edf3f1e8:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1edf3f1ec:  fd 83 00 91   add	fp, sp, #0x20
+0x1edf3f1f0:  f3 03 00 aa   mov	x19, x0
+0x1edf3f1f4:  08 f0 11 f0   adrp	x8, 0x211d42000
+0x1edf3f1f8:  00 fd 44 f9   ldr	x0, [x8, #0x9f8] ; NSNumber
+0x1edf3f1fc:  29 98 00 94   bl	_objc_msgSend$numberWithInteger:
+0x1edf3f200:  61 61 3d 95   bl	_objc_claimAutoreleasedReturnValue_stub
+0x1edf3f204:  e2 03 00 aa   mov	x2, x0
+0x1edf3f208:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x1edf3f20c:  a3 bc 0f d0   adrp	x3, 0x20d6d5000
+0x1edf3f210:  63 60 31 91   add	x3, x3, #0xc58 ; "sendState"
+0x1edf3f214:  e0 03 13 aa   mov	x0, x19
+0x1edf3f218:  8a a5 00 94   bl	_objc_msgSend$setUserInfoObject:forKey:
+0x1edf3f21c:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1edf3f220:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1edf3f224:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1edf3f228:  ff c3 00 91   add	sp, sp, #0x30
+0x1edf3f22c:  80 61 3d 15   b	_objc_release_x0_stub
+

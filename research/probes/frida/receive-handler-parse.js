@@ -1,0 +1,1 @@
+let pc=ptr('0x100a4174c'),lines=[];for(let i=0;i<600;i++){try{let x=Instruction.parse(pc),extra='';if(['bl','b'].includes(x.mnemonic))try{extra=DebugSymbol.fromAddress(ptr(x.operands[0].value)).toString()}catch{}lines.push(pc+' '+x+(extra?' // '+extra:''));pc=x.next;if(['ret','retab'].includes(x.mnemonic))break}catch(e){lines.push(String(e));break}}send({lines});

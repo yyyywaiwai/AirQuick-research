@@ -1,0 +1,60 @@
+
+-[AirDropBrowserViewController subscribeToProgresses]:
+0x1000084c8:  ff 83 01 d1   sub	sp, sp, #0x60
+0x1000084cc:  f6 57 03 a9   stp	x22, x21, [sp, #0x30]
+0x1000084d0:  f4 4f 04 a9   stp	x20, x19, [sp, #0x40]
+0x1000084d4:  fd 7b 05 a9   stp	fp, lr, [sp, #0x50]
+0x1000084d8:  fd 43 01 91   add	fp, sp, #0x50
+0x1000084dc:  1f 20 03 d5   nop
+0x1000084e0:  d6 47 0b 98   ldrsw	x22, 0x10001edd8 ; OBJC_IVAR_$_AirDropBrowserViewController._progressToken
+0x1000084e4:  08 68 76 f8   ldr	x8, [x0, x22]
+0x1000084e8:  68 05 00 b5   cbnz	x8, loc_100008594 ; ⤵ 0xac
+0x1000084ec:  f3 03 00 aa   mov	x19, x0
+0x1000084f0:  1f 20 03 d5   nop
+0x1000084f4:  f4 3e 0b 58   ldr	x20, 0x10001ecd0 ; class_NSProgress
+0x1000084f8:  1f 20 03 d5   nop
+0x1000084fc:  88 46 0b 98   ldrsw	x8, 0x10001edcc ; OBJC_IVAR_$_AirDropBrowserViewController._sendingAppBundleID
+0x100008500:  02 68 68 f8   ldr	x2, [x0, x8]
+0x100008504:  1f 20 03 d5   nop
+0x100008508:  a8 45 0b 98   ldrsw	x8, 0x10001edbc ; OBJC_IVAR_$_AirDropBrowserViewController._sessionID
+0x10000850c:  03 68 68 f8   ldr	x3, [x0, x8]
+0x100008510:  1f 20 03 d5   nop
+0x100008514:  a1 0a 0b 58   ldr	x1, 0x10001e668 ; sel_sf_publishingKeyForApp:sessionID:
+0x100008518:  e0 03 14 aa   mov	x0, x20
+0x10000851c:  73 24 00 94   bl	j__objc_msgSend
+0x100008520:  fd 03 1d aa   mov	fp, fp
+0x100008524:  8c 24 00 94   bl	j__objc_retainAutoreleasedReturnValue
+0x100008528:  f5 03 00 aa   mov	x21, x0
+0x10000852c:  1f 20 03 d5   nop
+0x100008530:  c8 e1 07 58   ldr	x8, 0x100018168 ; __got.__NSConcreteStackBlock
+0x100008534:  e8 07 00 f9   str	x8, [sp, #0x8]
+0x100008538:  1f 20 03 d5   nop
+0x10000853c:  e0 cd 04 5c   ldr	d0, 0x100011ef8
+0x100008540:  48 03 00 10   adr	x8, ___53-[AirDropBrowserViewController subscribeToProgresses]_block_invoke
+0x100008544:  1f 20 03 d5   nop
+0x100008548:  89 fb 07 10   adr	x9, ___block_descriptor_40_e8_32s_e26_?<v?>16?0"NSProgress"8l
+0x10000854c:  1f 20 03 d5   nop
+0x100008550:  e0 0b 00 fd   str	d0, [sp, #0x10]
+0x100008554:  e8 a7 01 a9   stp	x8, x9, [sp, #0x18]
+0x100008558:  f3 17 00 f9   str	x19, [sp, #0x28]
+0x10000855c:  1f 20 03 d5   nop
+0x100008560:  c1 09 0b 58   ldr	x1, 0x10001e698 ; sel__addSubscriberForCategory:usingPublishingHandler:
+0x100008564:  e3 23 00 91   add	x3, sp, #0x8
+0x100008568:  e0 03 14 aa   mov	x0, x20
+0x10000856c:  e2 03 15 aa   mov	x2, x21
+0x100008570:  5e 24 00 94   bl	j__objc_msgSend
+0x100008574:  fd 03 1d aa   mov	fp, fp
+0x100008578:  77 24 00 94   bl	j__objc_retainAutoreleasedReturnValue
+0x10000857c:  68 6a 76 f8   ldr	x8, [x19, x22]
+0x100008580:  60 6a 36 f8   str	x0, [x19, x22]
+0x100008584:  e0 03 08 aa   mov	x0, x8
+0x100008588:  67 24 00 94   bl	j__objc_release
+0x10000858c:  e0 03 15 aa   mov	x0, x21
+0x100008590:  65 24 00 94   bl	j__objc_release
+0x100008594:  ; loc_100008594
+0x100008594:  fd 7b 45 a9   ldp	fp, lr, [sp, #0x50]
+0x100008598:  f4 4f 44 a9   ldp	x20, x19, [sp, #0x40]
+0x10000859c:  f6 57 43 a9   ldp	x22, x21, [sp, #0x30]
+0x1000085a0:  ff 83 01 91   add	sp, sp, #0x60
+0x1000085a4:  c0 03 5f d6   ret
+

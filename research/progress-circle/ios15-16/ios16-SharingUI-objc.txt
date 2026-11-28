@@ -1,0 +1,2366 @@
+@protocol CAStateControllerDelegate
+
+@required
+
+@optional
+
+/* optional instance methods */
+-[CAStateControllerDelegate stateController:transitionDidStop:completed:];
+-[CAStateControllerDelegate stateController:transitionDidStart:speed:];
+-[CAStateControllerDelegate stateController:didSetStateOfLayer:];
+
+@end
+
+@protocol NSObject
+
+@required
+
+@property (TQ,R) hash;
+@property (T#,R) superclass;
+@property (T@"NSString",R,C) description;
+@property (T@"NSString",R,C) debugDescription;
+
+/* required instance methods */
+-[NSObject isProxy];
+-[NSObject isKindOfClass:];
+-[NSObject isMemberOfClass:];
+-[NSObject hash];
+-[NSObject conformsToProtocol:];
+-[NSObject respondsToSelector:];
+-[NSObject superclass];
+-[NSObject isEqual:];
+-[NSObject zone];
+-[NSObject autorelease];
+-[NSObject description];
+-[NSObject retain];
+-[NSObject retainCount];
+-[NSObject class];
+-[NSObject release];
+-[NSObject performSelector:];
+-[NSObject performSelector:withObject:];
+-[NSObject performSelector:withObject:withObject:];
+-[NSObject self];
+
+@optional
+
+/* optional instance methods */
+-[NSObject debugDescription];
+
+@end
+
+@protocol SDB332AgentProtocol <SDXPCDaemonProtocol>
+
+@required
+
+/* required instance methods */
+-[SDB332AgentProtocol pairTapped];
+-[SDB332AgentProtocol enableBluetoothTapped];
+
+@optional
+
+@end
+
+@protocol SDXPCDaemonProtocol <NSObject>
+
+@required
+
+/* required instance methods */
+-[SDXPCDaemonProtocol establishConnectionWithCompletionHandler:];
+
+@optional
+
+@end
+
+@protocol SFAirDropActivityViewControllerDelegate <NSObject>
+
+@required
+
+/* required instance methods */
+-[SFAirDropActivityViewControllerDelegate airDropActivityDidSuccessfullyCompleteTransfer];
+-[SFAirDropActivityViewControllerDelegate airDropActivityDidSuccessfullyStartTransfer];
+-[SFAirDropActivityViewControllerDelegate airDropActivityRequestingSharedItemsWithCompletionHandler:];
+
+@optional
+
+/* optional instance methods */
+-[SFAirDropActivityViewControllerDelegate airDropActivityDidFailToStartTransfer];
+-[SFAirDropActivityViewControllerDelegate airDropActivityDidReceiveInitialPeopleList];
+-[SFAirDropActivityViewControllerDelegate airDropActivityDoneButtonPressed];
+-[SFAirDropActivityViewControllerDelegate airDropActivityRequestingSharedItemsWithOptions:completionHandler:];
+-[SFAirDropActivityViewControllerDelegate nodePressedWithGUID:groupName:recipients:];
+-[SFAirDropActivityViewControllerDelegate nodePressedWithRecipients:];
+
+@end
+
+@protocol SFAirDropActivityViewControllerDelegate_Private <SFAirDropActivityViewControllerDelegate>
+
+@required
+
+/* required instance methods */
+-[SFAirDropActivityViewControllerDelegate_Private fmf_airDropActivityRequestingSharedItemsWithCompletionHandler:];
+
+@optional
+
+@end
+
+@protocol SFAirDropBrowserBatchDelegate <NSObject>
+
+@required
+
+/* required instance methods */
+-[SFAirDropBrowserBatchDelegate browserDidUpdatePeople:];
+
+@optional
+
+@end
+
+@protocol SFAirDropViewServiceHostProtocol <NSObject>
+
+@required
+
+/* required instance methods */
+-[SFAirDropViewServiceHostProtocol airDropViewServiceDidFinishTransferWithSuccess:];
+-[SFAirDropViewServiceHostProtocol airDropViewServiceDidRequestDismissal];
+-[SFAirDropViewServiceHostProtocol airDropViewServiceDidStartTransfer];
+-[SFAirDropViewServiceHostProtocol airDropViewServiceRequestingSharedItemsWithDataRequest:completionHandler:];
+-[SFAirDropViewServiceHostProtocol airDropViewServiceWillStartTransferToRecipient:];
+
+@optional
+
+@end
+
+@protocol SFAirDropViewServiceProtocol <NSObject>
+
+@required
+
+@optional
+
+@end
+
+@protocol SFB332UIProtocol <NSObject>
+
+@required
+
+/* required instance methods */
+-[SFB332UIProtocol setDeviceType:];
+-[SFB332UIProtocol showPairingStarted];
+-[SFB332UIProtocol showEnableBluetoothPill];
+-[SFB332UIProtocol acquireHUDTransaction];
+-[SFB332UIProtocol showPairConsentPrompt];
+-[SFB332UIProtocol showSubsequentPairSuccess];
+-[SFB332UIProtocol dismissUIAnimated:];
+-[SFB332UIProtocol dismissUnlockPrompt];
+-[SFB332UIProtocol showPairingSuccess];
+-[SFB332UIProtocol setShouldShowWhatsNew:];
+-[SFB332UIProtocol dismissBTPrompt];
+-[SFB332UIProtocol dismissChargingStatus];
+-[SFB332UIProtocol showChargingStatus];
+-[SFB332UIProtocol updateDeviceInfoWithName:batteryLevel:batteryLevelKnown:edge:orientation:];
+-[SFB332UIProtocol showPairingFailure];
+-[SFB332UIProtocol showUnlockPrompt];
+-[SFB332UIProtocol releaseHUDTransaction];
+
+@optional
+
+@end
+
+@protocol SFCollectionViewDelegateLayout <UICollectionViewDelegate>
+
+@required
+
+/* required instance methods */
+-[SFCollectionViewDelegateLayout collectionView:layout:preferredSizeForItemAtIndexPath:];
+
+@optional
+
+@end
+
+@protocol SFMagicHeadDelegate
+
+@required
+
+/* required instance methods */
+-[SFMagicHeadDelegate magicHead:requestingSubtitleTextChangeForState:];
+-[SFMagicHeadDelegate magicHeadDidFinishTransferForHead:];
+-[SFMagicHeadDelegate magicHeadDidStartTransferForHead:];
+-[SFMagicHeadDelegate magicHeadDidTerminateTransferForHead:];
+
+@optional
+
+@end
+
+@protocol SFMagicHeadWheelViewDelegate
+
+@required
+
+/* required instance methods */
+-[SFMagicHeadWheelViewDelegate magicHeadChangedFacingDegree:];
+-[SFMagicHeadWheelViewDelegate magicHeadChangedSelectionToNode:];
+-[SFMagicHeadWheelViewDelegate magicHeadDidFinishTransferForNode:];
+-[SFMagicHeadWheelViewDelegate magicHeadDidStartTransferForNode:];
+-[SFMagicHeadWheelViewDelegate magicHeadDidTerminateTransferForNode:];
+-[SFMagicHeadWheelViewDelegate magicHeadSelectedHeadRequestingDisabledState:];
+-[SFMagicHeadWheelViewDelegate magicHeadSelectedHeadRequestingSubtitleTextChangeForState:];
+-[SFMagicHeadWheelViewDelegate magicHeadSelectedNodeTapped:];
+
+@optional
+
+@end
+
+@protocol SFPersonCollectionViewCellDelegate <NSObject>
+
+@required
+
+/* required instance methods */
+-[SFPersonCollectionViewCellDelegate personCollectionViewCellDidFinishTransfer:];
+-[SFPersonCollectionViewCellDelegate personCollectionViewCellDidStartTransfer:];
+-[SFPersonCollectionViewCellDelegate personCollectionViewCellDidTerminateTransfer:];
+
+@optional
+
+@end
+
+@protocol SFWirelessSettingsControllerDelegate <NSObject>
+
+@required
+
+/* required instance methods */
+-[SFWirelessSettingsControllerDelegate wirelessSettingsDidChange:];
+
+@optional
+
+@end
+
+@protocol UIActionSheetDelegate <NSObject>
+
+@required
+
+@optional
+
+/* optional instance methods */
+-[UIActionSheetDelegate actionSheet:clickedButtonAtIndex:];
+-[UIActionSheetDelegate actionSheet:didDismissWithButtonIndex:];
+-[UIActionSheetDelegate actionSheet:willDismissWithButtonIndex:];
+-[UIActionSheetDelegate didPresentActionSheet:];
+-[UIActionSheetDelegate willPresentActionSheet:];
+-[UIActionSheetDelegate actionSheetCancel:];
+
+@end
+
+@protocol UICollectionViewDataSource <NSObject>
+
+@required
+
+/* required instance methods */
+-[UICollectionViewDataSource collectionView:cellForItemAtIndexPath:];
+-[UICollectionViewDataSource collectionView:numberOfItemsInSection:];
+
+@optional
+
+/* optional instance methods */
+-[UICollectionViewDataSource collectionView:indexPathForIndexTitle:atIndex:];
+-[UICollectionViewDataSource collectionView:canMoveItemAtIndexPath:];
+-[UICollectionViewDataSource collectionView:moveItemAtIndexPath:toIndexPath:];
+-[UICollectionViewDataSource numberOfSectionsInCollectionView:];
+-[UICollectionViewDataSource collectionView:viewForSupplementaryElementOfKind:atIndexPath:];
+-[UICollectionViewDataSource indexTitlesForCollectionView:];
+
+@end
+
+@protocol UICollectionViewDelegate <UIScrollViewDelegate>
+
+@required
+
+@optional
+
+/* optional instance methods */
+-[UICollectionViewDelegate collectionView:didUpdateFocusInContext:withAnimationCoordinator:];
+-[UICollectionViewDelegate collectionView:didEndDisplayingCell:forItemAtIndexPath:];
+-[UICollectionViewDelegate collectionView:willEndContextMenuInteractionWithConfiguration:animator:];
+-[UICollectionViewDelegate collectionView:willDisplayCell:forItemAtIndexPath:];
+-[UICollectionViewDelegate collectionView:performAction:forItemAtIndexPath:withSender:];
+-[UICollectionViewDelegate collectionView:targetIndexPathForMoveOfItemFromOriginalIndexPath:atCurrentIndexPath:toProposedIndexPath:];
+-[UICollectionViewDelegate collectionView:targetContentOffsetForProposedContentOffset:];
+-[UICollectionViewDelegate collectionView:shouldShowMenuForItemAtIndexPath:];
+-[UICollectionViewDelegate collectionView:canPerformAction:forItemAtIndexPath:withSender:];
+-[UICollectionViewDelegate collectionView:selectionFollowsFocusForItemAtIndexPath:];
+-[UICollectionViewDelegate collectionView:didUnhighlightItemAtIndexPath:];
+-[UICollectionViewDelegate collectionView:sceneActivationConfigurationForItemAtIndexPath:point:];
+-[UICollectionViewDelegate collectionView:shouldSelectItemAtIndexPath:];
+-[UICollectionViewDelegate collectionView:contextMenuConfigurationForItemAtIndexPath:point:];
+-[UICollectionViewDelegate collectionView:didHighlightItemAtIndexPath:];
+-[UICollectionViewDelegate collectionView:willDisplayContextMenuWithConfiguration:animator:];
+-[UICollectionViewDelegate collectionView:targetIndexPathForMoveFromItemAtIndexPath:toProposedIndexPath:];
+-[UICollectionViewDelegate collectionView:transitionLayoutForOldLayout:newLayout:];
+-[UICollectionViewDelegate collectionView:shouldSpringLoadItemAtIndexPath:withContext:];
+-[UICollectionViewDelegate collectionView:previewForHighlightingContextMenuWithConfiguration:];
+-[UICollectionViewDelegate collectionView:canFocusItemAtIndexPath:];
+-[UICollectionViewDelegate indexPathForPreferredFocusedViewInCollectionView:];
+-[UICollectionViewDelegate collectionView:shouldDeselectItemAtIndexPath:];
+-[UICollectionViewDelegate collectionView:previewForDismissingContextMenuWithConfiguration:];
+-[UICollectionViewDelegate collectionView:didSelectItemAtIndexPath:];
+-[UICollectionViewDelegate collectionView:canPerformPrimaryActionForItemAtIndexPath:];
+-[UICollectionViewDelegate collectionView:contextMenuConfigurationForItemsAtIndexPaths:point:];
+-[UICollectionViewDelegate collectionView:willPerformPreviewActionForMenuWithConfiguration:animator:];
+-[UICollectionViewDelegate collectionView:shouldHighlightItemAtIndexPath:];
+-[UICollectionViewDelegate collectionView:willDisplaySupplementaryView:forElementKind:atIndexPath:];
+-[UICollectionViewDelegate collectionView:shouldBeginMultipleSelectionInteractionAtIndexPath:];
+-[UICollectionViewDelegate collectionView:contextMenuConfiguration:dismissalPreviewForItemAtIndexPath:];
+-[UICollectionViewDelegate collectionView:didEndDisplayingSupplementaryView:forElementOfKind:atIndexPath:];
+-[UICollectionViewDelegate collectionView:performPrimaryActionForItemAtIndexPath:];
+-[UICollectionViewDelegate collectionView:didDeselectItemAtIndexPath:];
+-[UICollectionViewDelegate collectionView:shouldUpdateFocusInContext:];
+-[UICollectionViewDelegate collectionView:canEditItemAtIndexPath:];
+-[UICollectionViewDelegate collectionView:contextMenuConfiguration:highlightPreviewForItemAtIndexPath:];
+-[UICollectionViewDelegate collectionView:didBeginMultipleSelectionInteractionAtIndexPath:];
+-[UICollectionViewDelegate collectionViewDidEndMultipleSelectionInteraction:];
+
+@end
+
+@protocol UIScrollViewDelegate <NSObject>
+
+@required
+
+@optional
+
+/* optional instance methods */
+-[UIScrollViewDelegate scrollViewDidZoom:];
+-[UIScrollViewDelegate scrollViewWillBeginZooming:withView:];
+-[UIScrollViewDelegate scrollViewDidScrollToTop:];
+-[UIScrollViewDelegate scrollViewWillBeginDecelerating:];
+-[UIScrollViewDelegate scrollViewShouldScrollToTop:];
+-[UIScrollViewDelegate scrollViewDidEndZooming:withView:atScale:];
+-[UIScrollViewDelegate scrollViewDidChangeAdjustedContentInset:];
+-[UIScrollViewDelegate scrollViewDidScroll:];
+-[UIScrollViewDelegate scrollViewDidEndDragging:willDecelerate:];
+-[UIScrollViewDelegate scrollViewDidEndScrollingAnimation:];
+-[UIScrollViewDelegate scrollViewWillBeginDragging:];
+-[UIScrollViewDelegate scrollViewWillEndDragging:withVelocity:targetContentOffset:];
+-[UIScrollViewDelegate scrollViewDidEndDecelerating:];
+-[UIScrollViewDelegate viewForZoomingInScrollView:];
+
+@end
+
+@protocol UIViewSpringAnimationBehaviorDescribing
+
+@required
+
+/* required instance methods */
+-[UIViewSpringAnimationBehaviorDescribing parametersForTransitionFromState:toState:];
+
+@optional
+
+@end
+
+@protocol _UIRemoteViewControllerContaining <NSObject>
+
+@required
+
+@property (T@"_UIRemoteViewController",R,N) _containedRemoteViewController;
+
+/* required instance methods */
+-[_UIRemoteViewControllerContaining _containedRemoteViewController];
+
+@optional
+
+@end
+
+@interface SFAdjustedImageView : UIImageView
+
+/* instance methods */
+-[SFAdjustedImageView updateViewForAssetType:adjustmentsURL:];
+
+@end
+
+@interface SFAirDropActiveIconView : UIImageView {
+    /* instance variables */
+    @"UIView" _circleMaskView;
+    B _masked;
+}
+
+@property (TB,N,GisMasked,V_masked) masked;
+
+/* class methods */
++[SFAirDropActiveIconView baseImage];
+
+/* instance methods */
+-[SFAirDropActiveIconView layoutSubviews];
+-[SFAirDropActiveIconView initWithFrame:grayscale:];
+-[SFAirDropActiveIconView isMasked];
+-[SFAirDropActiveIconView setMasked:];
+
+@end
+
+@interface SFAirDropActivityViewController : UIViewController <UICollectionViewDataSource, SFCollectionViewDelegateLayout, SFAirDropBrowserBatchDelegate, SFPersonCollectionViewCellDelegate, SFWirelessSettingsControllerDelegate> {
+    /* instance variables */
+    @"NSString" _sendingAppBundleID;
+    q _attachmentCount;
+    @"NSString" _sessionID;
+    q _sharedItemsRequestID;
+    @"UILabel" _titleLabel;
+    @"UIButton" _reportBugButton;
+    @"NSLayoutConstraint" _titleLabelTopConstraint;
+    d _titleLabelTopConstraintDefaultConstant;
+    @"SFAirDropIconView" _airDropIconView;
+    @"NSLayoutConstraint" _airDropIconLeftConstraint;
+    @"UITextView" _noWifiTextView;
+    @"NSLayoutConstraint" _noWifiRightConstraint;
+    @"SFAirDropActiveIconView" _airDropActiveIconView;
+    @"NSLayoutConstraint" _airDropActiveIconLeftConstraint;
+    @"UITextView" _instructionsTextView;
+    @"NSLayoutConstraint" _instructionsRightConstraint;
+    @"SFAirDropActiveIconView" _airDropInactiveIconView;
+    @"NSLayoutConstraint" _airDropInactiveIconLeftConstraint;
+    @"UITextView" _noAWDLTextView;
+    @"NSLayoutConstraint" _noAWDLRightConstraint;
+    @"NSLayoutConstraint" _largeTextAirdropViewYConstraint;
+    @"NSArray" _textViewConstraints;
+    @"NSArray" _largeTextTextViewConstraints;
+    @"NSArray" _airdropViewYConstraints;
+    @"NSArray" _largeTextAirdropViewYConstraints;
+    @"UICollectionView" _collectionView;
+    @"UICollectionView" _detailCollectionView;
+    @"UIButton" _showMoreButton;
+    B _shouldExpandTextIfNeeded;
+    @"SFCollectionViewLayout" _collectionViewLayout;
+    @"SFCollectionViewLayout" _detailCollectionViewLayout;
+    @"SFAirDropBrowser" _browser;
+    @ _progressToken;
+    @"NSMutableDictionary" _personToProgress;
+    @"NSMutableDictionary" _personToStoredTransferFinalState;
+    @"NSMutableDictionary" _personToSharedItemsRequestID;
+    @"NSMutableDictionary" _sharedItemsRequestIDToPreviewPhoto;
+    @"SFWirelessSettingsController" _wirelessSettings;
+    @"NSMutableOrderedSet" _cachedSharedItems;
+    B _itemsRequested;
+    B _itemsReady;
+    @"NSOperationQueue" _operationQueue;
+    q _generatedPreviews;
+    @"UIVisualEffectView" _titleVibrancyView;
+    @"UIVisualEffectView" _instructionsVibrancyView;
+    @"UIVisualEffectView" _iconsVibrancyView;
+    @"UIButton" _doneButton;
+    @"UIFocusContainerGuide" _fcg;
+    B _doneFocused;
+    ^{__SFOperation=} _logger;
+    {CGSize="width"d"height"d} _minimumPreferredContentSize;
+    @"NSArray" _people;
+    @"NSMapTable" _realNameToFirstSeenTimestamp;
+    Q _peopleStartTimestamp;
+    B _browserPaused;
+    B _didSelectNode;
+    i _sharedItemsCount;
+    @"NSMutableDictionary" _sharedItemsMap;
+    @"NSIndexPath" _focusedIndexPath;
+    B _sharedItemsAvailable;
+    B _otherActivityViewPresented;
+    B _darkStyleOnLegacyApp;
+    B _multipleRows;
+    B _manuallyManageBrowsing;
+    @"NSObject<SFAirDropActivityViewControllerDelegate>" _delegate;
+    @"NSArray" _urlsBeingShared;
+    @"NSArray" _photosAssetIDs;
+    @"NSString" _overriddenTitleText;
+    @"NSString" _overriddenNoWiFIBTText;
+    @"NSString" _overriddenNoAWDLText;
+    @"NSString" _overriddenInstructionsText;
+    {?="val"[8I]} _sendingApplicationAuditToken;
+}
+
+@property (TB,N,V_manuallyManageBrowsing) manuallyManageBrowsing;
+@property (T{?=[8I]},N,V_sendingApplicationAuditToken) sendingApplicationAuditToken;
+@property (T@"NSObject<SFAirDropActivityViewControllerDelegate>",W,N,V_delegate) delegate;
+@property (T{CGSize=dd},R,N) suggestedThumbnailSize;
+@property (TB,N,V_sharedItemsAvailable) sharedItemsAvailable;
+@property (TB,N,V_otherActivityViewPresented) otherActivityViewPresented;
+@property (TB,N,V_darkStyleOnLegacyApp) darkStyleOnLegacyApp;
+@property (TB,N,V_multipleRows) multipleRows;
+@property (T@"NSArray",C,N,V_urlsBeingShared) urlsBeingShared;
+@property (T@"NSArray",C,N,V_photosAssetIDs) photosAssetIDs;
+@property (T@"NSString",C,N,V_overriddenTitleText) overriddenTitleText;
+@property (T@"NSString",C,N,V_overriddenNoWiFIBTText) overriddenNoWiFIBTText;
+@property (T@"NSString",C,N,V_overriddenNoAWDLText) overriddenNoAWDLText;
+@property (T@"NSString",C,N,V_overriddenInstructionsText) overriddenInstructionsText;
+@property (TQ,R) hash;
+@property (T#,R) superclass;
+@property (T@"NSString",R,C) description;
+@property (T@"NSString",R,C) debugDescription;
+
+/* class methods */
++[SFAirDropActivityViewController airDropActivityCanPerformActivityWithItemClasses:];
++[SFAirDropActivityViewController isAirDropAvailable];
+
+/* instance methods */
+-[SFAirDropActivityViewController collectionView:didUpdateFocusInContext:withAnimationCoordinator:];
+-[SFAirDropActivityViewController preferredFocusEnvironments];
+-[SFAirDropActivityViewController collectionView:cellForItemAtIndexPath:];
+-[SFAirDropActivityViewController collectionView:layout:insetForSectionAtIndex:];
+-[SFAirDropActivityViewController collectionView:numberOfItemsInSection:];
+-[SFAirDropActivityViewController collectionView:shouldSelectItemAtIndexPath:];
+-[SFAirDropActivityViewController touchesMoved:withEvent:];
+-[SFAirDropActivityViewController titleText];
+-[SFAirDropActivityViewController indexPathForPreferredFocusedViewInCollectionView:];
+-[SFAirDropActivityViewController collectionView:didSelectItemAtIndexPath:];
+-[SFAirDropActivityViewController dealloc];
+-[SFAirDropActivityViewController viewDidLoad];
+-[SFAirDropActivityViewController stopBrowsing];
+-[SFAirDropActivityViewController delegate];
+-[SFAirDropActivityViewController viewDidLayoutSubviews];
+-[SFAirDropActivityViewController collectionView:didDeselectItemAtIndexPath:];
+-[SFAirDropActivityViewController startBrowsing];
+-[SFAirDropActivityViewController isWifiEnabled];
+-[SFAirDropActivityViewController viewWillAppear:];
+-[SFAirDropActivityViewController traitCollectionDidChange:];
+-[SFAirDropActivityViewController didEnterBackground:];
+-[SFAirDropActivityViewController touchesEnded:withEvent:];
+-[SFAirDropActivityViewController touchesBegan:withEvent:];
+-[SFAirDropActivityViewController updatePreferredContentSize];
+-[SFAirDropActivityViewController setDelegate:];
+-[SFAirDropActivityViewController willEnterForeground:];
+-[SFAirDropActivityViewController invalidate];
+-[SFAirDropActivityViewController viewDidDisappear:];
+-[SFAirDropActivityViewController initWithNibName:bundle:];
+-[SFAirDropActivityViewController showMore:];
+-[SFAirDropActivityViewController urlsBeingShared];
+-[SFAirDropActivityViewController collectionView:layout:preferredSizeForItemAtIndexPath:];
+-[SFAirDropActivityViewController setUrlsBeingShared:];
+-[SFAirDropActivityViewController browserDidUpdatePeople:];
+-[SFAirDropActivityViewController handleOperationCallback:event:withResults:];
+-[SFAirDropActivityViewController isBluetoothEnabled];
+-[SFAirDropActivityViewController photosAssetIDs];
+-[SFAirDropActivityViewController setPhotosAssetIDs:];
+-[SFAirDropActivityViewController wirelessSettingsDidChange:];
+-[SFAirDropActivityViewController _updateFontSizes];
+-[SFAirDropActivityViewController calculatePreferredContentSize];
+-[SFAirDropActivityViewController _startTelemetry];
+-[SFAirDropActivityViewController addImage:withAttachmentName:description:previewImage:itemIndex:];
+-[SFAirDropActivityViewController indexSetToIndexPaths:inSection:];
+-[SFAirDropActivityViewController _cachedPreferredItemSize];
+-[SFAirDropActivityViewController _collectTelemetryForPeople:];
+-[SFAirDropActivityViewController _createiOSLayoutConstraints];
+-[SFAirDropActivityViewController _createtvOSLayoutConstraints];
+-[SFAirDropActivityViewController _emitTelemetryForPerson:];
+-[SFAirDropActivityViewController _fontWithStyle:maxSizeCategory:traits:];
+-[SFAirDropActivityViewController _setIsLoadingActivityItemProviders:];
+-[SFAirDropActivityViewController _stopTelemetry];
+-[SFAirDropActivityViewController _updateExclusionPathsForTextViews];
+-[SFAirDropActivityViewController addAttributedString:withAttachmentName:description:previewImage:itemIndex:];
+-[SFAirDropActivityViewController addData:ofType:withAttachmentName:description:previewImage:itemIndex:];
+-[SFAirDropActivityViewController addItemProvider:withAttachmentName:description:previewImage:];
+-[SFAirDropActivityViewController addItemProvider:withDataType:attachmentName:description:previewImage:];
+-[SFAirDropActivityViewController addString:withAttachmentName:description:previewImage:itemIndex:];
+-[SFAirDropActivityViewController addURL:withAttachmentName:description:previewImage:itemIndex:];
+-[SFAirDropActivityViewController attributedStringWithTitle:content:];
+-[SFAirDropActivityViewController cellForPerson:];
+-[SFAirDropActivityViewController cleanupWithSelectedActivityType:];
+-[SFAirDropActivityViewController createURLPayloadForData:ofType:withAttachmentName:description:previewImage:itemIndex:completion:];
+-[SFAirDropActivityViewController darkStyleOnLegacyApp];
+-[SFAirDropActivityViewController doneButtonAction:];
+-[SFAirDropActivityViewController enableAirDropRequiredFeatures];
+-[SFAirDropActivityViewController enableModernShareSheeet];
+-[SFAirDropActivityViewController generateSpecialPreviewPhotoForRequestID:];
+-[SFAirDropActivityViewController handleImageItemProvider:withAttachmentName:description:previewImage:itemIndex:];
+-[SFAirDropActivityViewController handleLivePhotoItemProvider:withAttachmentName:description:previewImage:itemIndex:];
+-[SFAirDropActivityViewController handleOtherItemProvider:withDataType:attachmentName:description:previewImage:];
+-[SFAirDropActivityViewController instructionsText];
+-[SFAirDropActivityViewController isDebugMode];
+-[SFAirDropActivityViewController isTetheredModeEnabled];
+-[SFAirDropActivityViewController isValidPayload:toPerson:invalidMessage:];
+-[SFAirDropActivityViewController manuallyManageBrowsing];
+-[SFAirDropActivityViewController multipleRows];
+-[SFAirDropActivityViewController noAWDLText];
+-[SFAirDropActivityViewController noWiFiBTText];
+-[SFAirDropActivityViewController otherActivityViewPresented];
+-[SFAirDropActivityViewController overriddenInstructionsText];
+-[SFAirDropActivityViewController overriddenNoAWDLText];
+-[SFAirDropActivityViewController overriddenNoWiFIBTText];
+-[SFAirDropActivityViewController overriddenTitleText];
+-[SFAirDropActivityViewController personCollectionViewCellDidFinishTransfer:];
+-[SFAirDropActivityViewController personCollectionViewCellDidStartTransfer:];
+-[SFAirDropActivityViewController personCollectionViewCellDidTerminateTransfer:];
+-[SFAirDropActivityViewController sendingApplicationAuditToken];
+-[SFAirDropActivityViewController setDarkStyleOnLegacyApp:];
+-[SFAirDropActivityViewController setManuallyManageBrowsing:];
+-[SFAirDropActivityViewController setMultipleRows:];
+-[SFAirDropActivityViewController setNeedsRequestingSharedItems];
+-[SFAirDropActivityViewController setOtherActivityViewPresented:];
+-[SFAirDropActivityViewController setOverriddenInstructionsText:];
+-[SFAirDropActivityViewController setOverriddenNoAWDLText:];
+-[SFAirDropActivityViewController setOverriddenNoWiFIBTText:];
+-[SFAirDropActivityViewController setOverriddenTitleText:];
+-[SFAirDropActivityViewController setSendingApplicationAuditToken:];
+-[SFAirDropActivityViewController setSharedItemsAvailable:];
+-[SFAirDropActivityViewController sharedItemsAvailable];
+-[SFAirDropActivityViewController startTransferForPeople:];
+-[SFAirDropActivityViewController subscribeToProgresses];
+-[SFAirDropActivityViewController subscribedProgress:forPersonWithRealName:];
+-[SFAirDropActivityViewController suggestedThumbnailSize];
+-[SFAirDropActivityViewController unpublishedProgressForPersonWithRealName:];
+-[SFAirDropActivityViewController unsubscribeToProgresses];
+-[SFAirDropActivityViewController updateContentAreaAnimated:];
+-[SFAirDropActivityViewController updateShowMoreButtonForShowPeople:inactive:active:static:];
+-[SFAirDropActivityViewController wifiBtHelpTextLocalizedStringKey];
+
+@end
+
+@interface SFAirDropDiscoveryController : NSObject <UIActionSheetDelegate, SFWirelessSettingsControllerDelegate> {
+    /* instance variables */
+    @ _delegate;
+    B _isVisible;
+    B _isLegacyDevice;
+    B _isLegacyModeEnabled;
+    B _isLegacyModeSettable;
+    ^{__SFOperation=} _controller;
+    @ _alertControllerDelegate;
+    @"UIAlertController" _alertController;
+    @"SFWirelessSettingsController" _settingsController;
+    q _discoverableMode;
+}
+
+@property (TB,R,GisVisible) visible;
+@property (Tq) discoverableMode;
+@property (TB,R) isTimeLimitedEveryoneMode;
+@property (TB,R,GisLegacyDevice) legacyDevice;
+@property (TB,GisLegacyModeEnabled) legacyModeEnabled;
+@property (TB,R,GisLegacyModeSettable) legacyModeSettable;
+@property (T@"<SFAirDropDiscoveryControllerDelegate>",W,V_delegate) delegate;
+@property (T@"<SFAirDropDiscoveryAlertControllerDelegate>",W,V_alertControllerDelegate) alertControllerDelegate;
+@property (TQ,R) hash;
+@property (T#,R) superclass;
+@property (T@"NSString",R,C) description;
+@property (T@"NSString",R,C) debugDescription;
+
+/* instance methods */
+-[SFAirDropDiscoveryController isVisible];
+-[SFAirDropDiscoveryController dealloc];
+-[SFAirDropDiscoveryController delegate];
+-[SFAirDropDiscoveryController init];
+-[SFAirDropDiscoveryController setDelegate:];
+-[SFAirDropDiscoveryController invalidate];
+-[SFAirDropDiscoveryController handleOperationCallback:event:withResults:];
+-[SFAirDropDiscoveryController wirelessSettingsDidChange:];
+-[SFAirDropDiscoveryController setAlertControllerDelegate:];
+-[SFAirDropDiscoveryController discoverableModeAlertController];
+-[SFAirDropDiscoveryController alertControllerDelegate];
+-[SFAirDropDiscoveryController discoverableMode];
+-[SFAirDropDiscoveryController discoverableModeToString:];
+-[SFAirDropDiscoveryController isLegacyDevice];
+-[SFAirDropDiscoveryController isLegacyModeEnabled];
+-[SFAirDropDiscoveryController isLegacyModeSettable];
+-[SFAirDropDiscoveryController isTimeLimitedEveryoneMode];
+-[SFAirDropDiscoveryController operationDiscoverableModeToInteger:];
+-[SFAirDropDiscoveryController setDiscoverableMode:];
+-[SFAirDropDiscoveryController setLegacyModeEnabled:];
+-[SFAirDropDiscoveryController updateAlertControllerTitle];
+
+@end
+
+@interface SFAirDropIconView : UIControl {
+    /* instance variables */
+    @"UIImageView" _imageView;
+}
+
+/* instance methods */
+-[SFAirDropIconView layoutSubviews];
+-[SFAirDropIconView setHighlighted:];
+-[SFAirDropIconView initWithFrame:];
+-[SFAirDropIconView loadImageIfNeeded];
+
+@end
+
+@interface SFAirDropInstructionsViewController : UIViewController <SFCollectionViewDelegateLayout> {
+    /* instance variables */
+    @"SFCollectionViewLayout" _collectionViewLayout;
+    {CGSize="width"d"height"d} _minimumPreferredContentSize;
+    @"UITextView" _instructionsTextView;
+    @"SFAirDropActiveIconView" _airDropActiveIconView;
+}
+
+@property (T@"UITextView",R,N,V_instructionsTextView) instructionsTextView;
+@property (T@"SFAirDropActiveIconView",R,N,V_airDropActiveIconView) airDropActiveIconView;
+@property (TQ,R) hash;
+@property (T#,R) superclass;
+@property (T@"NSString",R,C) description;
+@property (T@"NSString",R,C) debugDescription;
+
+/* instance methods */
+-[SFAirDropInstructionsViewController viewDidLoad];
+-[SFAirDropInstructionsViewController viewDidLayoutSubviews];
+-[SFAirDropInstructionsViewController traitCollectionDidChange:];
+-[SFAirDropInstructionsViewController updatePreferredContentSize];
+-[SFAirDropInstructionsViewController collectionView:layout:preferredSizeForItemAtIndexPath:];
+-[SFAirDropInstructionsViewController _updateFontSizes];
+-[SFAirDropInstructionsViewController _airDropText];
+-[SFAirDropInstructionsViewController _cachedPreferredItemSize];
+-[SFAirDropInstructionsViewController _fontWithStyle:maxSizeCategory:traits:];
+-[SFAirDropInstructionsViewController _instructionsBaseFormatString];
+-[SFAirDropInstructionsViewController _instructionsText];
+-[SFAirDropInstructionsViewController _layoutiOSSubviews];
+-[SFAirDropInstructionsViewController _titleLabelHeight];
+-[SFAirDropInstructionsViewController airDropActiveIconView];
+-[SFAirDropInstructionsViewController attributedStringWithTitle:content:];
+-[SFAirDropInstructionsViewController instructionsTextView];
+
+@end
+
+@interface SFAirDropMagicHeadViewController : UIViewController <SFMagicHeadWheelViewDelegate> {
+    /* instance variables */
+    B _magicHead;
+    B _enabled;
+    B _viewVisible;
+    B _motionUpdatesStarted;
+    @"NSObject<SFAirDropMagicHeadViewControllerDelegate>" _delegate;
+    Q _numberOfDots;
+    d _dotsRadius;
+    @"UILabel" _nameLabel;
+    @"UILabel" _nameLabel2;
+    @"UILabel" _secondLabel;
+    @"CMMotionManager" _motionManager;
+    d _initialAngleDegrees;
+    q _currentOrientation;
+    @"SFMagicHeadWheelView" _wheelView;
+}
+
+@property (T@"UILabel",&,N,V_nameLabel) nameLabel;
+@property (T@"UILabel",&,N,V_nameLabel2) nameLabel2;
+@property (T@"UILabel",&,N,V_secondLabel) secondLabel;
+@property (TB,N,V_viewVisible) viewVisible;
+@property (TB,N,V_motionUpdatesStarted) motionUpdatesStarted;
+@property (T@"CMMotionManager",&,N,V_motionManager) motionManager;
+@property (Td,N,V_initialAngleDegrees) initialAngleDegrees;
+@property (Tq,N,V_currentOrientation) currentOrientation;
+@property (T@"SFMagicHeadWheelView",&,N,V_wheelView) wheelView;
+@property (T@"NSObject<SFAirDropMagicHeadViewControllerDelegate>",W,V_delegate) delegate;
+@property (TQ,N,V_numberOfDots) numberOfDots;
+@property (Td,N,V_dotsRadius) dotsRadius;
+@property (TB,N,GisMagicHead,V_magicHead) magicHead;
+@property (TB,R,N) shouldBeHidden;
+@property (TB,N,V_enabled) enabled;
+
+/* instance methods */
+-[SFAirDropMagicHeadViewController setEnabled:];
+-[SFAirDropMagicHeadViewController dealloc];
+-[SFAirDropMagicHeadViewController viewDidLoad];
+-[SFAirDropMagicHeadViewController delegate];
+-[SFAirDropMagicHeadViewController viewDidLayoutSubviews];
+-[SFAirDropMagicHeadViewController update];
+-[SFAirDropMagicHeadViewController setViewVisible:];
+-[SFAirDropMagicHeadViewController viewWillAppear:];
+-[SFAirDropMagicHeadViewController currentOrientation];
+-[SFAirDropMagicHeadViewController start];
+-[SFAirDropMagicHeadViewController enabled];
+-[SFAirDropMagicHeadViewController nameLabel];
+-[SFAirDropMagicHeadViewController stop];
+-[SFAirDropMagicHeadViewController setDelegate:];
+-[SFAirDropMagicHeadViewController viewDidDisappear:];
+-[SFAirDropMagicHeadViewController initWithNibName:bundle:];
+-[SFAirDropMagicHeadViewController setNameLabel:];
+-[SFAirDropMagicHeadViewController updateLabels];
+-[SFAirDropMagicHeadViewController isMagicHead];
+-[SFAirDropMagicHeadViewController setDotsRadius:];
+-[SFAirDropMagicHeadViewController setMagicHead:];
+-[SFAirDropMagicHeadViewController setNumberOfDots:];
+-[SFAirDropMagicHeadViewController wheelView];
+-[SFAirDropMagicHeadViewController motionManager];
+-[SFAirDropMagicHeadViewController viewVisible];
+-[SFAirDropMagicHeadViewController shouldBeHidden];
+-[SFAirDropMagicHeadViewController setMotionManager:];
+-[SFAirDropMagicHeadViewController setSecondLabel:];
+-[SFAirDropMagicHeadViewController secondLabel];
+-[SFAirDropMagicHeadViewController setWheelView:];
+-[SFAirDropMagicHeadViewController setCurrentOrientation:];
+-[SFAirDropMagicHeadViewController resetTransferStateWithRealName:];
+-[SFAirDropMagicHeadViewController calculatePreferredSize];
+-[SFAirDropMagicHeadViewController dotsRadius];
+-[SFAirDropMagicHeadViewController handleDeviceMotion:];
+-[SFAirDropMagicHeadViewController headForRealName:];
+-[SFAirDropMagicHeadViewController initialAngleDegrees];
+-[SFAirDropMagicHeadViewController magicHeadChangedFacingDegree:];
+-[SFAirDropMagicHeadViewController magicHeadChangedSelectionToNode:];
+-[SFAirDropMagicHeadViewController magicHeadDidFinishTransferForNode:];
+-[SFAirDropMagicHeadViewController magicHeadDidStartTransferForNode:];
+-[SFAirDropMagicHeadViewController magicHeadDidTerminateTransferForNode:];
+-[SFAirDropMagicHeadViewController magicHeadSelectedHeadRequestingDisabledState:];
+-[SFAirDropMagicHeadViewController magicHeadSelectedHeadRequestingSubtitleTextChangeForState:];
+-[SFAirDropMagicHeadViewController magicHeadSelectedNodeTapped:];
+-[SFAirDropMagicHeadViewController motionUpdatesStarted];
+-[SFAirDropMagicHeadViewController nameLabel2];
+-[SFAirDropMagicHeadViewController numberOfDots];
+-[SFAirDropMagicHeadViewController resetSecondLabel];
+-[SFAirDropMagicHeadViewController setInitialAngleDegrees:];
+-[SFAirDropMagicHeadViewController setMotionUpdatesStarted:];
+-[SFAirDropMagicHeadViewController setNameLabel2:];
+-[SFAirDropMagicHeadViewController setSecondLabelText:withTextColor:animated:completion:];
+-[SFAirDropMagicHeadViewController subscribedProgress:forPersonWithRealName:];
+-[SFAirDropMagicHeadViewController transferCancelledToPerson:];
+-[SFAirDropMagicHeadViewController updateNodes:withPersonToProgress:];
+-[SFAirDropMagicHeadViewController userSelectedWithRealName:];
+
+@end
+
+@interface SFAirDropPayload : NSObject {
+    /* instance variables */
+    B _wasString;
+    @"NSURL" _URL;
+    @"NSData" _data;
+    @"NSString" _type;
+    @"UIImage" _previewImage;
+    @"NSString" _payloadDescription;
+    q _identifer;
+}
+
+@property (T@"NSURL",C,N,V_URL) URL;
+@property (T@"NSData",&,N,V_data) data;
+@property (T@"NSString",C,N,V_type) type;
+@property (T@"UIImage",&,N,V_previewImage) previewImage;
+@property (T@"NSString",C,N,V_payloadDescription) payloadDescription;
+@property (Tq,N,V_identifer) identifer;
+@property (TB,N,V_wasString) wasString;
+
+/* class methods */
++[SFAirDropPayload newPayloadWithData:ofType:description:previewImage:identifier:];
++[SFAirDropPayload newPayloadWithURL:description:previewImage:identifier:];
+
+/* instance methods */
+-[SFAirDropPayload hash];
+-[SFAirDropPayload URL];
+-[SFAirDropPayload setURL:];
+-[SFAirDropPayload setType:];
+-[SFAirDropPayload isEqual:];
+-[SFAirDropPayload description];
+-[SFAirDropPayload data];
+-[SFAirDropPayload setData:];
+-[SFAirDropPayload type];
+-[SFAirDropPayload previewImage];
+-[SFAirDropPayload setPreviewImage:];
+-[SFAirDropPayload payloadDescription];
+-[SFAirDropPayload setPayloadDescription:];
+-[SFAirDropPayload identifer];
+-[SFAirDropPayload setIdentifer:];
+-[SFAirDropPayload setWasString:];
+-[SFAirDropPayload wasString];
+
+@end
+
+@interface SFAirDropViewController : UIViewController <SFAirDropViewServiceHostProtocol, _UIRemoteViewControllerContaining> {
+    /* instance variables */
+    @"_SFAirDropRemoteViewController" _childViewController;
+    @ _extensionRequest;
+    @"<SFAirDropViewControllerDelegate>" _delegate;
+    @"NSExtension" _extension;
+}
+
+@property (T@"NSExtension",&,N,V_extension) extension;
+@property (T@"<SFAirDropViewControllerDelegate>",W,N,V_delegate) delegate;
+@property (TQ,R) hash;
+@property (T#,R) superclass;
+@property (T@"NSString",R,C) description;
+@property (T@"NSString",R,C) debugDescription;
+@property (T@"_UIRemoteViewController",R,N) _containedRemoteViewController;
+
+/* instance methods */
+-[SFAirDropViewController dealloc];
+-[SFAirDropViewController extension];
+-[SFAirDropViewController setExtension:];
+-[SFAirDropViewController viewDidLoad];
+-[SFAirDropViewController delegate];
+-[SFAirDropViewController setDelegate:];
+-[SFAirDropViewController _containedRemoteViewController];
+-[SFAirDropViewController _presentationControllerDidDismiss:];
+-[SFAirDropViewController _setChildViewController:];
+-[SFAirDropViewController initWithNoContentView:];
+-[SFAirDropViewController _setExtensionRequest:];
+-[SFAirDropViewController airDropViewServiceDidFinishTransferWithSuccess:];
+-[SFAirDropViewController airDropViewServiceDidRequestDismissal];
+-[SFAirDropViewController airDropViewServiceDidStartTransfer];
+-[SFAirDropViewController airDropViewServiceRequestingSharedItemsWithDataRequest:completionHandler:];
+-[SFAirDropViewController airDropViewServiceWillStartTransferToRecipient:];
+
+@end
+
+@interface SFAppContent : NSObject {
+    /* instance variables */
+    @"AMSBag" _amsBag;
+    ^^{CGImage} _appIcon;
+    @"LSApplicationProxy" _appProxy;
+    @"NSString" _appName;
+    @"NSDictionary" _amsArtworkDict;
+    @"NSString" _amsLaunchURL;
+    @"NSError" _amsResultsError;
+    i _amsResultsState;
+    @"NSMutableArray" _infoFetchRequests;
+    @"SFLaunchRequest" _launchRequest;
+    @"NSArray" _adamIDs;
+    @"NSURL" _amsURLOverride;
+    @"NSObject<OS_dispatch_queue>" _dispatchQueue;
+}
+
+@property (T@"NSArray",&,N,V_adamIDs) adamIDs;
+@property (T@"NSURL",&,N,V_amsURLOverride) amsURLOverride;
+@property (T@"NSObject<OS_dispatch_queue>",&,N,V_dispatchQueue) dispatchQueue;
+@property (TB,R,N) installed;
+
+/* instance methods */
+-[SFAppContent dispatchQueue];
+-[SFAppContent setDispatchQueue:];
+-[SFAppContent _launchOptions];
+-[SFAppContent installed];
+-[SFAppContent adamIDs];
+-[SFAppContent setAdamIDs:];
+-[SFAppContent _amsRun];
+-[SFAppContent _amsAppNameFromResult:];
+-[SFAppContent _amsArtworkDictionaryFromResult:];
+-[SFAppContent _amsFetchAppResultsWithCompletion:];
+-[SFAppContent _amsFetchArtworkIfNeeded];
+-[SFAppContent _amsFetchArtworkWithRequest:];
+-[SFAppContent _amsFetchResults];
+-[SFAppContent _amsFirstResponseDataItemFromResult:];
+-[SFAppContent _amsLaunchIfNeeded];
+-[SFAppContent _amsLaunchURLFromResult:];
+-[SFAppContent _fetchNameAndIconWithSize:completion:];
+-[SFAppContent _launchWithCompletion:];
+-[SFAppContent amsURLOverride];
+-[SFAppContent fetchNameAndIconWithSize:completion:];
+-[SFAppContent initWithAdamIDs:];
+-[SFAppContent launchWithCompletion:];
+-[SFAppContent setAmsURLOverride:];
+
+@end
+
+@interface SFB332SetupObserver : SFXPCClient {
+    /* instance variables */
+    @"<SFB332UIProtocol>" _delegate;
+}
+
+@property (T@"<SFB332UIProtocol>",W,N,V_delegate) delegate;
+
+/* instance methods */
+-[SFB332SetupObserver remoteObjectInterface];
+-[SFB332SetupObserver setDeviceType:];
+-[SFB332SetupObserver activate];
+-[SFB332SetupObserver showPairingStarted];
+-[SFB332SetupObserver showEnableBluetoothPill];
+-[SFB332SetupObserver acquireHUDTransaction];
+-[SFB332SetupObserver showPairConsentPrompt];
+-[SFB332SetupObserver showSubsequentPairSuccess];
+-[SFB332SetupObserver delegate];
+-[SFB332SetupObserver pairTapped];
+-[SFB332SetupObserver dismissUIAnimated:];
+-[SFB332SetupObserver machServiceName];
+-[SFB332SetupObserver exportedInterface];
+-[SFB332SetupObserver dismissUnlockPrompt];
+-[SFB332SetupObserver showPairingSuccess];
+-[SFB332SetupObserver setShouldShowWhatsNew:];
+-[SFB332SetupObserver dismissBTPrompt];
+-[SFB332SetupObserver dismissChargingStatus];
+-[SFB332SetupObserver showChargingStatus];
+-[SFB332SetupObserver updateDeviceInfoWithName:batteryLevel:batteryLevelKnown:edge:orientation:];
+-[SFB332SetupObserver enableBluetoothTapped];
+-[SFB332SetupObserver shouldEscapeXpcTryCatch];
+-[SFB332SetupObserver showPairingFailure];
+-[SFB332SetupObserver showUnlockPrompt];
+-[SFB332SetupObserver releaseHUDTransaction];
+-[SFB332SetupObserver setDelegate:];
+-[SFB332SetupObserver invalidate];
+
+@end
+
+@interface SFCAPackageView : UIView <CAStateControllerDelegate> {
+    /* instance variables */
+    f _duration;
+    @"CAStateController" _stateController;
+    @"NSMutableArray" _completionHandlers;
+}
+
+@property (T@"CAStateController",&,V_stateController) stateController;
+@property (T@"NSMutableArray",R,V_completionHandlers) completionHandlers;
+@property (TB,R,GisInitialState) initialState;
+@property (T@"NSString",R,C) stateName;
+@property (T@"CALayer",R) packageRootLayer;
+@property (Tf,R,V_duration) duration;
+
+/* class methods */
++[SFCAPackageView keyPathsForValuesAffectingPackageRootLayer];
+
+/* instance methods */
+-[SFCAPackageView stateName];
+-[SFCAPackageView completionHandlers];
+-[SFCAPackageView setStateName:];
+-[SFCAPackageView stateController:transitionDidStop:completed:];
+-[SFCAPackageView stateController];
+-[SFCAPackageView traitCollectionDidChange:];
+-[SFCAPackageView duration];
+-[SFCAPackageView initWithCoder:];
+-[SFCAPackageView initWithFrame:];
+-[SFCAPackageView statesCount];
+-[SFCAPackageView setStateController:];
+-[SFCAPackageView setInitialState];
+-[SFCAPackageView _changeAppearance];
+-[SFCAPackageView _getStateWithName:];
+-[SFCAPackageView _newStateControllerWithSuperlayer:];
+-[SFCAPackageView _stcaPackageViewCommonInit];
+-[SFCAPackageView animateToInitialStateWithCompletionHandler:];
+-[SFCAPackageView animateToStateName:completionHandler:];
+-[SFCAPackageView isInitialState];
+-[SFCAPackageView packageRootLayer];
+
+@end
+
+@interface SFCircleProgressLayer : CALayer {
+    /* instance variables */
+    d _progressLineWidth;
+    d _oneFullRotation;
+    B _usesRoundedLineCap;
+    B _showProgressTray;
+    q _progressStartPoint;
+    @"UIColor" _progressColor;
+    @"UIColor" _progressBackgroundColor;
+}
+
+@property (Tq,N,V_progressStartPoint) progressStartPoint;
+@property (T@"UIColor",&,N,V_progressColor) progressColor;
+@property (T@"UIColor",&,N,V_progressBackgroundColor) progressBackgroundColor;
+@property (Td,N,V_progressLineWidth) progressLineWidth;
+@property (TB,N,V_usesRoundedLineCap) usesRoundedLineCap;
+@property (TB,N,V_showProgressTray) showProgressTray;
+@property (Td,D,N) progress;
+
+/* class methods */
++[SFCircleProgressLayer needsDisplayForKey:];
+
+/* instance methods */
+-[SFCircleProgressLayer drawInContext:];
+-[SFCircleProgressLayer initWithLayer:];
+-[SFCircleProgressLayer init];
+-[SFCircleProgressLayer progressBackgroundColor];
+-[SFCircleProgressLayer progressColor];
+-[SFCircleProgressLayer progressLineWidth];
+-[SFCircleProgressLayer progressStartPoint];
+-[SFCircleProgressLayer setProgressBackgroundColor:];
+-[SFCircleProgressLayer setProgressColor:];
+-[SFCircleProgressLayer setProgressLineWidth:];
+-[SFCircleProgressLayer setProgressStartPoint:];
+-[SFCircleProgressLayer setShowProgressTray:];
+-[SFCircleProgressLayer showProgressTray];
+-[SFCircleProgressLayer setUsesRoundedLineCap:];
+-[SFCircleProgressLayer usesRoundedLineCap];
+
+@end
+
+@interface SFCircleProgressView : UIView
+
+@property (Tq,N) progressStartPoint;
+@property (T@"UIColor",&,N) progressColor;
+@property (T@"UIColor",&,N) progressBackgroundColor;
+@property (Td,N) progressLineWidth;
+@property (TB,N) usesRoundedLineCap;
+@property (TB,N) showProgressTray;
+@property (Td,N) progress;
+
+/* class methods */
++[SFCircleProgressView layerClass];
+
+/* instance methods */
+-[SFCircleProgressView layoutSubviews];
+-[SFCircleProgressView setProgress:];
+-[SFCircleProgressView progress];
+-[SFCircleProgressView initWithFrame:];
+-[SFCircleProgressView animateProgressCompletedWithCompletion:];
+-[SFCircleProgressView progressBackgroundColor];
+-[SFCircleProgressView progressColor];
+-[SFCircleProgressView progressLineWidth];
+-[SFCircleProgressView progressPresentationValue];
+-[SFCircleProgressView progressStartPoint];
+-[SFCircleProgressView setProgress:animated:completion:];
+-[SFCircleProgressView setProgress:animated:forced:completion:];
+-[SFCircleProgressView setProgressBackgroundColor:];
+-[SFCircleProgressView setProgressColor:];
+-[SFCircleProgressView setProgressLineWidth:];
+-[SFCircleProgressView setProgressStartPoint:];
+-[SFCircleProgressView setShowProgressTray:];
+-[SFCircleProgressView showProgressTray];
+-[SFCircleProgressView setUsesRoundedLineCap:];
+-[SFCircleProgressView usesRoundedLineCap];
+
+@end
+
+@interface SFCollectionViewLayout : UICollectionViewLayout {
+    /* instance variables */
+    @"<SFCollectionViewDelegateLayout>" _fallbackDelegate;
+    d _evaluatedHorizontalItemOffset;
+    @"NSArray" _preparedLayoutAttributes;
+    @"NSArray" _preparedUpdateItems;
+    {CGSize="width"d"height"d} _evaluatedItemSize;
+    {CGSize="width"d"height"d} _evaluatedContentSize;
+    {UIEdgeInsets="top"d"left"d"bottom"d"right"d} _evaluatedInset;
+}
+
+@property (T{UIEdgeInsets=dddd},N,V_evaluatedInset) evaluatedInset;
+@property (T{CGSize=dd},N,V_evaluatedItemSize) evaluatedItemSize;
+@property (T{CGSize=dd},N,V_evaluatedContentSize) evaluatedContentSize;
+@property (Td,N,V_evaluatedHorizontalItemOffset) evaluatedHorizontalItemOffset;
+@property (T@"NSArray",C,N,V_preparedLayoutAttributes) preparedLayoutAttributes;
+@property (T@"NSArray",C,N,V_preparedUpdateItems) preparedUpdateItems;
+@property (T@"<SFCollectionViewDelegateLayout>",W,N,V_fallbackDelegate) fallbackDelegate;
+
+/* instance methods */
+-[SFCollectionViewLayout finalLayoutAttributesForDisappearingItemAtIndexPath:];
+-[SFCollectionViewLayout initialLayoutAttributesForAppearingItemAtIndexPath:];
+-[SFCollectionViewLayout layoutAttributesForItemAtIndexPath:];
+-[SFCollectionViewLayout prepareLayout];
+-[SFCollectionViewLayout layoutAttributesForElementsInRect:];
+-[SFCollectionViewLayout shouldInvalidateLayoutForBoundsChange:];
+-[SFCollectionViewLayout collectionViewContentSize];
+-[SFCollectionViewLayout _shouldScrollToContentBeginningInRightToLeft];
+-[SFCollectionViewLayout shouldReverseLayoutDirection];
+-[SFCollectionViewLayout init];
+-[SFCollectionViewLayout finalizeCollectionViewUpdates];
+-[SFCollectionViewLayout prepareForCollectionViewUpdates:];
+-[SFCollectionViewLayout _evaluateInsetForSectionAtIndex:];
+-[SFCollectionViewLayout _evaluatePreferredItemSizeForItemsAtIndexPaths:];
+-[SFCollectionViewLayout _indexPathsForItemsInSection:];
+-[SFCollectionViewLayout _layoutAttributesForItemAtIndexPath:numberOfItemsInSection:];
+-[SFCollectionViewLayout evaluatedContentSize];
+-[SFCollectionViewLayout evaluatedHorizontalItemOffset];
+-[SFCollectionViewLayout evaluatedInset];
+-[SFCollectionViewLayout evaluatedItemSize];
+-[SFCollectionViewLayout invalidateGroupViewLayoutAnimated:];
+-[SFCollectionViewLayout preparedLayoutAttributes];
+-[SFCollectionViewLayout preparedUpdateItems];
+-[SFCollectionViewLayout setEvaluatedContentSize:];
+-[SFCollectionViewLayout setEvaluatedHorizontalItemOffset:];
+-[SFCollectionViewLayout setEvaluatedInset:];
+-[SFCollectionViewLayout setEvaluatedItemSize:];
+-[SFCollectionViewLayout setPreparedLayoutAttributes:];
+-[SFCollectionViewLayout setPreparedUpdateItems:];
+-[SFCollectionViewLayout _evaluateHorizontalItemOffsetForItemSize:inset:containerWidth:offscreenPeekInFactor:];
+-[SFCollectionViewLayout calculateLayoutValuesForIndexPaths:containerWidth:];
+-[SFCollectionViewLayout fallbackDelegate];
+-[SFCollectionViewLayout firstItemCenterForContainerWidth:];
+-[SFCollectionViewLayout setFallbackDelegate:];
+
+@end
+
+@interface SFFloatSpringProperty : UIViewFloatAnimatableProperty <UIViewSpringAnimationBehaviorDescribing> {
+    /* instance variables */
+    d _dampingRatio;
+    d _response;
+    d _trackingDampingRatio;
+    d _trackingResponse;
+    B _primed;
+    B _tracking;
+}
+
+@property (TB,N,V_primed) primed;
+@property (Td,N) input;
+@property (Td,N) output;
+@property (TB,N,V_tracking) tracking;
+
+/* class methods */
++[SFFloatSpringProperty _withoutAnimation:];
+
+/* instance methods */
+-[SFFloatSpringProperty input];
+-[SFFloatSpringProperty output];
+-[SFFloatSpringProperty parametersForTransitionFromState:toState:];
+-[SFFloatSpringProperty setInput:];
+-[SFFloatSpringProperty setDampingRatio:response:];
+-[SFFloatSpringProperty primed];
+-[SFFloatSpringProperty setTracking:];
+-[SFFloatSpringProperty tracking];
+-[SFFloatSpringProperty projectForDeceleration:];
+-[SFFloatSpringProperty setTrackingDampingRatio:response:];
+-[SFFloatSpringProperty projectForTime:];
+-[SFFloatSpringProperty init];
+-[SFFloatSpringProperty setPrimed:];
+-[SFFloatSpringProperty setOutput:];
+
+@end
+
+@interface SFHighlightButton : UIButton
+
+/* instance methods */
+-[SFHighlightButton setHighlighted:];
+
+@end
+
+@interface SFInfoFetchRequest : NSObject {
+    /* instance variables */
+    @? _infoResponseHandler;
+    {CGSize="width"d"height"d} _iconSize;
+}
+
+@property (T{CGSize=dd},N,V_iconSize) iconSize;
+@property (T@?,C,N,V_infoResponseHandler) infoResponseHandler;
+
+/* instance methods */
+-[SFInfoFetchRequest setIconSize:];
+-[SFInfoFetchRequest iconSize];
+-[SFInfoFetchRequest infoResponseHandler];
+-[SFInfoFetchRequest setInfoResponseHandler:];
+
+@end
+
+@interface SFLaunchRequest : NSObject {
+    /* instance variables */
+    @? _completionHandler;
+}
+
+@property (T@?,C,N,V_completionHandler) completionHandler;
+
+/* instance methods */
+-[SFLaunchRequest completionHandler];
+-[SFLaunchRequest setCompletionHandler:];
+
+@end
+
+@interface SFMagicHead : UIView {
+    /* instance variables */
+    d _containerRadius;
+    @"UIView" _contentView;
+    @"SFMagicHeadShadowView" _shadowView;
+    @"SFPersonImageView" _imageView;
+    @"SFCircleProgressView" _circleProgressView;
+    @"NSArray" _progressKeyPaths;
+    q _cellState;
+    B _isMagicHead;
+    B _pointedAt;
+    B _stateBeingRestored;
+    @"NSObject<SFMagicHeadDelegate>" _delegate;
+    @"SFMagicHeadSettings" _settings;
+    @"SFAirDropNode" _node;
+    @"UIAirDropNode" _slotNode;
+    @"NSUUID" _nodeIdentifier;
+    d _degreeOffset;
+    q _size;
+    q _position;
+    @"NSProgress" _progress;
+    @"UIView" _imageSlotView;
+}
+
+@property (T@"UIView",R,N,V_imageSlotView) imageSlotView;
+@property (T@"NSObject<SFMagicHeadDelegate>",W,V_delegate) delegate;
+@property (T@"SFMagicHeadSettings",&,N,V_settings) settings;
+@property (T@"SFAirDropNode",R,V_node) node;
+@property (T@"UIAirDropNode",R,V_slotNode) slotNode;
+@property (T@"NSUUID",R,N,V_nodeIdentifier) nodeIdentifier;
+@property (TB,N) highlighted;
+@property (Td,R,V_degreeOffset) degreeOffset;
+@property (TB,V_pointedAt) pointedAt;
+@property (Tq,N,V_size) size;
+@property (Tq,N,V_position) position;
+@property (TB,V_stateBeingRestored) stateBeingRestored;
+@property (T@"NSProgress",&,N,V_progress) progress;
+
+/* instance methods */
+-[SFMagicHead highlighted];
+-[SFMagicHead node];
+-[SFMagicHead nodeIdentifier];
+-[SFMagicHead setProgress:];
+-[SFMagicHead observeValueForKeyPath:ofObject:change:context:];
+-[SFMagicHead setPosition:];
+-[SFMagicHead setHighlighted:];
+-[SFMagicHead dealloc];
+-[SFMagicHead position];
+-[SFMagicHead setSettings:];
+-[SFMagicHead delegate];
+-[SFMagicHead settings];
+-[SFMagicHead progress];
+-[SFMagicHead size];
+-[SFMagicHead setDelegate:];
+-[SFMagicHead setSize:];
+-[SFMagicHead imageSlotView];
+-[SFMagicHead setStateBeingRestored:];
+-[SFMagicHead stateBeingRestored];
+-[SFMagicHead userDidCancel];
+-[SFMagicHead triggerKVOForKeyPaths:ofObject:];
+-[SFMagicHead addObserverOfValuesForKeyPaths:ofObject:];
+-[SFMagicHead degreeOffset];
+-[SFMagicHead handleKVOUpdateForProgress:keyPath:];
+-[SFMagicHead initWithNode:slotNode:containerRadius:delegate:settings:];
+-[SFMagicHead pointedAt];
+-[SFMagicHead removeObserverOfValuesForKeyPaths:ofObject:];
+-[SFMagicHead resetTransferState];
+-[SFMagicHead setCellState:animated:silent:];
+-[SFMagicHead setPointedAt:];
+-[SFMagicHead setPosition:withOffset:];
+-[SFMagicHead setPositionDegreeOffsetWithOffset:];
+-[SFMagicHead slotNode];
+-[SFMagicHead userDidSelect];
+
+@end
+
+@interface SFMagicHeadCircleView : UIView
+
+/* class methods */
++[SFMagicHeadCircleView layerClass];
+
+/* instance methods */
+-[SFMagicHeadCircleView layoutSubviews];
+-[SFMagicHeadCircleView update];
+-[SFMagicHeadCircleView initWithFrame:];
+
+@end
+
+@interface SFMagicHeadMarkerView : UIView {
+    /* instance variables */
+    d _positionDegree;
+    d _containerRadius;
+    d _currentOffset;
+}
+
+@property (Td,R,V_currentOffset) currentOffset;
+
+/* instance methods */
+-[SFMagicHeadMarkerView currentOffset];
+-[SFMagicHeadMarkerView initWithPositionDegree:containerRadius:];
+-[SFMagicHeadMarkerView updateMarkerWithDegreeOffset:];
+
+@end
+
+@interface SFMagicHeadPlaceholderView : UIView {
+    /* instance variables */
+    @"UIVisualEffectView" _backgroundVisualEffectView;
+    @"SFMagicHeadCircleView" _backgroundView;
+    @"UIVisualEffectView" _contentVisualEffectView;
+    @"UILabel" _label;
+    @"UIImageView" _imageView;
+    B _useNoUWBCapableLabel;
+    B _useRaiseLabel;
+    B _titledTooFarColor;
+    B _canShowArrow;
+}
+
+/* instance methods */
+-[SFMagicHeadPlaceholderView layoutSubviews];
+-[SFMagicHeadPlaceholderView setAlpha:];
+-[SFMagicHeadPlaceholderView alpha];
+-[SFMagicHeadPlaceholderView initWithFrame:];
+-[SFMagicHeadPlaceholderView setTiltedTooFarColor:useRaiseLabel:useNoUWBCapableLabel:];
+-[SFMagicHeadPlaceholderView updateForCurrentState];
+
+@end
+
+@interface SFMagicHeadShadowView : UIView {
+    /* instance variables */
+    B _visible;
+}
+
+@property (TB,N,V_visible) visible;
+
+/* instance methods */
+-[SFMagicHeadShadowView setVisible:];
+-[SFMagicHeadShadowView visible];
+-[SFMagicHeadShadowView initWithFrame:];
+
+@end
+
+@interface SFMagicHeadWheelView : UIView <SFMagicHeadDelegate> {
+    /* instance variables */
+    B _enabled;
+    B _noUWBCapableDevices;
+    B _magicHead;
+    B _invalidated;
+    B _rotatedAfterSelectionWasMade;
+    @"SFMagicHeadSettings" _settings;
+    @"NSObject<SFMagicHeadWheelViewDelegate>" _delegate;
+    @"NSUUID" _nodeIdentifier;
+    @"SFMagicHead" _selectedHead;
+    q _guidanceState;
+    q _rotationState;
+    d _radius;
+    @"UIView" _contentView;
+    @"UIImageView" _canChangeSelectionView;
+    @"UIVisualEffectView" _dotsContainer;
+    Q _numberOfDots;
+    d _dotsRadius;
+    @"UIColor" _dotsColor;
+    @"UIControl" _selectedHeadControl;
+    @"NSMutableDictionary" _identifierToSelectionMarkerView;
+    @"SFMagicHeadPlaceholderView" _placeHolderView;
+    @"NSObject<OS_dispatch_source>" _suppressGuidanceHapticsTimer;
+    q _proposedRotationState;
+    q _consecutiveRotationChangeRequests;
+    @"SFFloatSpringProperty" _rotationSpringProperty;
+    @"SFFloatSpringProperty" _pitchSpringProperty;
+    @"SFFloatSpringProperty" _rollSpringProperty;
+    d _previousAngle;
+    @"NSMutableArray" _dots;
+    @"UIViewPropertyAnimator" _selectionAnimator;
+}
+
+@property (TB,V_invalidated) invalidated;
+@property (Tq,V_guidanceState) guidanceState;
+@property (Tq,V_rotationState) rotationState;
+@property (TB,V_rotatedAfterSelectionWasMade) rotatedAfterSelectionWasMade;
+@property (Td,V_radius) radius;
+@property (T@"UIView",&,V_contentView) contentView;
+@property (T@"UIImageView",&,V_canChangeSelectionView) canChangeSelectionView;
+@property (T@"UIVisualEffectView",&,V_dotsContainer) dotsContainer;
+@property (TQ,V_numberOfDots) numberOfDots;
+@property (Td,V_dotsRadius) dotsRadius;
+@property (T@"UIColor",&,V_dotsColor) dotsColor;
+@property (T@"UIControl",&,V_selectedHeadControl) selectedHeadControl;
+@property (T@"NSMutableDictionary",&,V_identifierToSelectionMarkerView) identifierToSelectionMarkerView;
+@property (T@"SFMagicHeadPlaceholderView",&,V_placeHolderView) placeHolderView;
+@property (T@"NSObject<OS_dispatch_source>",&,V_suppressGuidanceHapticsTimer) suppressGuidanceHapticsTimer;
+@property (Tq,V_proposedRotationState) proposedRotationState;
+@property (Tq,V_consecutiveRotationChangeRequests) consecutiveRotationChangeRequests;
+@property (T@"SFFloatSpringProperty",&,V_rotationSpringProperty) rotationSpringProperty;
+@property (T@"SFFloatSpringProperty",&,V_pitchSpringProperty) pitchSpringProperty;
+@property (T@"SFFloatSpringProperty",&,V_rollSpringProperty) rollSpringProperty;
+@property (Td,V_previousAngle) previousAngle;
+@property (T@"NSMutableArray",&,V_dots) dots;
+@property (T@"UIViewPropertyAnimator",&,V_selectionAnimator) selectionAnimator;
+@property (TB,N,GisEnabled,V_enabled) enabled;
+@property (TB,N,V_noUWBCapableDevices) noUWBCapableDevices;
+@property (T@"SFMagicHeadSettings",&,N,V_settings) settings;
+@property (T@"NSObject<SFMagicHeadWheelViewDelegate>",W,V_delegate) delegate;
+@property (T@"NSUUID",R,N,V_nodeIdentifier) nodeIdentifier;
+@property (T@"SFMagicHead",&,N,V_selectedHead) selectedHead;
+@property (TB,R,N,GisMagicHead,V_magicHead) magicHead;
+
+/* class methods */
++[SFMagicHeadWheelView layerClass];
++[SFMagicHeadWheelView clampedRotationDegrees:];
++[SFMagicHeadWheelView rotationWithShortestDistanceFromDegrees:toDegrees:];
+
+/* instance methods */
+-[SFMagicHeadWheelView layoutSubviews];
+-[SFMagicHeadWheelView setRadius:];
+-[SFMagicHeadWheelView nodeIdentifier];
+-[SFMagicHeadWheelView setEnabled:];
+-[SFMagicHeadWheelView dealloc];
+-[SFMagicHeadWheelView isEnabled];
+-[SFMagicHeadWheelView guidanceState];
+-[SFMagicHeadWheelView setSettings:];
+-[SFMagicHeadWheelView delegate];
+-[SFMagicHeadWheelView invalidated];
+-[SFMagicHeadWheelView setGuidanceState:];
+-[SFMagicHeadWheelView settings];
+-[SFMagicHeadWheelView setFrame:];
+-[SFMagicHeadWheelView setContentView:];
+-[SFMagicHeadWheelView rotationState];
+-[SFMagicHeadWheelView setInvalidated:];
+-[SFMagicHeadWheelView setRotationState:];
+-[SFMagicHeadWheelView setDelegate:];
+-[SFMagicHeadWheelView invalidate];
+-[SFMagicHeadWheelView radius];
+-[SFMagicHeadWheelView contentView];
+-[SFMagicHeadWheelView loadSettings];
+-[SFMagicHeadWheelView isMagicHead];
+-[SFMagicHeadWheelView selectedHead];
+-[SFMagicHeadWheelView setDotsRadius:];
+-[SFMagicHeadWheelView setNumberOfDots:];
+-[SFMagicHeadWheelView identifierToSelectionMarkerView];
+-[SFMagicHeadWheelView hideDots:withAnimationDuration:];
+-[SFMagicHeadWheelView placeHolderView];
+-[SFMagicHeadWheelView updateVelocityWithCurrentAngle:];
+-[SFMagicHeadWheelView canChangeSelectionView];
+-[SFMagicHeadWheelView canChangeSelectionWhenInRotationState:guidanceState:description:ignoreDisabling:];
+-[SFMagicHeadWheelView canChangeSelectionWithDescription:];
+-[SFMagicHeadWheelView canChangeSelectionWithDescription:ignoreDisabling:];
+-[SFMagicHeadWheelView centerOfContentBounds];
+-[SFMagicHeadWheelView configureSelectedHeadWithNode:slotNode:isSameAsSelected:];
+-[SFMagicHeadWheelView consecutiveRotationChangeRequests];
+-[SFMagicHeadWheelView cozyUpAnimationForHead:];
+-[SFMagicHeadWheelView createSprings];
+-[SFMagicHeadWheelView deviceRotatedToDegrees:withPitch:andRoll:];
+-[SFMagicHeadWheelView dots];
+-[SFMagicHeadWheelView dotsColor];
+-[SFMagicHeadWheelView dotsContainer];
+-[SFMagicHeadWheelView dotsRadius];
+-[SFMagicHeadWheelView guidanceStatesEnabled];
+-[SFMagicHeadWheelView hapticsForHideDots:];
+-[SFMagicHeadWheelView hideSelection:];
+-[SFMagicHeadWheelView inGuidanceStates];
+-[SFMagicHeadWheelView inGuidanceStatesWhenInState:];
+-[SFMagicHeadWheelView initWithNumberOfDots:dotsRadius:isMagicHead:];
+-[SFMagicHeadWheelView lostSelectedNode];
+-[SFMagicHeadWheelView magicHead:requestingSubtitleTextChangeForState:];
+-[SFMagicHeadWheelView magicHeadDidFinishTransferForHead:];
+-[SFMagicHeadWheelView magicHeadDidStartTransferForHead:];
+-[SFMagicHeadWheelView magicHeadDidTerminateTransferForHead:];
+-[SFMagicHeadWheelView noUWBCapableDevices];
+-[SFMagicHeadWheelView numberOfDots];
+-[SFMagicHeadWheelView pitchSpringProperty];
+-[SFMagicHeadWheelView previousAngle];
+-[SFMagicHeadWheelView proposedRotationState];
+-[SFMagicHeadWheelView pulseSelectedHead];
+-[SFMagicHeadWheelView rollSpringProperty];
+-[SFMagicHeadWheelView rotatedAfterSelectionWasMade];
+-[SFMagicHeadWheelView rotationSpringProperty];
+-[SFMagicHeadWheelView scaleDots:];
+-[SFMagicHeadWheelView selectAnimationForHead:withDismissHead:];
+-[SFMagicHeadWheelView selectedHeadControl];
+-[SFMagicHeadWheelView selectedHeadHighlighted];
+-[SFMagicHeadWheelView selectedHeadHightlightCancel];
+-[SFMagicHeadWheelView selectedHeadTapped];
+-[SFMagicHeadWheelView selectionAnimator];
+-[SFMagicHeadWheelView setCanChangeSelectionView:];
+-[SFMagicHeadWheelView setConsecutiveRotationChangeRequests:];
+-[SFMagicHeadWheelView setDots:];
+-[SFMagicHeadWheelView setDotsColor:];
+-[SFMagicHeadWheelView setDotsContainer:];
+-[SFMagicHeadWheelView setIdentifierToSelectionMarkerView:];
+-[SFMagicHeadWheelView setMarkerViewForIdentifier:atPositionDegree:];
+-[SFMagicHeadWheelView setNoUWBCapableDevices:];
+-[SFMagicHeadWheelView setPitchSpringProperty:];
+-[SFMagicHeadWheelView setPlaceHolderView:];
+-[SFMagicHeadWheelView setPreviousAngle:];
+-[SFMagicHeadWheelView setProposedRotationState:];
+-[SFMagicHeadWheelView setRollSpringProperty:];
+-[SFMagicHeadWheelView setRotatedAfterSelectionWasMade:];
+-[SFMagicHeadWheelView setRotationSpringProperty:];
+-[SFMagicHeadWheelView setSelectedHead:];
+-[SFMagicHeadWheelView setSelectedHeadControl:];
+-[SFMagicHeadWheelView setSelectionAnimator:];
+-[SFMagicHeadWheelView setSuppressGuidanceHapticsTimer:];
+-[SFMagicHeadWheelView squareBounds];
+-[SFMagicHeadWheelView startSuppressGuidanceHapticsTimer];
+-[SFMagicHeadWheelView stopSuppressGuidanceHapticsTimer];
+-[SFMagicHeadWheelView suppressGuidanceHapticsTimer];
+-[SFMagicHeadWheelView transitionToGuidanceState:];
+-[SFMagicHeadWheelView transitionToRotationState:bypassSampling:];
+-[SFMagicHeadWheelView triggerContractDotsHaptic];
+-[SFMagicHeadWheelView triggerCountForCandidateRotationState:];
+-[SFMagicHeadWheelView triggerExpandDotsHaptic];
+-[SFMagicHeadWheelView triggerReSelectedHaptic];
+-[SFMagicHeadWheelView triggerSelectedHaptic];
+-[SFMagicHeadWheelView updateCanChangeSelectionUI];
+-[SFMagicHeadWheelView updatePlaceHolderView];
+-[SFMagicHeadWheelView updateSelectedHead:];
+-[SFMagicHeadWheelView updateSelectedNode:];
+-[SFMagicHeadWheelView updateSelectedSlotNode:];
+-[SFMagicHeadWheelView updateSelectionControlState];
+-[SFMagicHeadWheelView updateVisibilityOfComponents];
+
+@end
+
+@interface SFMediaPlayerItem : NSObject {
+    /* instance variables */
+    B _shouldLoop;
+    @"NSURL" _url;
+    @"NSArray" _playbackNotificationTimeRanges;
+    @? _timeRangeHandler;
+    @? _startedHandler;
+    @? _completedHandler;
+    @"NSMutableArray" _playerItems;
+    @ _observerToken;
+}
+
+@property (T@"NSMutableArray",&,N,V_playerItems) playerItems;
+@property (T@,&,N,V_observerToken) observerToken;
+@property (T@"NSURL",R,N,V_url) url;
+@property (TB,N,V_shouldLoop) shouldLoop;
+@property (T@"NSArray",R,C,N,V_playbackNotificationTimeRanges) playbackNotificationTimeRanges;
+@property (T@?,R,C,N,V_timeRangeHandler) timeRangeHandler;
+@property (T@?,C,N,V_startedHandler) startedHandler;
+@property (T@?,C,N,V_completedHandler) completedHandler;
+
+/* instance methods */
+-[SFMediaPlayerItem initWithURL:];
+-[SFMediaPlayerItem hash];
+-[SFMediaPlayerItem setObserverToken:];
+-[SFMediaPlayerItem isEqual:];
+-[SFMediaPlayerItem observerToken];
+-[SFMediaPlayerItem description];
+-[SFMediaPlayerItem url];
+-[SFMediaPlayerItem invalidate];
+-[SFMediaPlayerItem setPlayerItem:];
+-[SFMediaPlayerItem completedHandler];
+-[SFMediaPlayerItem setCompletedHandler:];
+-[SFMediaPlayerItem setStartedHandler:];
+-[SFMediaPlayerItem startedHandler];
+-[SFMediaPlayerItem playerItems];
+-[SFMediaPlayerItem setShouldLoop:];
+-[SFMediaPlayerItem shouldLoop];
+-[SFMediaPlayerItem setPlayerItems:];
+-[SFMediaPlayerItem playbackNotificationTimeRanges];
+-[SFMediaPlayerItem setPlaybackNotificationTimeRanges:withTimeRangeHandler:];
+-[SFMediaPlayerItem timeRangeHandler];
+
+@end
+
+@interface SFMediaPlayerView : UIView {
+    /* instance variables */
+    @"AVPlayerLooper" _avLooper;
+    @"AVQueuePlayer" _avQueuePlayer;
+    @"NSMutableArray" _mediaItems;
+    @"NSObject<OS_dispatch_source>" _speedUpTimer;
+    B _isKVOObserver;
+    B _pausesAfterEachItem;
+}
+
+@property (TB,N,V_pausesAfterEachItem) pausesAfterEachItem;
+
+/* class methods */
++[SFMediaPlayerView layerClass];
+
+/* instance methods */
+-[SFMediaPlayerView pause];
+-[SFMediaPlayerView observeValueForKeyPath:ofObject:change:context:];
+-[SFMediaPlayerView play];
+-[SFMediaPlayerView dealloc];
+-[SFMediaPlayerView isPaused];
+-[SFMediaPlayerView _pause];
+-[SFMediaPlayerView stop];
+-[SFMediaPlayerView advanceToNextItem];
+-[SFMediaPlayerView playerItemDidReachEnd:];
+-[SFMediaPlayerView addMovieItem:];
+-[SFMediaPlayerView breakFirstEnqueuedLoop];
+-[SFMediaPlayerView dequeueNonPlayingItemsFromMediaItem:];
+-[SFMediaPlayerView enqueueItemsFromMediaItem:afterItem:];
+-[SFMediaPlayerView handleBoundaryTimeObserverForMediaItem:];
+-[SFMediaPlayerView pausesAfterEachItem];
+-[SFMediaPlayerView removeAllQueuedItems];
+-[SFMediaPlayerView removeMovieItem:];
+-[SFMediaPlayerView setPausesAfterEachItem:];
+-[SFMediaPlayerView setUpTimeRangeNotificationsForItem:];
+-[SFMediaPlayerView speedUpRemainderOfCurrentItem];
+-[SFMediaPlayerView startMovieLoopWithPath:];
+-[SFMediaPlayerView startMovieLoopWithPath:assetType:adjustmentsURL:];
+-[SFMediaPlayerView stopSpeedUpTimer];
+-[SFMediaPlayerView updateViewForAssetType:adjustmentsURL:];
+
+@end
+
+@interface SFPersonCollectionViewCell : UICollectionViewCell {
+    /* instance variables */
+    B _darkStyleOnLegacyApp;
+    B _stateBeingRestored;
+    @"SFAirDropNode" _person;
+    @"NSProgress" _progress;
+    q _cellState;
+    @"NSString" _sessionID;
+    @"NSObject<SFPersonCollectionViewCellDelegate>" _delegate;
+    d _activitySheetWidth;
+    @"SFPersonImageView" _imageView;
+    @"UIView" _badgedContactView;
+    @"SFCircleProgressView" _circleProgressView;
+    @ _progressToken;
+    @"NSArray" _progressKeyPaths;
+    @"UILabel" _secondLabel;
+    @"NSArray" _secondLabelVisibleConstraintsArray;
+    @"UIColor" _fadedSecondLabelColor;
+    @"UILabel" _labelForPositioning;
+    @"UINotificationFeedbackGenerator" _notificationHaptic;
+    @"UISelectionFeedbackGenerator" _selectionHaptic;
+    @"UIImpactFeedbackGenerator" _impactHaptic;
+    @"NSLayoutConstraint" _secondLabelFBConstraint;
+    @"NSLayoutConstraint" _cellWidthConstraint;
+    @"NSLayoutConstraint" _chickletToTitleSpacingConstraint;
+    @"NSLayoutConstraint" _nameFirstBaselineConstraint;
+    @"NSLayoutConstraint" _largeTextNameCenterYConstraint;
+    @"NSArray" _regularConstraints;
+    @"NSArray" _largeTextConstraints;
+    @"UILabel" _nameLabel;
+}
+
+@property (T@"SFPersonImageView",&,N,V_imageView) imageView;
+@property (T@"UIView",&,N,V_badgedContactView) badgedContactView;
+@property (T@"SFCircleProgressView",&,N,V_circleProgressView) circleProgressView;
+@property (T@,&,N,V_progressToken) progressToken;
+@property (T@"NSArray",&,N,V_progressKeyPaths) progressKeyPaths;
+@property (T@"UILabel",&,N,V_secondLabel) secondLabel;
+@property (T@"NSArray",&,N,V_secondLabelVisibleConstraintsArray) secondLabelVisibleConstraintsArray;
+@property (T@"UIColor",&,N,V_fadedSecondLabelColor) fadedSecondLabelColor;
+@property (T@"UILabel",&,N,V_labelForPositioning) labelForPositioning;
+@property (T@"UINotificationFeedbackGenerator",&,N,V_notificationHaptic) notificationHaptic;
+@property (T@"UISelectionFeedbackGenerator",&,N,V_selectionHaptic) selectionHaptic;
+@property (T@"UIImpactFeedbackGenerator",&,N,V_impactHaptic) impactHaptic;
+@property (T@"NSLayoutConstraint",&,N,V_secondLabelFBConstraint) secondLabelFBConstraint;
+@property (T@"NSLayoutConstraint",&,N,V_cellWidthConstraint) cellWidthConstraint;
+@property (T@"NSLayoutConstraint",&,N,V_chickletToTitleSpacingConstraint) chickletToTitleSpacingConstraint;
+@property (T@"NSLayoutConstraint",&,N,V_nameFirstBaselineConstraint) nameFirstBaselineConstraint;
+@property (T@"NSLayoutConstraint",&,N,V_largeTextNameCenterYConstraint) largeTextNameCenterYConstraint;
+@property (T@"NSArray",&,N,V_regularConstraints) regularConstraints;
+@property (T@"NSArray",&,N,V_largeTextConstraints) largeTextConstraints;
+@property (T@"UILabel",&,N,V_nameLabel) nameLabel;
+@property (TB,N,V_darkStyleOnLegacyApp) darkStyleOnLegacyApp;
+@property (T@"SFAirDropNode",&,N,V_person) person;
+@property (T@"NSProgress",&,N,V_progress) progress;
+@property (Tq,N,V_cellState) cellState;
+@property (TB,N,V_stateBeingRestored) stateBeingRestored;
+@property (T@"NSString",&,N,V_sessionID) sessionID;
+@property (T@"NSObject<SFPersonCollectionViewCellDelegate>",W,N,V_delegate) delegate;
+@property (Td,N,V_activitySheetWidth) activitySheetWidth;
+
+/* class methods */
++[SFPersonCollectionViewCell _cachedPreferredItemSizeForString:viewWidth:sizeCategory:];
++[SFPersonCollectionViewCell _cachedPreferredItemSizeForViewWidth:sizeCategory:];
+
+/* instance methods */
+-[SFPersonCollectionViewCell layoutSubviews];
+-[SFPersonCollectionViewCell setProgress:];
+-[SFPersonCollectionViewCell observeValueForKeyPath:ofObject:change:context:];
+-[SFPersonCollectionViewCell _updateForCurrentSizeCategory];
+-[SFPersonCollectionViewCell prepareForReuse];
+-[SFPersonCollectionViewCell dealloc];
+-[SFPersonCollectionViewCell delegate];
+-[SFPersonCollectionViewCell setSessionID:];
+-[SFPersonCollectionViewCell traitCollectionDidChange:];
+-[SFPersonCollectionViewCell sessionID];
+-[SFPersonCollectionViewCell setImageView:];
+-[SFPersonCollectionViewCell setupConstraints];
+-[SFPersonCollectionViewCell progress];
+-[SFPersonCollectionViewCell setSelected:];
+-[SFPersonCollectionViewCell setPerson:];
+-[SFPersonCollectionViewCell imageView];
+-[SFPersonCollectionViewCell person];
+-[SFPersonCollectionViewCell nameLabel];
+-[SFPersonCollectionViewCell setDelegate:];
+-[SFPersonCollectionViewCell initWithFrame:];
+-[SFPersonCollectionViewCell setNameLabel:];
+-[SFPersonCollectionViewCell circleProgressView];
+-[SFPersonCollectionViewCell labelForPositioning];
+-[SFPersonCollectionViewCell largeTextConstraints];
+-[SFPersonCollectionViewCell regularConstraints];
+-[SFPersonCollectionViewCell setCircleProgressView:];
+-[SFPersonCollectionViewCell setLabelForPositioning:];
+-[SFPersonCollectionViewCell setLargeTextConstraints:];
+-[SFPersonCollectionViewCell setRegularConstraints:];
+-[SFPersonCollectionViewCell setStateBeingRestored:];
+-[SFPersonCollectionViewCell stateBeingRestored];
+-[SFPersonCollectionViewCell cellState];
+-[SFPersonCollectionViewCell progressToken];
+-[SFPersonCollectionViewCell setProgressToken:];
+-[SFPersonCollectionViewCell userDidCancel];
+-[SFPersonCollectionViewCell setSecondLabel:];
+-[SFPersonCollectionViewCell secondLabel];
+-[SFPersonCollectionViewCell setCellState:];
+-[SFPersonCollectionViewCell selectionHaptic];
+-[SFPersonCollectionViewCell updateNameLabel];
+-[SFPersonCollectionViewCell setNameFirstBaselineConstraint:];
+-[SFPersonCollectionViewCell triggerKVOForKeyPaths:ofObject:];
+-[SFPersonCollectionViewCell activitySheetWidth];
+-[SFPersonCollectionViewCell addObserverOfValuesForKeyPaths:ofObject:];
+-[SFPersonCollectionViewCell badgedContactView];
+-[SFPersonCollectionViewCell calculatedContentSizeForSheetWidth:sizeCategory:];
+-[SFPersonCollectionViewCell cellWidthConstraint];
+-[SFPersonCollectionViewCell chickletToTitleSpacingConstraint];
+-[SFPersonCollectionViewCell darkStyleOnLegacyApp];
+-[SFPersonCollectionViewCell deactivateHaptics];
+-[SFPersonCollectionViewCell fadedSecondLabelColor];
+-[SFPersonCollectionViewCell fireHapticsForState:];
+-[SFPersonCollectionViewCell handleKVOUpdateForPerson:keyPath:];
+-[SFPersonCollectionViewCell handleKVOUpdateForProgress:keyPath:];
+-[SFPersonCollectionViewCell impactHaptic];
+-[SFPersonCollectionViewCell largeTextNameCenterYConstraint];
+-[SFPersonCollectionViewCell nameFirstBaselineConstraint];
+-[SFPersonCollectionViewCell notificationHaptic];
+-[SFPersonCollectionViewCell prepareHaptics];
+-[SFPersonCollectionViewCell prepareHapticsPreWarm:];
+-[SFPersonCollectionViewCell progressKeyPaths];
+-[SFPersonCollectionViewCell removeObserverOfValuesForKeyPaths:ofObject:];
+-[SFPersonCollectionViewCell resetTransferState];
+-[SFPersonCollectionViewCell restoreCellStateFromFinalTransferState:];
+-[SFPersonCollectionViewCell secondLabelFBConstraint];
+-[SFPersonCollectionViewCell secondLabelVisibleConstraintsArray];
+-[SFPersonCollectionViewCell setActivitySheetWidth:];
+-[SFPersonCollectionViewCell setBadgedContactView:];
+-[SFPersonCollectionViewCell setCellState:animated:silent:];
+-[SFPersonCollectionViewCell setCellWidthConstraint:];
+-[SFPersonCollectionViewCell setChickletToTitleSpacingConstraint:];
+-[SFPersonCollectionViewCell setDarkStyleOnLegacyApp:];
+-[SFPersonCollectionViewCell setFadedSecondLabelColor:];
+-[SFPersonCollectionViewCell setImpactHaptic:];
+-[SFPersonCollectionViewCell setLargeTextNameCenterYConstraint:];
+-[SFPersonCollectionViewCell setNotificationHaptic:];
+-[SFPersonCollectionViewCell setProgressKeyPaths:];
+-[SFPersonCollectionViewCell setSecondLabelFBConstraint:];
+-[SFPersonCollectionViewCell setSecondLabelText:withTextColor:animated:completion:];
+-[SFPersonCollectionViewCell setSecondLabelVisibleConstraintsArray:];
+-[SFPersonCollectionViewCell setSelectionHaptic:];
+-[SFPersonCollectionViewCell setupConstraintsYukon];
+-[SFPersonCollectionViewCell updatePersonIconView];
+-[SFPersonCollectionViewCell userDidSelect];
+
+@end
+
+@interface SFPersonImageView : UIImageView {
+    /* instance variables */
+    B _imageIsSquare;
+    d _highlightDarkeningAlpha;
+}
+
+@property (TB,N,V_imageIsSquare) imageIsSquare;
+@property (Td,N,V_highlightDarkeningAlpha) highlightDarkeningAlpha;
+
+/* class methods */
++[SFPersonImageView darkenImage:toLevel:];
+
+/* instance methods */
+-[SFPersonImageView layoutSubviews];
+-[SFPersonImageView setHighlighted:];
+-[SFPersonImageView setImage:];
+-[SFPersonImageView highlightDarkeningAlpha];
+-[SFPersonImageView imageIsSquare];
+-[SFPersonImageView initWithImage:isSquare:];
+-[SFPersonImageView setHighlightDarkeningAlpha:];
+-[SFPersonImageView setImageIsSquare:];
+
+@end
+
+@interface SFRenderingCommand : NSObject {
+    /* instance variables */
+    @? _commandBlock;
+    {CGSize="width"d"height"d} _contextSize;
+}
+
+@property (T@?,C,N,V_commandBlock) commandBlock;
+@property (T{CGSize=dd},N,V_contextSize) contextSize;
+
+/* instance methods */
+-[SFRenderingCommand commandBlock];
+-[SFRenderingCommand setCommandBlock:];
+-[SFRenderingCommand setContextSize:];
+-[SFRenderingCommand contextSize];
+
+@end
+
+@interface SFShareAudioBaseViewController : UIViewController {
+    /* instance variables */
+    @"SFShareAudioViewController" _mainController;
+    @"UILabel" _titleLabel;
+    @"UIView" _cardView;
+    B _viewActive;
+}
+
+@property (T@"SFShareAudioViewController",&,N,V_mainController) mainController;
+@property (T@"UILabel",&,N,V_titleLabel) titleLabel;
+@property (T@"UIView",&,N,V_cardView) cardView;
+@property (TB,N,V_viewActive) viewActive;
+
+/* instance methods */
+-[SFShareAudioBaseViewController titleLabel];
+-[SFShareAudioBaseViewController viewWillAppear:];
+-[SFShareAudioBaseViewController viewWillDisappear:];
+-[SFShareAudioBaseViewController setTitleLabel:];
+-[SFShareAudioBaseViewController cardView];
+-[SFShareAudioBaseViewController setCardView:];
+-[SFShareAudioBaseViewController mainController];
+-[SFShareAudioBaseViewController setMainController:];
+-[SFShareAudioBaseViewController setViewActive:];
+-[SFShareAudioBaseViewController viewActive];
+
+@end
+
+@interface SFShareAudioBringCloseViewController : SFShareAudioBaseViewController {
+    /* instance variables */
+    @"NSMutableArray" _cycleImageArray;
+    @"NSObject<OS_dispatch_source>" _cycleImageTimer;
+    I _cycleNextIndex;
+    @"UIButton" _cancelButton;
+    @"UILabel" _infoLabel;
+    @"UIImageView" _shareImageView;
+}
+
+@property (T@"UIButton",&,N,V_cancelButton) cancelButton;
+@property (T@"UILabel",&,N,V_infoLabel) infoLabel;
+@property (T@"UIImageView",&,N,V_shareImageView) shareImageView;
+
+/* instance methods */
+-[SFShareAudioBringCloseViewController cancelButton];
+-[SFShareAudioBringCloseViewController setCancelButton:];
+-[SFShareAudioBringCloseViewController viewWillAppear:];
+-[SFShareAudioBringCloseViewController viewWillDisappear:];
+-[SFShareAudioBringCloseViewController infoLabel];
+-[SFShareAudioBringCloseViewController setInfoLabel:];
+-[SFShareAudioBringCloseViewController _cycleProductImage];
+-[SFShareAudioBringCloseViewController eventCancel:];
+-[SFShareAudioBringCloseViewController setShareImageView:];
+-[SFShareAudioBringCloseViewController shareImageView];
+
+@end
+
+@interface SFShareAudioConfirmViewController : SFShareAudioBaseViewController {
+    /* instance variables */
+    @"MTMaterialView" _confirmButtonMaterialView;
+    I _colorCode;
+    I _productID;
+    @"UIImageView" _productImageView;
+    @"SFMediaPlayerView" _productMovieView;
+    @"UIButton" _confirmButton;
+    @"UIButton" _cancelButton;
+    @"UIImageView" _shareImageView;
+}
+
+@property (T@"UIImageView",&,N,V_productImageView) productImageView;
+@property (T@"SFMediaPlayerView",&,N,V_productMovieView) productMovieView;
+@property (T@"UIButton",&,N,V_confirmButton) confirmButton;
+@property (T@"UIButton",&,N,V_cancelButton) cancelButton;
+@property (T@"UIImageView",&,N,V_shareImageView) shareImageView;
+@property (TI,N,V_colorCode) colorCode;
+@property (TI,N,V_productID) productID;
+
+/* instance methods */
+-[SFShareAudioConfirmViewController cancelButton];
+-[SFShareAudioConfirmViewController productID];
+-[SFShareAudioConfirmViewController setCancelButton:];
+-[SFShareAudioConfirmViewController setProductID:];
+-[SFShareAudioConfirmViewController viewWillAppear:];
+-[SFShareAudioConfirmViewController viewWillDisappear:];
+-[SFShareAudioConfirmViewController colorCode];
+-[SFShareAudioConfirmViewController viewDidDisappear:];
+-[SFShareAudioConfirmViewController confirmButton];
+-[SFShareAudioConfirmViewController setConfirmButton:];
+-[SFShareAudioConfirmViewController setColorCode:];
+-[SFShareAudioConfirmViewController _updateDeviceVisual:];
+-[SFShareAudioConfirmViewController eventCancel:];
+-[SFShareAudioConfirmViewController eventConfirm:];
+-[SFShareAudioConfirmViewController productImageView];
+-[SFShareAudioConfirmViewController productMovieView];
+-[SFShareAudioConfirmViewController setProductImageView:];
+-[SFShareAudioConfirmViewController setProductMovieView:];
+-[SFShareAudioConfirmViewController setShareImageView:];
+-[SFShareAudioConfirmViewController shareImageView];
+
+@end
+
+@interface SFShareAudioConnectingViewController : SFShareAudioBaseViewController {
+    /* instance variables */
+    I _productIDActive;
+    I _colorCode;
+    I _productID;
+    @"UIImageView" _productImageView;
+    @"SFMediaPlayerView" _productMovieView;
+    @"UIImageView" _shareImageView;
+    @"UIView" _progressView;
+    @"UIActivityIndicatorView" _progressActivity;
+    @"UILabel" _progressLabel;
+    @"UIButton" _cancelButton;
+}
+
+@property (T@"UIImageView",&,N,V_productImageView) productImageView;
+@property (T@"SFMediaPlayerView",&,N,V_productMovieView) productMovieView;
+@property (T@"UIImageView",&,N,V_shareImageView) shareImageView;
+@property (T@"UIView",&,N,V_progressView) progressView;
+@property (T@"UIActivityIndicatorView",&,N,V_progressActivity) progressActivity;
+@property (T@"UILabel",&,N,V_progressLabel) progressLabel;
+@property (T@"UIButton",&,N,V_cancelButton) cancelButton;
+@property (TI,N,V_colorCode) colorCode;
+@property (TI,N,V_productID) productID;
+
+/* instance methods */
+-[SFShareAudioConnectingViewController cancelButton];
+-[SFShareAudioConnectingViewController productID];
+-[SFShareAudioConnectingViewController setCancelButton:];
+-[SFShareAudioConnectingViewController setProductID:];
+-[SFShareAudioConnectingViewController viewWillAppear:];
+-[SFShareAudioConnectingViewController viewWillDisappear:];
+-[SFShareAudioConnectingViewController progressView];
+-[SFShareAudioConnectingViewController setProgressView:];
+-[SFShareAudioConnectingViewController colorCode];
+-[SFShareAudioConnectingViewController viewDidDisappear:];
+-[SFShareAudioConnectingViewController setColorCode:];
+-[SFShareAudioConnectingViewController progressLabel];
+-[SFShareAudioConnectingViewController setProgressLabel:];
+-[SFShareAudioConnectingViewController _updateDeviceVisual:];
+-[SFShareAudioConnectingViewController _updateForDeviceInfo];
+-[SFShareAudioConnectingViewController eventCancel:];
+-[SFShareAudioConnectingViewController productImageView];
+-[SFShareAudioConnectingViewController productMovieView];
+-[SFShareAudioConnectingViewController progressActivity];
+-[SFShareAudioConnectingViewController sessionProgressEvent:info:];
+-[SFShareAudioConnectingViewController setProductImageView:];
+-[SFShareAudioConnectingViewController setProductMovieView:];
+-[SFShareAudioConnectingViewController setProgressActivity:];
+-[SFShareAudioConnectingViewController setShareImageView:];
+-[SFShareAudioConnectingViewController shareImageView];
+
+@end
+
+@interface SFShareAudioErrorViewController : SFShareAudioBaseViewController {
+    /* instance variables */
+    @"UILabel" _infoLabel;
+    @"UILabel" _internalLabel;
+    @"UIButton" _dismissButton;
+    @"NSError" _error;
+}
+
+@property (T@"UILabel",&,N,V_infoLabel) infoLabel;
+@property (T@"UILabel",&,N,V_internalLabel) internalLabel;
+@property (T@"UIButton",&,N,V_dismissButton) dismissButton;
+@property (T@"NSError",C,N,V_error) error;
+
+/* instance methods */
+-[SFShareAudioErrorViewController viewWillAppear:];
+-[SFShareAudioErrorViewController viewWillDisappear:];
+-[SFShareAudioErrorViewController setError:];
+-[SFShareAudioErrorViewController error];
+-[SFShareAudioErrorViewController dismissButton];
+-[SFShareAudioErrorViewController setDismissButton:];
+-[SFShareAudioErrorViewController infoLabel];
+-[SFShareAudioErrorViewController setInfoLabel:];
+-[SFShareAudioErrorViewController eventDismiss:];
+-[SFShareAudioErrorViewController internalLabel];
+-[SFShareAudioErrorViewController setInternalLabel:];
+
+@end
+
+@interface SFShareAudioHoldButtonViewController : SFShareAudioBaseViewController {
+    /* instance variables */
+    I _colorCode;
+    I _productID;
+    @"SFMediaPlayerView" _productMovieView;
+    @"UIImageView" _shareImageView;
+    @"UILabel" _infoLabel;
+    @"UIButton" _cancelButton;
+    @"NSLayoutConstraint" _movieViewLeadingConstraint;
+    @"NSLayoutConstraint" _movieViewTrailingConstraint;
+    @"NSLayoutConstraint" _movieViewHeightConstraint;
+}
+
+@property (T@"SFMediaPlayerView",&,N,V_productMovieView) productMovieView;
+@property (T@"UIImageView",&,N,V_shareImageView) shareImageView;
+@property (T@"UILabel",&,N,V_infoLabel) infoLabel;
+@property (T@"UIButton",&,N,V_cancelButton) cancelButton;
+@property (T@"NSLayoutConstraint",&,N,V_movieViewLeadingConstraint) movieViewLeadingConstraint;
+@property (T@"NSLayoutConstraint",&,N,V_movieViewTrailingConstraint) movieViewTrailingConstraint;
+@property (T@"NSLayoutConstraint",&,N,V_movieViewHeightConstraint) movieViewHeightConstraint;
+@property (TI,N,V_colorCode) colorCode;
+@property (TI,N,V_productID) productID;
+
+/* instance methods */
+-[SFShareAudioHoldButtonViewController cancelButton];
+-[SFShareAudioHoldButtonViewController productID];
+-[SFShareAudioHoldButtonViewController setCancelButton:];
+-[SFShareAudioHoldButtonViewController setProductID:];
+-[SFShareAudioHoldButtonViewController viewDidLoad];
+-[SFShareAudioHoldButtonViewController viewWillAppear:];
+-[SFShareAudioHoldButtonViewController viewWillDisappear:];
+-[SFShareAudioHoldButtonViewController colorCode];
+-[SFShareAudioHoldButtonViewController viewDidDisappear:];
+-[SFShareAudioHoldButtonViewController setColorCode:];
+-[SFShareAudioHoldButtonViewController infoLabel];
+-[SFShareAudioHoldButtonViewController setInfoLabel:];
+-[SFShareAudioHoldButtonViewController setMovieViewTrailingConstraint:];
+-[SFShareAudioHoldButtonViewController _updateDeviceVisual:];
+-[SFShareAudioHoldButtonViewController eventCancel:];
+-[SFShareAudioHoldButtonViewController movieViewHeightConstraint];
+-[SFShareAudioHoldButtonViewController movieViewLeadingConstraint];
+-[SFShareAudioHoldButtonViewController movieViewTrailingConstraint];
+-[SFShareAudioHoldButtonViewController productMovieView];
+-[SFShareAudioHoldButtonViewController setMovieViewHeightConstraint:];
+-[SFShareAudioHoldButtonViewController setMovieViewLeadingConstraint:];
+-[SFShareAudioHoldButtonViewController setProductMovieView:];
+-[SFShareAudioHoldButtonViewController setShareImageView:];
+-[SFShareAudioHoldButtonViewController shareImageView];
+
+@end
+
+@interface SFShareAudioViewController : UINavigationController {
+    /* instance variables */
+    I _flags;
+    @? _completion;
+    @"SFShareAudioSessionClient" _shareAudioSession;
+    @"NSBundle" _mainBundle;
+    @"UIStoryboard" _mainStoryboard;
+    @"SFShareAudioConnectingViewController" _vcConnecting;
+}
+
+@property (T@"SFShareAudioSessionClient",&,N,V_shareAudioSession) shareAudioSession;
+@property (T@"NSBundle",&,N,V_mainBundle) mainBundle;
+@property (T@"UIStoryboard",&,N,V_mainStoryboard) mainStoryboard;
+@property (T@"SFShareAudioConnectingViewController",&,N,V_vcConnecting) vcConnecting;
+@property (T@?,C,N,V_completion) completion;
+@property (TI,N,V_flags) flags;
+
+/* class methods */
++[SFShareAudioViewController instantiateViewController];
+
+/* instance methods */
+-[SFShareAudioViewController setMainBundle:];
+-[SFShareAudioViewController _canShowWhileLocked];
+-[SFShareAudioViewController completion];
+-[SFShareAudioViewController viewWillAppear:];
+-[SFShareAudioViewController mainBundle];
+-[SFShareAudioViewController viewWillDisappear:];
+-[SFShareAudioViewController reportError:];
+-[SFShareAudioViewController setFlags:];
+-[SFShareAudioViewController setCompletion:];
+-[SFShareAudioViewController flags];
+-[SFShareAudioViewController _sessionStart];
+-[SFShareAudioViewController _showError:];
+-[SFShareAudioViewController _reportCompletion:mediaRouteID:];
+-[SFShareAudioViewController _showBringClose];
+-[SFShareAudioViewController _sessionProgressEvent:info:];
+-[SFShareAudioViewController _showConfirm:];
+-[SFShareAudioViewController _showConnecting:];
+-[SFShareAudioViewController _showPairInstructions:];
+-[SFShareAudioViewController _transitionToViewController:animate:];
+-[SFShareAudioViewController mainStoryboard];
+-[SFShareAudioViewController reportUserCancelled];
+-[SFShareAudioViewController setMainStoryboard:];
+-[SFShareAudioViewController setShareAudioSession:];
+-[SFShareAudioViewController setVcConnecting:];
+-[SFShareAudioViewController shareAudioSession];
+-[SFShareAudioViewController vcConnecting];
+
+@end
+
+@interface SFShareSheetRendering : NSObject
+
+/* class methods */
++[SFShareSheetRendering badgeNumberFormatterFromConfig:];
++[SFShareSheetRendering cappedOrthoLabelFontFromConfig:];
++[SFShareSheetRendering isAXFromConfig:];
++[SFShareSheetRendering cappedOrthoLabelFontTextStyle];
++[SFShareSheetRendering createCGImageForRenderingCommand:];
++[SFShareSheetRendering drawingCommandsForActionPlatterWithTitle:tintColor:hostConfig:];
++[SFShareSheetRendering drawingCommandsForMoreListEntryTitle:labelColor:hostConfig:];
++[SFShareSheetRendering drawingCommandsForNameLabelWithString:textColor:maxNumberOfLines:isAirDrop:ignoreNameWrapping:hostConfig:];
++[SFShareSheetRendering drawingCommandsForNearbyBadgeWithCount:hostConfig:];
++[SFShareSheetRendering drawingCommandsForUIActivityTitle:foregroundColor:hostConfig:];
++[SFShareSheetRendering hostNaturalTextAlignmentFromConfig:];
++[SFShareSheetRendering morePlatterMaxWidthFromConfig:];
++[SFShareSheetRendering nameLabelSizeFromConfig:];
++[SFShareSheetRendering platterMaxWidthFromConfig:];
+
+@end
+
+@interface SFSharedAudioDeviceInfo : NSObject {
+    /* instance variables */
+    @"NSString" _mediaRouteIdentifier;
+}
+
+@property (T@"NSString",C,N,V_mediaRouteIdentifier) mediaRouteIdentifier;
+
+/* instance methods */
+-[SFSharedAudioDeviceInfo mediaRouteIdentifier];
+-[SFSharedAudioDeviceInfo setMediaRouteIdentifier:];
+
+@end
+
+@interface SFUIActivityImageProvider : SFUIImageProvider
+
+/* instance methods */
+-[SFUIActivityImageProvider requestImageForActivity:contentSizeCategory:imageSymbolConfiguration:synchronous:resultHandler:];
+-[SFUIActivityImageProvider requestImageForBundleIdentifier:activityCategory:contentSizeCategory:synchronous:resultHandler:];
+-[SFUIActivityImageProvider _fetchActionImageForActivity:contentSizeCategory:imageSymbolConfiguration:];
+-[SFUIActivityImageProvider _fetchBundleImageForBundleIdentifier:activityCategory:contentSizeCategory:];
+-[SFUIActivityImageProvider _fetchImageForActivity:contentSizeCategory:imageSymbolConfiguration:];
+-[SFUIActivityImageProvider _handleIconImage:bundleIdentifier:activityCategory:contentSizeCategory:placeholder:];
+-[SFUIActivityImageProvider performImageRequest:];
+-[SFUIActivityImageProvider requestImageForActivity:contentSizeCategory:imageSymbolConfiguration:resultHandler:];
+-[SFUIActivityImageProvider requestImageForBundleIdentifier:activityCategory:contentSizeCategory:resultHandler:];
+
+@end
+
+@interface SFUIActivityImageRequest : SFUIImageRequest {
+    /* instance variables */
+    q _activityCategory;
+    @"NSString" _contentSizeCategory;
+    @"UIActivity" _activity;
+    @"UIImageSymbolConfiguration" _imageSymbolConfiguration;
+}
+
+@property (Tq,R,N,V_activityCategory) activityCategory;
+@property (T@"NSString",R,N,V_contentSizeCategory) contentSizeCategory;
+@property (T@"UIActivity",R,N,V_activity) activity;
+@property (T@"UIImageSymbolConfiguration",R,N,V_imageSymbolConfiguration) imageSymbolConfiguration;
+
+/* instance methods */
+-[SFUIActivityImageRequest activity];
+-[SFUIActivityImageRequest imageSymbolConfiguration];
+-[SFUIActivityImageRequest contentSizeCategory];
+-[SFUIActivityImageRequest activityCategory];
+-[SFUIActivityImageRequest initWithRequestID:activity:contentSizeCategory:imageSymbolConfiguration:synchronous:resultHandler:];
+-[SFUIActivityImageRequest initWithRequestID:identifier:activityCategory:contentSizeCategory:synchronous:resultHandler:];
+
+@end
+
+@interface SFUIAvatarImageRenderer : NSObject {
+    /* instance variables */
+    @"CNAvatarImageRenderer" _imageRenderer;
+}
+
+@property (T@"CNAvatarImageRenderer",&,N,V_imageRenderer) imageRenderer;
+
+/* class methods */
++[SFUIAvatarImageRenderer avatarImageRender];
+
+/* instance methods */
+-[SFUIAvatarImageRenderer imageRenderer];
+-[SFUIAvatarImageRenderer init];
+-[SFUIAvatarImageRenderer setImageRenderer:];
+-[SFUIAvatarImageRenderer avatarImageForContacts:scope:];
+-[SFUIAvatarImageRenderer placeholderImageForSize:scale:];
+
+@end
+
+@interface SFUIAvatarImageRenderingScope : NSObject
+
+/* class methods */
++[SFUIAvatarImageRenderingScope scopeWithPointSize:scale:rightToLeft:style:backgroundStyle:];
+
+@end
+
+@interface SFUIImageProvider : NSObject {
+    /* instance variables */
+    i _nextRequestID;
+    @"NSCache" _imageCache;
+    @"NSObject<OS_dispatch_queue>" _fetchQueue;
+    @"NSMutableDictionary" _requestsForIdentifier;
+    @"NSMutableDictionary" _requestsForRequestID;
+}
+
+@property (T@"NSCache",R,N,V_imageCache) imageCache;
+@property (T@"NSObject<OS_dispatch_queue>",R,N,V_fetchQueue) fetchQueue;
+@property (T@"NSMutableDictionary",R,N,V_requestsForIdentifier) requestsForIdentifier;
+@property (T@"NSMutableDictionary",R,N,V_requestsForRequestID) requestsForRequestID;
+
+/* instance methods */
+-[SFUIImageProvider fetchQueue];
+-[SFUIImageProvider nextRequestID];
+-[SFUIImageProvider cancelImageRequest:];
+-[SFUIImageProvider init];
+-[SFUIImageProvider imageCache];
+-[SFUIImageProvider deliverImage:identifier:placeholder:error:];
+-[SFUIImageProvider requestsForIdentifier];
+-[SFUIImageProvider requestsForRequestID];
+-[SFUIImageProvider scheduleImageRequest:];
+
+@end
+
+@interface SFUIImageRequest : NSObject {
+    /* instance variables */
+    B _synchronous;
+    i _requestID;
+    @"NSString" _identifier;
+    @? _resultHandler;
+}
+
+@property (Ti,R,N,V_requestID) requestID;
+@property (T@"NSString",R,C,N,V_identifier) identifier;
+@property (TB,R,N,V_synchronous) synchronous;
+@property (T@?,R,C,N,V_resultHandler) resultHandler;
+
+/* instance methods */
+-[SFUIImageRequest resultHandler];
+-[SFUIImageRequest requestID];
+-[SFUIImageRequest synchronous];
+-[SFUIImageRequest identifier];
+-[SFUIImageRequest initWithRequestID:identifier:synchronous:resultHandler:];
+
+@end
+
+@interface SFUIPeopleSuggestionImageProvider : SFUIImageProvider {
+    /* instance variables */
+    Q _layoutDirection;
+    @"SFUIAvatarImageRenderer" _imageRenderer;
+    @"UIImage" _placeholderImage;
+    {CGSize="width"d"height"d} _targetSize;
+}
+
+@property (T@"SFUIAvatarImageRenderer",R,N,V_imageRenderer) imageRenderer;
+@property (T@"UIImage",R,N,V_placeholderImage) placeholderImage;
+@property (T{CGSize=dd},R,N,V_targetSize) targetSize;
+@property (TQ,R,N,V_layoutDirection) layoutDirection;
+
+/* instance methods */
+-[SFUIPeopleSuggestionImageProvider layoutDirection];
+-[SFUIPeopleSuggestionImageProvider placeholderImage];
+-[SFUIPeopleSuggestionImageProvider targetSize];
+-[SFUIPeopleSuggestionImageProvider imageRenderer];
+-[SFUIPeopleSuggestionImageProvider initWithTargetSize:layoutDirection:];
+-[SFUIPeopleSuggestionImageProvider requestAvatarImageForPeopleSuggestion:resultHandler:];
+-[SFUIPeopleSuggestionImageProvider requestTransportImageForPeopleSuggestion:resultHandler:];
+-[SFUIPeopleSuggestionImageProvider _deliverIconImage:identifier:error:];
+-[SFUIPeopleSuggestionImageProvider _fetchAvatarImageForPeopleSuggestion:];
+-[SFUIPeopleSuggestionImageProvider _fetchTransportImageForPeopleSuggestion:];
+-[SFUIPeopleSuggestionImageProvider performImageRequest:];
+
+@end
+
+@interface SFUIPeopleSuggestionImageRequest : SFUIImageRequest {
+    /* instance variables */
+    @"<SFPeopleSuggestion>" _peopleSuggestion;
+    q _type;
+}
+
+@property (T@"<SFPeopleSuggestion>",R,C,N,V_peopleSuggestion) peopleSuggestion;
+@property (Tq,R,N,V_type) type;
+
+/* instance methods */
+-[SFUIPeopleSuggestionImageRequest type];
+-[SFUIPeopleSuggestionImageRequest peopleSuggestion];
+-[SFUIPeopleSuggestionImageRequest initWithRequestID:peopleSuggestion:type:resultHandler:];
+
+@end
+
+@interface _SFAirDropRemoteViewController : _UIRemoteViewController <SFAirDropViewServiceHostProtocol> {
+    /* instance variables */
+    @"<SFAirDropViewServiceHostProtocol>" _airDropHost;
+}
+
+@property (T@"<SFAirDropViewServiceHostProtocol>",W,N,V_airDropHost) airDropHost;
+@property (TQ,R) hash;
+@property (T#,R) superclass;
+@property (T@"NSString",R,C) description;
+@property (T@"NSString",R,C) debugDescription;
+
+/* class methods */
++[_SFAirDropRemoteViewController exportedInterface];
++[_SFAirDropRemoteViewController serviceViewControllerInterface];
+
+/* instance methods */
+-[_SFAirDropRemoteViewController setAirDropHost:];
+-[_SFAirDropRemoteViewController airDropExtensionService];
+-[_SFAirDropRemoteViewController airDropHost];
+-[_SFAirDropRemoteViewController airDropViewServiceDidFinishTransferWithSuccess:];
+-[_SFAirDropRemoteViewController airDropViewServiceDidRequestDismissal];
+-[_SFAirDropRemoteViewController airDropViewServiceDidStartTransfer];
+-[_SFAirDropRemoteViewController airDropViewServiceRequestingSharedItemsWithDataRequest:completionHandler:];
+-[_SFAirDropRemoteViewController airDropViewServiceWillStartTransferToRecipient:];
+
+@end
+
+@interface __SFUIObject : NSObject
+
+@end
+
+@interface NSProgress (SFAirDropTransferProgressAdditions)
+
+/* class methods */
++[NSProgress  sf_publishingKeyForApp:sessionID:];
++[NSProgress  sf_transferStateAsString:];
+
+/* instance methods */
+-[NSProgress  setSf_initiator:];
+-[NSProgress  setSf_transferState:];
+-[NSProgress  sf_bundleID];
+-[NSProgress  sf_error];
+-[NSProgress  sf_failedWithError:];
+-[NSProgress  sf_initWithAppBundle:sessionID:andPersonRealName:];
+-[NSProgress  sf_initWithFileURL:];
+-[NSProgress  sf_initiator];
+-[NSProgress  sf_personRealName];
+-[NSProgress  sf_publishingKey];
+-[NSProgress  sf_sessionID];
+-[NSProgress  sf_transferState];
+
+@end
+
+@interface UIImage (SFUIImageUtilities)
+
+/* class methods */
++[UIImage  sfui_bulletImageWithSystemName:color:];
++[UIImage  sfui_imageNamed:];
++[UIImage  sfui_scaleSize:toSize:contentMode:];
++[UIImage  sfui_systemImageNamed:withBackgroundColor:symbolColor:size:cornerRadius:];
++[UIImage  sfui_systemImageNamed:withBackgroundColor:symbolColor:size:cornerRadius:configuration:];
+
+/* instance methods */
+-[UIImage  sfui_imageScaledToSize:contentMode:];
+
+@end
+
+@interface NSBundle (SharingUI)
+
+/* class methods */
++[NSBundle  sfui_bundle];
+
+@end
+

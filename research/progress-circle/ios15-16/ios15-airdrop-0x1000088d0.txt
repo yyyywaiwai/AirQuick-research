@@ -1,0 +1,172 @@
+
+-[AirDropBrowserViewController subscribedProgress:forPersonWithRealName:]:
+0x1000088d0:  ff c3 05 d1   sub	sp, sp, #0x170
+0x1000088d4:  fc 6f 11 a9   stp	x28, x27, [sp, #0x110]
+0x1000088d8:  fa 67 12 a9   stp	x26, x25, [sp, #0x120]
+0x1000088dc:  f8 5f 13 a9   stp	x24, x23, [sp, #0x130]
+0x1000088e0:  f6 57 14 a9   stp	x22, x21, [sp, #0x140]
+0x1000088e4:  f4 4f 15 a9   stp	x20, x19, [sp, #0x150]
+0x1000088e8:  fd 7b 16 a9   stp	fp, lr, [sp, #0x160]
+0x1000088ec:  fd 83 05 91   add	fp, sp, #0x160
+0x1000088f0:  f4 03 03 aa   mov	x20, x3
+0x1000088f4:  f5 03 00 aa   mov	x21, x0
+0x1000088f8:  1f 20 03 d5   nop
+0x1000088fc:  a8 c4 07 58   ldr	x8, 0x100018190 ; __got.___stack_chk_guard
+0x100008900:  08 01 40 f9   ldr	x8, [x8]
+0x100008904:  a8 03 1a f8   stur	x8, [fp, #-0x60]
+0x100008908:  e0 03 02 aa   mov	x0, x2
+0x10000890c:  89 23 00 94   bl	j__objc_retain
+0x100008910:  f3 03 00 aa   mov	x19, x0
+0x100008914:  e0 03 14 aa   mov	x0, x20
+0x100008918:  86 23 00 94   bl	j__objc_retain
+0x10000891c:  f4 03 00 aa   mov	x20, x0
+0x100008920:  1f 20 03 d5   nop
+0x100008924:  c8 23 0b 98   ldrsw	x8, 0x10001ed9c ; OBJC_IVAR_$_AirDropBrowserViewController._personToProgress
+0x100008928:  a0 6a 68 f8   ldr	x0, [x21, x8]
+0x10000892c:  1f 20 03 d5   nop
+0x100008930:  01 ec 0a 58   ldr	x1, 0x10001e6b0 ; sel_setObject:forKeyedSubscript:
+0x100008934:  f3 0f 00 f9   str	x19, [sp, #0x18]
+0x100008938:  e2 03 13 aa   mov	x2, x19
+0x10000893c:  e3 03 14 aa   mov	x3, x20
+0x100008940:  6a 23 00 94   bl	j__objc_msgSend
+0x100008944:  00 e4 00 4f   movi	v0.16b, #0
+0x100008948:  e0 03 03 ad   stp	q0, q0, [sp, #0x60]
+0x10000894c:  e0 03 02 ad   stp	q0, q0, [sp, #0x40]
+0x100008950:  1f 20 03 d5   nop
+0x100008954:  e1 b7 0a 58   ldr	x1, 0x10001e050 ; sel_collectionView
+0x100008958:  f5 07 00 f9   str	x21, [sp, #0x8]
+0x10000895c:  e0 03 15 aa   mov	x0, x21
+0x100008960:  62 23 00 94   bl	j__objc_msgSend
+0x100008964:  fd 03 1d aa   mov	fp, fp
+0x100008968:  7b 23 00 94   bl	j__objc_retainAutoreleasedReturnValue
+0x10000896c:  f5 03 00 aa   mov	x21, x0
+0x100008970:  1f 20 03 d5   nop
+0x100008974:  21 ea 0a 58   ldr	x1, 0x10001e6b8 ; sel_visibleCells
+0x100008978:  5c 23 00 94   bl	j__objc_msgSend
+0x10000897c:  fd 03 1d aa   mov	fp, fp
+0x100008980:  75 23 00 94   bl	j__objc_retainAutoreleasedReturnValue
+0x100008984:  f3 03 00 aa   mov	x19, x0
+0x100008988:  e0 03 15 aa   mov	x0, x21
+0x10000898c:  66 23 00 94   bl	j__objc_release
+0x100008990:  1f 20 03 d5   nop
+0x100008994:  e1 dd 0a 58   ldr	x1, 0x10001e550 ; sel_countByEnumeratingWithState:objects:count:
+0x100008998:  e2 03 01 91   add	x2, sp, #0x40
+0x10000899c:  e3 03 02 91   add	x3, sp, #0x80
+0x1000089a0:  f3 1f 00 f9   str	x19, [sp, #0x38]
+0x1000089a4:  e0 03 13 aa   mov	x0, x19
+0x1000089a8:  e1 0b 00 f9   str	x1, [sp, #0x10]
+0x1000089ac:  04 02 80 52   mov	w4, #0x10
+0x1000089b0:  4e 23 00 94   bl	j__objc_msgSend
+0x1000089b4:  40 08 00 b4   cbz	x0, loc_100008abc ; ⤵ 0x108
+0x1000089b8:  f8 03 00 aa   mov	x24, x0
+0x1000089bc:  e8 2b 40 f9   ldr	x8, [sp, #0x50]
+0x1000089c0:  1c 01 40 f9   ldr	x28, [x8]
+0x1000089c4:  ba 00 00 d0   adrp	x26, 0x10001e000
+0x1000089c8:  ; loc_1000089c8
+0x1000089c8:  16 00 80 d2   mov	x22, #0
+0x1000089cc:  1f 20 03 d5   nop
+0x1000089d0:  89 e7 0a 58   ldr	x9, 0x10001e6c0 ; sel_person
+0x1000089d4:  1f 20 03 d5   nop
+0x1000089d8:  88 bd 0a 58   ldr	x8, 0x10001e188 ; sel_realName
+0x1000089dc:  e8 a7 02 a9   stp	x8, x9, [sp, #0x28]
+0x1000089e0:  1f 20 03 d5   nop
+0x1000089e4:  3b ba 0a 58   ldr	x27, 0x10001e128 ; sel_isEqualToString:
+0x1000089e8:  1f 20 03 d5   nop
+0x1000089ec:  a8 bd 0a 58   ldr	x8, 0x10001e1a0 ; sel_setProgress:
+0x1000089f0:  e8 13 00 f9   str	x8, [sp, #0x20]
+0x1000089f4:  ; loc_1000089f4
+0x1000089f4:  e8 2b 40 f9   ldr	x8, [sp, #0x50]
+0x1000089f8:  08 01 40 f9   ldr	x8, [x8]
+0x1000089fc:  1f 01 1c eb   cmp	x8, x28
+0x100008a00:  60 00 00 54   b.eq	loc_100008a0c ; ⤵ 0xc
+0x100008a04:  e0 1f 40 f9   ldr	x0, [sp, #0x38]
+0x100008a08:  2c 23 00 94   bl	j__objc_enumerationMutation
+0x100008a0c:  ; loc_100008a0c
+0x100008a0c:  e8 27 40 f9   ldr	x8, [sp, #0x48]
+0x100008a10:  15 79 76 f8   ldr	x21, [x8, x22, lsl #0x3]
+0x100008a14:  40 fb 45 f9   ldr	x0, [x26, #0xbf0]
+0x100008a18:  3a 23 00 94   bl	j__objc_opt_class
+0x100008a1c:  e1 03 00 aa   mov	x1, x0
+0x100008a20:  e0 03 15 aa   mov	x0, x21
+0x100008a24:  3a 23 00 94   bl	j__objc_opt_isKindOfClass
+0x100008a28:  40 03 00 36   tbz	w0, #0, loc_100008a90 ; ⤵ 0x68
+0x100008a2c:  e0 03 15 aa   mov	x0, x21
+0x100008a30:  e1 1b 40 f9   ldr	x1, [sp, #0x30]
+0x100008a34:  2d 23 00 94   bl	j__objc_msgSend
+0x100008a38:  fd 03 1d aa   mov	fp, fp
+0x100008a3c:  46 23 00 94   bl	j__objc_retainAutoreleasedReturnValue
+0x100008a40:  f7 03 00 aa   mov	x23, x0
+0x100008a44:  e1 17 40 f9   ldr	x1, [sp, #0x28]
+0x100008a48:  28 23 00 94   bl	j__objc_msgSend
+0x100008a4c:  fd 03 1d aa   mov	fp, fp
+0x100008a50:  41 23 00 94   bl	j__objc_retainAutoreleasedReturnValue
+0x100008a54:  f3 03 00 aa   mov	x19, x0
+0x100008a58:  e1 03 1b aa   mov	x1, x27
+0x100008a5c:  f9 03 14 aa   mov	x25, x20
+0x100008a60:  e2 03 14 aa   mov	x2, x20
+0x100008a64:  21 23 00 94   bl	j__objc_msgSend
+0x100008a68:  f4 03 00 aa   mov	x20, x0
+0x100008a6c:  e0 03 13 aa   mov	x0, x19
+0x100008a70:  2d 23 00 94   bl	j__objc_release
+0x100008a74:  94 00 00 34   cbz	w20, loc_100008a84 ; ⤵ 0x10
+0x100008a78:  e0 03 15 aa   mov	x0, x21
+0x100008a7c:  e2 87 41 a9   ldp	x2, x1, [sp, #0x18]
+0x100008a80:  1a 23 00 94   bl	j__objc_msgSend
+0x100008a84:  ; loc_100008a84
+0x100008a84:  e0 03 17 aa   mov	x0, x23
+0x100008a88:  27 23 00 94   bl	j__objc_release
+0x100008a8c:  f4 03 19 aa   mov	x20, x25
+0x100008a90:  ; loc_100008a90
+0x100008a90:  d6 06 00 91   add	x22, x22, #0x1
+0x100008a94:  df 02 18 eb   cmp	x22, x24
+0x100008a98:  e3 fa ff 54   b.lo	loc_1000089f4 ; ⤴ -0xa4
+0x100008a9c:  e2 03 01 91   add	x2, sp, #0x40
+0x100008aa0:  e3 03 02 91   add	x3, sp, #0x80
+0x100008aa4:  e0 1f 40 f9   ldr	x0, [sp, #0x38]
+0x100008aa8:  e1 0b 40 f9   ldr	x1, [sp, #0x10]
+0x100008aac:  04 02 80 52   mov	w4, #0x10
+0x100008ab0:  0e 23 00 94   bl	j__objc_msgSend
+0x100008ab4:  f8 03 00 aa   mov	x24, x0
+0x100008ab8:  80 f8 ff b5   cbnz	x0, loc_1000089c8 ; ⤴ -0xf0
+0x100008abc:  ; loc_100008abc
+0x100008abc:  e0 1f 40 f9   ldr	x0, [sp, #0x38]
+0x100008ac0:  19 23 00 94   bl	j__objc_release
+0x100008ac4:  1f 20 03 d5   nop
+0x100008ac8:  81 aa 0a 58   ldr	x1, 0x10001e018 ; sel_magicHeadVC
+0x100008acc:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x100008ad0:  06 23 00 94   bl	j__objc_msgSend
+0x100008ad4:  fd 03 1d aa   mov	fp, fp
+0x100008ad8:  1f 23 00 94   bl	j__objc_retainAutoreleasedReturnValue
+0x100008adc:  f5 03 00 aa   mov	x21, x0
+0x100008ae0:  f3 0f 40 f9   ldr	x19, [sp, #0x18]
+0x100008ae4:  e0 00 00 b4   cbz	x0, loc_100008b00 ; ⤵ 0x1c
+0x100008ae8:  1f 20 03 d5   nop
+0x100008aec:  e1 dc 0a 58   ldr	x1, 0x10001e688 ; sel_subscribedProgress:forPersonWithRealName:
+0x100008af0:  e0 03 15 aa   mov	x0, x21
+0x100008af4:  e2 03 13 aa   mov	x2, x19
+0x100008af8:  e3 03 14 aa   mov	x3, x20
+0x100008afc:  fb 22 00 94   bl	j__objc_msgSend
+0x100008b00:  ; loc_100008b00
+0x100008b00:  e0 03 15 aa   mov	x0, x21
+0x100008b04:  08 23 00 94   bl	j__objc_release
+0x100008b08:  e0 03 14 aa   mov	x0, x20
+0x100008b0c:  06 23 00 94   bl	j__objc_release
+0x100008b10:  e0 03 13 aa   mov	x0, x19
+0x100008b14:  04 23 00 94   bl	j__objc_release
+0x100008b18:  a8 03 5a f8   ldur	x8, [fp, #-0x60]
+0x100008b1c:  1f 20 03 d5   nop
+0x100008b20:  89 b3 07 58   ldr	x9, 0x100018190 ; __got.___stack_chk_guard
+0x100008b24:  29 01 40 f9   ldr	x9, [x9]
+0x100008b28:  3f 01 08 eb   cmp	x9, x8
+0x100008b2c:  21 01 00 54   b.ne	loc_100008b50 ; ⤵ 0x24
+0x100008b30:  fd 7b 56 a9   ldp	fp, lr, [sp, #0x160]
+0x100008b34:  f4 4f 55 a9   ldp	x20, x19, [sp, #0x150]
+0x100008b38:  f6 57 54 a9   ldp	x22, x21, [sp, #0x140]
+0x100008b3c:  f8 5f 53 a9   ldp	x24, x23, [sp, #0x130]
+0x100008b40:  fa 67 52 a9   ldp	x26, x25, [sp, #0x120]
+0x100008b44:  fc 6f 51 a9   ldp	x28, x27, [sp, #0x110]
+0x100008b48:  ff c3 05 91   add	sp, sp, #0x170
+0x100008b4c:  c0 03 5f d6   ret
+0x100008b50:  ; loc_100008b50
+0x100008b50:  8f 22 00 94   bl	j____stack_chk_fail
+

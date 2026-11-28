@@ -1,0 +1,52 @@
+
+sub_1000073b4:
+0x1000073b4:  ff 83 01 d1   sub	sp, sp, #0x60
+0x1000073b8:  f6 57 03 a9   stp	x22, x21, [sp, #0x30]
+0x1000073bc:  f4 4f 04 a9   stp	x20, x19, [sp, #0x40]
+0x1000073c0:  fd 7b 05 a9   stp	fp, lr, [sp, #0x50]
+0x1000073c4:  fd 43 01 91   add	fp, sp, #0x50
+0x1000073c8:  1f 20 03 d5   nop
+0x1000073cc:  76 d6 0b 98   ldrsw	x22, 0x10001ee98
+0x1000073d0:  08 68 76 f8   ldr	x8, [x0, x22]
+0x1000073d4:  68 04 00 b5   cbnz	x8, loc_100007460 ; ⤵ 0x8c
+0x1000073d8:  f3 03 00 aa   mov	x19, x0
+0x1000073dc:  1f 20 03 d5   nop
+0x1000073e0:  54 cd 0b 58   ldr	x20, 0x10001ed88 ; class_NSProgress
+0x1000073e4:  1f 20 03 d5   nop
+0x1000073e8:  28 d5 0b 98   ldrsw	x8, 0x10001ee8c
+0x1000073ec:  02 68 68 f8   ldr	x2, [x0, x8]
+0x1000073f0:  1f 20 03 d5   nop
+0x1000073f4:  48 d4 0b 98   ldrsw	x8, 0x10001ee7c
+0x1000073f8:  03 68 68 f8   ldr	x3, [x0, x8]
+0x1000073fc:  e0 03 14 aa   mov	x0, x20
+0x100007400:  98 26 00 94   bl	j__objc_msgSend(x0, "sf_publishingKeyForApp:sessionID:")
+0x100007404:  13 1c 00 94   bl	j__objc_claimAutoreleasedReturnValue
+0x100007408:  f5 03 00 aa   mov	x21, x0
+0x10000740c:  1f 20 03 d5   nop
+0x100007410:  08 6c 08 58   ldr	x8, 0x100018190 ; __got.__NSConcreteStackBlock
+0x100007414:  e8 07 00 f9   str	x8, [sp, #0x8]
+0x100007418:  1f 20 03 d5   nop
+0x10000741c:  e0 48 05 5c   ldr	d0, 0x100011d38
+0x100007420:  a8 02 00 10   adr	x8, 0x100007474
+0x100007424:  1f 20 03 d5   nop
+0x100007428:  e0 0b 00 fd   str	d0, [sp, #0x10]
+0x10000742c:  29 8b 08 10   adr	x9, 0x100018590
+0x100007430:  1f 20 03 d5   nop
+0x100007434:  e8 a7 01 a9   stp	x8, x9, [sp, #0x18]
+0x100007438:  f3 17 00 f9   str	x19, [sp, #0x28]
+0x10000743c:  e3 23 00 91   add	x3, sp, #0x8
+0x100007440:  e0 03 14 aa   mov	x0, x20
+0x100007444:  e2 03 15 aa   mov	x2, x21
+0x100007448:  ce 1c 00 94   bl	j__objc_msgSend(x0, "_addSubscriberForCategory:usingPublishingHandler:")
+0x10000744c:  01 1c 00 94   bl	j__objc_claimAutoreleasedReturnValue
+0x100007450:  68 6a 76 f8   ldr	x8, [x19, x22]
+0x100007454:  60 6a 36 f8   str	x0, [x19, x22]
+0x100007458:  40 1c 00 94   bl	j__objc_release_x8
+0x10000745c:  27 1c 00 94   bl	j__objc_release_x21
+0x100007460:  ; loc_100007460
+0x100007460:  fd 7b 45 a9   ldp	fp, lr, [sp, #0x50]
+0x100007464:  f4 4f 44 a9   ldp	x20, x19, [sp, #0x40]
+0x100007468:  f6 57 43 a9   ldp	x22, x21, [sp, #0x30]
+0x10000746c:  ff 83 01 91   add	sp, sp, #0x60
+0x100007470:  c0 03 5f d6   ret
+

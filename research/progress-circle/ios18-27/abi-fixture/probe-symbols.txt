@@ -1,0 +1,9 @@
+DeviceDiscoveryUI.AirDropDiscoveryView.decorate(_: Foundation.UUID, with: DeviceDiscoveryUI._DDNodeDecoration) -> ()
+type metadata accessor for DeviceDiscoveryUI.AirDropDiscoveryView
+enum case for DeviceDiscoveryUI._DDNodeDecoration.Kind.transferring(DeviceDiscoveryUI._DDNodeDecoration.Kind.Type) -> (Swift.Bool, Swift.Double?, Swift.String, Swift.Int?, Swift.Int, Swift.Int, () -> ()) -> DeviceDiscoveryUI._DDNodeDecoration.Kind
+type metadata accessor for DeviceDiscoveryUI._DDNodeDecoration.Kind
+type metadata accessor for DeviceDiscoveryUI._DDNodeDecoration
+DeviceDiscoveryUI._DDNodeDecoration.init(_: DeviceDiscoveryUI._DDNodeDecoration.Kind, preview: SwiftUI.Image, transferID: Sharing.SFAirDrop.TransferIdentifier) -> DeviceDiscoveryUI._DDNodeDecoration
+type metadata accessor for Sharing.SFAirDrop.TransferIdentifier
+Sharing.SFAirDrop.TransferIdentifier.init(Foundation.UUID) -> Sharing.SFAirDrop.TransferIdentifier
+SwiftUI.Image.init(systemName: Swift.String) -> SwiftUI.Image

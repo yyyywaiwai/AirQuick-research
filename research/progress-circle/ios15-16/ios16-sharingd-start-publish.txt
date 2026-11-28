@@ -1,0 +1,117 @@
+
+sub_1000693cc:
+0x1000693cc:  ff c3 01 d1   sub	sp, sp, #0x70
+0x1000693d0:  f8 5f 03 a9   stp	x24, x23, [sp, #0x30]
+0x1000693d4:  f6 57 04 a9   stp	x22, x21, [sp, #0x40]
+0x1000693d8:  f4 4f 05 a9   stp	x20, x19, [sp, #0x50]
+0x1000693dc:  fd 7b 06 a9   stp	fp, lr, [sp, #0x60]
+0x1000693e0:  fd 83 01 91   add	fp, sp, #0x60
+0x1000693e4:  08 6c 40 f9   ldr	x8, [x0, #0xd8]
+0x1000693e8:  e8 00 00 b4   cbz	x8, loc_100069404 ; ⤵ 0x1c
+0x1000693ec:  ; loc_1000693ec
+0x1000693ec:  fd 7b 46 a9   ldp	fp, lr, [sp, #0x60]
+0x1000693f0:  f4 4f 45 a9   ldp	x20, x19, [sp, #0x50]
+0x1000693f4:  f6 57 44 a9   ldp	x22, x21, [sp, #0x40]
+0x1000693f8:  f8 5f 43 a9   ldp	x24, x23, [sp, #0x30]
+0x1000693fc:  ff c3 01 91   add	sp, sp, #0x70
+0x100069400:  c0 03 5f d6   ret
+0x100069404:  ; loc_100069404
+0x100069404:  f4 03 00 aa   mov	x20, x0
+0x100069408:  08 10 40 f9   ldr	x8, [x0, #0x20]
+0x10006940c:  08 ff ff b4   cbz	x8, loc_1000693ec ; ⤴ -0x20
+0x100069410:  e0 03 14 aa   mov	x0, x20
+0x100069414:  bb 4f 09 94   bl	j__objc_msgSend(x0, "personID")
+0x100069418:  59 db 08 94   bl	j__objc_claimAutoreleasedReturnValue
+0x10006941c:  f3 03 00 aa   mov	x19, x0
+0x100069420:  99 db 08 94   bl	j__objc_release_x19
+0x100069424:  53 fe ff b4   cbz	x19, loc_1000693ec ; ⤴ -0x38
+0x100069428:  80 72 40 f9   ldr	x0, [x20, #0xe0]
+0x10006942c:  68 1a 00 d0   adrp	x8, 0x1003b7000
+0x100069430:  08 35 44 f9   ldr	x8, [x8, #0x868] ; __got._kSFOperationSessionIDKey
+0x100069434:  02 01 40 f9   ldr	x2, [x8]
+0x100069438:  b2 4a 09 94   bl	j__objc_msgSend(x0, "objectForKeyedSubscript:")
+0x10006943c:  50 db 08 94   bl	j__objc_claimAutoreleasedReturnValue
+0x100069440:  f3 03 00 aa   mov	x19, x0
+0x100069444:  c0 06 00 b4   cbz	x0, loc_10006951c ; ⤵ 0xd8
+0x100069448:  ff 17 00 f9   str	xzr, [sp, #0x28]
+0x10006944c:  e0 a3 00 91   add	x0, sp, #0x28
+0x100069450:  e1 03 14 aa   mov	x1, x20
+0x100069454:  68 db 08 94   bl	j__objc_initWeak
+0x100069458:  e8 1d 00 90   adrp	x8, 0x100425000
+0x10006945c:  00 c1 43 f9   ldr	x0, [x8, #0x780] ; class_NSProgress
+0x100069460:  2f db 08 94   bl	j__objc_alloc
+0x100069464:  f5 03 00 aa   mov	x21, x0
+0x100069468:  97 12 40 f9   ldr	x23, [x20, #0x20]
+0x10006946c:  e0 03 14 aa   mov	x0, x20
+0x100069470:  a4 4f 09 94   bl	j__objc_msgSend(x0, "personID")
+0x100069474:  42 db 08 94   bl	j__objc_claimAutoreleasedReturnValue
+0x100069478:  f6 03 00 aa   mov	x22, x0
+0x10006947c:  e0 03 15 aa   mov	x0, x21
+0x100069480:  e2 03 17 aa   mov	x2, x23
+0x100069484:  e3 03 13 aa   mov	x3, x19
+0x100069488:  e4 03 16 aa   mov	x4, x22
+0x10006948c:  7d 8c 09 94   bl	j__objc_msgSend(x0, "sf_initWithAppBundle:sessionID:andPersonRealName:")
+0x100069490:  3b db 08 94   bl	j__objc_claimAutoreleasedReturnValue
+0x100069494:  88 6e 40 f9   ldr	x8, [x20, #0xd8]
+0x100069498:  80 6e 00 f9   str	x0, [x20, #0xd8]
+0x10006949c:  9b db 08 94   bl	j__objc_release_x8
+0x1000694a0:  85 db 08 94   bl	j__objc_release_x22
+0x1000694a4:  81 db 08 94   bl	j__objc_release_x21
+0x1000694a8:  80 6e 40 f9   ldr	x0, [x20, #0xd8]
+0x1000694ac:  82 0c 80 52   mov	w2, #0x64
+0x1000694b0:  bc 87 09 94   bl	j__objc_msgSend(x0, "setTotalUnitCount:")
+0x1000694b4:  68 1a 00 b0   adrp	x8, 0x1003b6000
+0x1000694b8:  08 71 46 f9   ldr	x8, [x8, #0xce0] ; __got.__NSConcreteStackBlock
+0x1000694bc:  e8 03 00 f9   str	x8, [sp]
+0x1000694c0:  68 19 00 d0   adrp	x8, 0x100397000
+0x1000694c4:  00 b5 44 fd   ldr	d0, [x8, #0x968]
+0x1000694c8:  e0 07 00 fd   str	d0, [sp, #0x8]
+0x1000694cc:  48 05 00 10   adr	x8, 0x100069574 ; "\xff\x83"
+0x1000694d0:  1f 20 03 d5   nop
+0x1000694d4:  a9 1a 00 b0   adrp	x9, 0x1003be000
+0x1000694d8:  29 e1 0d 91   add	x9, x9, #0x378 ; data_1003be378 (__DATA_CONST.__const)
+0x1000694dc:  e8 27 01 a9   stp	x8, x9, [sp, #0x10]
+0x1000694e0:  e8 03 00 91   mov	x8, sp
+0x1000694e4:  15 81 00 91   add	x21, x8, #0x20
+0x1000694e8:  e1 a3 00 91   add	x1, sp, #0x28
+0x1000694ec:  e0 03 15 aa   mov	x0, x21
+0x1000694f0:  29 db 08 94   bl	j__objc_copyWeak
+0x1000694f4:  80 6e 40 f9   ldr	x0, [x20, #0xd8]
+0x1000694f8:  e2 03 00 91   mov	x2, sp
+0x1000694fc:  c9 6b 09 94   bl	j__objc_msgSend(x0, "setCancellationHandler:")
+0x100069500:  80 6e 40 f9   ldr	x0, [x20, #0xd8]
+0x100069504:  27 ee 08 94   bl	j__objc_msgSend(x0, "_publish")
+0x100069508:  e0 03 15 aa   mov	x0, x21
+0x10006950c:  25 db 08 94   bl	j__objc_destroyWeak
+0x100069510:  e0 a3 00 91   add	x0, sp, #0x28
+0x100069514:  23 db 08 94   bl	j__objc_destroyWeak
+0x100069518:  08 00 00 14   b	loc_100069538 ; ⤵ 0x20
+0x10006951c:  ; loc_10006951c
+0x10006951c:  a4 d9 08 94   bl	j__airdrop_log
+0x100069520:  17 db 08 94   bl	j__objc_claimAutoreleasedReturnValue
+0x100069524:  f4 03 00 aa   mov	x20, x0
+0x100069528:  01 02 80 52   mov	w1, #0x10
+0x10006952c:  ef db 08 94   bl	j__os_log_type_enabled
+0x100069530:  80 00 00 35   cbnz	w0, loc_100069540 ; ⤵ 0x10
+0x100069534:  ; loc_100069534
+0x100069534:  5a db 08 94   bl	j__objc_release_x20
+0x100069538:  ; loc_100069538
+0x100069538:  53 db 08 94   bl	j__objc_release_x19
+0x10006953c:  ac ff ff 17   b	loc_1000693ec ; ⤴ -0x150
+0x100069540:  ; loc_100069540
+0x100069540:  e0 03 14 aa   mov	x0, x20
+0x100069544:  d8 14 00 94   bl	0x10006e8a4
+0x100069548:  fb ff ff 17   b	loc_100069534 ; ⤴ -0x14
+0x10006954c:  01 00 00 14   b	loc_100069550 ; ⤵ 0x4
+0x100069550:  ; loc_100069550
+0x100069550:  f3 03 00 aa   mov	x19, x0
+0x100069554:  e0 03 15 aa   mov	x0, x21
+0x100069558:  12 db 08 94   bl	j__objc_destroyWeak
+0x10006955c:  02 00 00 14   b	loc_100069564 ; ⤵ 0x8
+0x100069560:  f3 03 00 aa   mov	x19, x0
+0x100069564:  ; loc_100069564
+0x100069564:  e0 a3 00 91   add	x0, sp, #0x28
+0x100069568:  0e db 08 94   bl	j__objc_destroyWeak
+0x10006956c:  e0 03 13 aa   mov	x0, x19
+0x100069570:  5c d9 08 94   bl	j___Unwind_Resume
+

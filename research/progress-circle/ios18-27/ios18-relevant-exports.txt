@@ -1,0 +1,18 @@
+592:@interface _TtC17DeviceDiscoveryUI22DeviceBrowserViewModel : _TtCs12_SwiftObject { // 0x26363b2e8 (Swift)
+686:    Sharing.SFAirDrop.TransferIdentifier ? sendTransferID;                                                                // +0x0    0x0
+1110:class DeviceDiscoveryUI.DeviceBrowserViewModel { // accessor 0x2473b6fd4
+1166:    /* 0x247449690 */ case started: Sharing.SFAirDrop.TransferIdentifier transferID_t
+1177:    /* 0x24744971c */ let actionHandler: Foundation.UUID _$s_ -> Sharing.SFAirDrop.TransferIdentifier _$stc
+1260:    /* 0x247449880 */ let transferID: Sharing.SFAirDrop.TransferIdentifier
+1399:struct DeviceDiscoveryUI.AirDropDiscoveryView { // accessor 0x2473f0010
+1400:    /* 0x247449b38 */ let browser: DeviceDiscoveryUI.DeviceBrowserViewModel
+1432:struct DeviceDiscoveryUI.AirDropDiscoveryView.ItemInfo { // accessor 0x2473f1f20
+1441:    /* 0x247449c44 */ let transferID: Sharing.SFAirDrop.TransferIdentifier
+1559:    /* 0x247449fbc */ var sendTransferID: Sharing.SFAirDrop.TransferIdentifier ?
+1662:    /* 0x24744a24c */ var _browser: SwiftUI.StateObject DeviceDiscoveryUI.DeviceBrowserViewModel
+1952:protocol conformance DeviceDiscoveryUI.DeviceBrowserViewModel : Combine.ObservableObject {
+2138:protocol conformance DeviceDiscoveryUI.AirDropDiscoveryView : SwiftUI.View {
+2561:extension DeviceDiscoveryUI.DeviceBrowserViewModel: _$s7Combine16ObservableObjectP {
+2606:extension DeviceDiscoveryUI.AirDropDiscoveryView: _$s7SwiftUI4ViewP {
+3280:0x2473f2204:	(regular)	_$s17DeviceDiscoveryUI17_DDNodeDecorationV_7preview10transferIDA2C4KindO_05SwiftC05ImageV7Sharing9SFAirDropO18TransferIdentifierVtcfC
+3295:0x2473c3ef0:	(regular)	_$s17DeviceDiscoveryUI36_DDNodeAskRequestDecorationViewModelV10transferID6prompt12payloadItems0M8URLItems13acceptActions13declineActionAC7Sharing9SFAirDropO18TransferIdentifierV_SSShyAJ0uV7ReceiveO0eF0V8ItemInfoVGShy10Foundation3URLVGSayAL06AcceptS0Oy_AP0Z11DestinationOGGAL07DeclineS0VtcfC

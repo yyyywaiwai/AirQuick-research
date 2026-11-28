@@ -1,0 +1,1 @@
+const c=ObjC.classes.SDAirDropClassroomTransferManager;for(const m of ObjC.chooseSync(c)){const h=m.alertManager();send({manager:m.handle.toString(),handler:h.$className,delegate:h.delegate()?.$className||null,classroomDelegate:h.classroomDelegate()?.$className||null});}

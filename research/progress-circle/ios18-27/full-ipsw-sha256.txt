@@ -1,0 +1,2 @@
+287286c2e42a429bf95aa0040f7fa7d63f70ece8325e4356e6b4a0e7f1753983  ~/Library/Caches/AirQuick/IPSW/iPhone13,1_18.0_22A3354_Restore.ipsw
+ea847c3c19b612488c5cb9b80a88b8682ccc9b09b33ad3fd54c7d6fb81d0624d  ~/Library/Caches/AirQuick/IPSW/iPhone17,3_27.0_24A437_Restore.ipsw

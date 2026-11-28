@@ -1,0 +1,64 @@
+
+sub_100007474:
+0x100007474:  ff c3 01 d1   sub	sp, sp, #0x70
+0x100007478:  f8 5f 03 a9   stp	x24, x23, [sp, #0x30]
+0x10000747c:  f6 57 04 a9   stp	x22, x21, [sp, #0x40]
+0x100007480:  f4 4f 05 a9   stp	x20, x19, [sp, #0x50]
+0x100007484:  fd 7b 06 a9   stp	fp, lr, [sp, #0x60]
+0x100007488:  fd 83 01 91   add	fp, sp, #0x60
+0x10000748c:  f4 03 00 aa   mov	x20, x0
+0x100007490:  44 1c 00 94   bl	j__objc_retain_x1
+0x100007494:  f3 03 00 aa   mov	x19, x0
+0x100007498:  6a 26 00 94   bl	j__objc_msgSend(x0, "sf_personRealName")
+0x10000749c:  ed 1b 00 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1000074a0:  f5 03 00 aa   mov	x21, x0
+0x1000074a4:  e0 03 13 aa   mov	x0, x19
+0x1000074a8:  22 00 80 52   mov	w2, #0x1
+0x1000074ac:  9d 25 00 94   bl	j__objc_msgSend(x0, "setSf_initiator:")
+0x1000074b0:  80 12 40 f9   ldr	x0, [x20, #0x20]
+0x1000074b4:  1b 23 00 94   bl	j__objc_msgSend(x0, "realNamesWithTransfersStartedFromMagicHead")
+0x1000074b8:  e6 1b 00 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1000074bc:  f6 03 00 aa   mov	x22, x0
+0x1000074c0:  e2 03 15 aa   mov	x2, x21
+0x1000074c4:  0f 1f 00 94   bl	j__objc_msgSend(x0, "containsObject:")
+0x1000074c8:  f7 03 00 aa   mov	x23, x0
+0x1000074cc:  0e 1c 00 94   bl	j__objc_release_x22
+0x1000074d0:  97 00 00 34   cbz	w23, loc_1000074e0 ; ⤵ 0x10
+0x1000074d4:  e0 03 13 aa   mov	x0, x19
+0x1000074d8:  42 00 80 52   mov	w2, #0x2
+0x1000074dc:  91 25 00 94   bl	j__objc_msgSend(x0, "setSf_initiator:")
+0x1000074e0:  ; loc_1000074e0
+0x1000074e0:  80 12 40 f9   ldr	x0, [x20, #0x20]
+0x1000074e4:  e2 03 13 aa   mov	x2, x19
+0x1000074e8:  e3 03 15 aa   mov	x3, x21
+0x1000074ec:  0d 27 00 94   bl	j__objc_msgSend(x0, "subscribedProgress:forPersonWithRealName:")
+0x1000074f0:  1f 20 03 d5   nop
+0x1000074f4:  e8 64 08 58   ldr	x8, 0x100018190 ; __got.__NSConcreteStackBlock
+0x1000074f8:  e8 03 00 f9   str	x8, [sp]
+0x1000074fc:  1f 20 03 d5   nop
+0x100007500:  c0 41 05 5c   ldr	d0, 0x100011d38
+0x100007504:  08 03 00 10   adr	x8, 0x100007564
+0x100007508:  1f 20 03 d5   nop
+0x10000750c:  e9 82 08 10   adr	x9, 0x100018568
+0x100007510:  1f 20 03 d5   nop
+0x100007514:  e0 07 00 fd   str	d0, [sp, #0x8]
+0x100007518:  e8 27 01 a9   stp	x8, x9, [sp, #0x10]
+0x10000751c:  88 12 40 f9   ldr	x8, [x20, #0x20]
+0x100007520:  e8 57 02 a9   stp	x8, x21, [sp, #0x20]
+0x100007524:  2b 1c 00 94   bl	j__objc_retain_x21
+0x100007528:  f4 03 00 aa   mov	x20, x0
+0x10000752c:  e0 03 00 91   mov	x0, sp
+0x100007530:  19 1c 00 94   bl	j__objc_retainBlock
+0x100007534:  f5 03 00 aa   mov	x21, x0
+0x100007538:  e8 17 40 f9   ldr	x8, [sp, #0x28]
+0x10000753c:  07 1c 00 94   bl	j__objc_release_x8
+0x100007540:  eb 1b 00 94   bl	j__objc_release_x20
+0x100007544:  e7 1b 00 94   bl	j__objc_release_x19
+0x100007548:  e0 03 15 aa   mov	x0, x21
+0x10000754c:  fd 7b 46 a9   ldp	fp, lr, [sp, #0x60]
+0x100007550:  f4 4f 45 a9   ldp	x20, x19, [sp, #0x50]
+0x100007554:  f6 57 44 a9   ldp	x22, x21, [sp, #0x40]
+0x100007558:  f8 5f 43 a9   ldp	x24, x23, [sp, #0x30]
+0x10000755c:  ff c3 01 91   add	sp, sp, #0x70
+0x100007560:  b9 1b 00 14   b	j__objc_autoreleaseReturnValue
+

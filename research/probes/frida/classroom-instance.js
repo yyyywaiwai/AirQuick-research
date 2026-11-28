@@ -1,0 +1,1 @@
+for(const n of ['SDAirDropClassroomTransferManager','DaemoniOSLibrary.SDAirDropUISessionManager']){const c=ObjC.classes[n];if(!c)continue;const os=ObjC.chooseSync(c);send({name:n,count:os.length,objects:os.map(o=>({handle:o.handle.toString(),alertManager:n==='SDAirDropClassroomTransferManager'?o.alertManager()?.$className:null}))});}

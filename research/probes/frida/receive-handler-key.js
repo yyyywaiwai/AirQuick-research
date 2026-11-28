@@ -1,0 +1,1 @@
+const slot=ptr('0x100eae058');let p=slot.readPointer();send({slot:slot.toString(),pointer:p.toString()});for(const m of Process.enumerateModules())for(const e of m.enumerateExports())if(e.type==='variable'&&e.address.equals(p))send({module:m.name,key:e.name});

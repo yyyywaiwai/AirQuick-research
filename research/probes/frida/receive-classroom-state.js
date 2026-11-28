@@ -1,0 +1,1 @@
+let p=ObjC.classes.SDAirDropClassroomTransferManager['- updateTransferWithIdentifier:withState:information:completionHandler:'].implementation.strip(),table=p.add(0x6f4),branch=p.add(0x1c4);for(let n=1;n<=5;n++)send({state:n,destination:branch.add(table.add((n-1)*4).readS32()).sub(p).toString()});

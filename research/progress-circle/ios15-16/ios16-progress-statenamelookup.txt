@@ -1,0 +1,14 @@
+
++[NSProgress(SFAirDropTransferProgressAdditions) sf_transferStateAsString:]:
+0x1edf3f128:  48 04 00 d1   sub	x8, x2, #0x1
+0x1edf3f12c:  1f 15 00 f1   cmp	x8, #0x5
+0x1edf3f130:  a8 00 00 54   b.hi	loc_1edf3f144 ; ⤵ 0x14
+0x1edf3f134:  a9 bc 0f b0   adrp	x9, 0x20d6d4000
+0x1edf3f138:  29 21 1a 91   add	x9, x9, #0x688 ; _ptr."Converting"
+0x1edf3f13c:  20 79 68 f8   ldr	x0, [x9, x8, lsl #0x3]
+0x1edf3f140:  c0 03 5f d6   ret
+0x1edf3f144:  ; loc_1edf3f144
+0x1edf3f144:  a0 bc 0f d0   adrp	x0, 0x20d6d5000
+0x1edf3f148:  00 60 34 91   add	x0, x0, #0xd18 ; "Initialized"
+0x1edf3f14c:  c0 03 5f d6   ret
+

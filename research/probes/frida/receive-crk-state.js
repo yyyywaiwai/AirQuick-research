@@ -1,0 +1,2 @@
+const c=ObjC.classes.CRKConcreteSharingAirDropTransfer;let f=c['+ transferStateForState:'];let pc=f.implementation.strip(),ls=[];for(let i=0;i<80;i++){let x=Instruction.parse(pc);ls.push(pc+' '+x);pc=x.next;if(['ret','retab'].includes(x.mnemonic))break}send({method:'+ transferStateForState:',lines:ls});
+for(let n=0;n<12;n++)try{send({input:n,output:c.transferStateForState_(n).toString()})}catch(e){send({input:n,error:String(e)})}

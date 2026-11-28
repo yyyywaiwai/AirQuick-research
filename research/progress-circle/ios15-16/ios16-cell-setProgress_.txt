@@ -1,0 +1,41 @@
+
+-[SFPersonCollectionViewCell setProgress:]:
+0x1edf39454:  ff 03 01 d1   sub	sp, sp, #0x40
+0x1edf39458:  f6 57 01 a9   stp	x22, x21, [sp, #0x10]
+0x1edf3945c:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x1edf39460:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x1edf39464:  fd c3 00 91   add	fp, sp, #0x30
+0x1edf39468:  f5 03 02 aa   mov	x21, x2
+0x1edf3946c:  f3 03 00 aa   mov	x19, x0
+0x1edf39470:  34 79 3d 95   bl	_objc_retain_x21_stub
+0x1edf39474:  48 f0 11 d0   adrp	x8, 0x211d43000
+0x1edf39478:  08 59 82 b9   ldrsw	x8, [x8, #0x258] ; _OBJC_IVAR_$_SFPersonCollectionViewCell._progress
+0x1edf3947c:  74 02 08 8b   add	x20, x19, x8
+0x1edf39480:  83 02 40 f9   ldr	x3, [x20]
+0x1edf39484:  7f 00 00 eb   cmp	x3, x0
+0x1edf39488:  60 02 00 54   b.eq	loc_1edf394d4 ; ⤵ 0x4c
+0x1edf3948c:  48 f0 11 d0   adrp	x8, 0x211d43000
+0x1edf39490:  16 31 82 b9   ldrsw	x22, [x8, #0x230] ; _OBJC_IVAR_$_SFPersonCollectionViewCell._progressKeyPaths
+0x1edf39494:  62 6a 76 f8   ldr	x2, [x19, x22]
+0x1edf39498:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x1edf3949c:  e0 03 13 aa   mov	x0, x19
+0x1edf394a0:  c8 b2 00 94   bl	j__objc_msgSend(x0, "removeObserverOfValuesForKeyPaths:ofObject:")
+0x1edf394a4:  e0 03 14 aa   mov	x0, x20
+0x1edf394a8:  e1 03 15 aa   mov	x1, x21
+0x1edf394ac:  b6 3c 00 94   bl	j__objc_storeStrong
+0x1edf394b0:  62 6a 76 f8   ldr	x2, [x19, x22]
+0x1edf394b4:  83 02 40 f9   ldr	x3, [x20]
+0x1edf394b8:  e0 03 13 aa   mov	x0, x19
+0x1edf394bc:  51 a0 00 94   bl	j__objc_msgSend(x0, "addObserverOfValuesForKeyPaths:ofObject:")
+0x1edf394c0:  62 6a 76 f8   ldr	x2, [x19, x22]
+0x1edf394c4:  83 02 40 f9   ldr	x3, [x20]
+0x1edf394c8:  e0 03 13 aa   mov	x0, x19
+0x1edf394cc:  e5 c0 00 94   bl	j__objc_msgSend(x0, "triggerKVOForKeyPaths:ofObject:")
+0x1edf394d0:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1edf394d4:  ; loc_1edf394d4
+0x1edf394d4:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0x1edf394d8:  f4 4f 42 a9   ldp	x20, x19, [sp, #0x20]
+0x1edf394dc:  f6 57 41 a9   ldp	x22, x21, [sp, #0x10]
+0x1edf394e0:  ff 03 01 91   add	sp, sp, #0x40
+0x1edf394e4:  d2 78 3d 15   b	_objc_release_x0_stub
+

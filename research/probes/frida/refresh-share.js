@@ -1,0 +1,1 @@
+ObjC.schedule(ObjC.mainQueue,()=>{const app=ObjC.classes.UIApplication.sharedApplication();const scene=app.connectedScenes().allObjects().objectAtIndex_(0);const vc=scene.windows().objectAtIndex_(0).rootViewController();if(vc.presentedViewController())vc.dismissViewControllerAnimated_completion_(false,NULL);send('dismissed');});

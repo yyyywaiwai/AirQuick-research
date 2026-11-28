@@ -1,0 +1,1 @@
+for(const n of ['SDShareSheetAirDropController','SDShareSheetAirDropTransferUpdate'])for(const m of ObjC.classes[n].$ownMethods){const p=ObjC.classes[n][m].implementation;send({n,m,p:p.toString(),strip:p.strip().toString(),symbol:DebugSymbol.fromAddress(p.strip()).toString()});}

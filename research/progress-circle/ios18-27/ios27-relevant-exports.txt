@@ -1,0 +1,13 @@
+297:0x27190b0b8:  (__AUTH,__objc_data) private	__DATA__TtC17DeviceDiscoveryUI18DiscoveryViewModel	
+356:0x2758e6328:  (__AUTH_CONST,__objc_const) private	__IVARS__TtC17DeviceDiscoveryUI18DiscoveryViewModel	
+393:0x2758e62e0:  (__AUTH_CONST,__objc_const) private	__METACLASS_DATA__TtC17DeviceDiscoveryUI18DiscoveryViewModel	
+1698:0x249256464:  (__TEXT,__swift5_typeref) non-external (was a private external)	_symbolic _____ 7Sharing9SFAirDropO18TransferIdentifierV	
+1722:0x2492731b4:  (__TEXT,__swift5_typeref) non-external (was a private external)	_symbolic _____10transferID_t 7Sharing9SFAirDropO18TransferIdentifierV	
+1788:0x2492563b0:  (__TEXT,__swift5_typeref) non-external (was a private external)	_symbolic _____Sg 7Sharing9SFAirDropO18TransferIdentifierV	
+2269:0x24925ca44:  (__TEXT,__swift5_typeref) non-external (was a private external)	_symbolic _____y_____G s23_ContiguousArrayStorageC 7Sharing9SFAirDropO18TransferIdentifierV	
+2345:0x249273a8a:  (__TEXT,__swift5_typeref) non-external (was a private external)	_symbolic _____y__________G s18_DictionaryStorageC 7Sharing9SFAirDropO18TransferIdentifierV 17DeviceDiscoveryUI03AireI4ViewV08registerF7Updates33_1E333BE9CDEDD9CAE6FF0E7324E8D41CLLyyYaKF8ItemInfoL_V	
+2346:0x249273a9c:  (__TEXT,__swift5_typeref) non-external (was a private external)	_symbolic _____y__________G s18_DictionaryStorageC 7Sharing9SFAirDropO18TransferIdentifierV 7SwiftUI5ImageV	
+2782:0x249271c56:  (__TEXT,__swift5_typeref) non-external (was a private external)	_symbolic y___________tc 10Foundation4UUIDV 7Sharing9SFAirDropO18TransferIdentifierV	
+3154:0x27190d858:  (common)  (alignment 2^10)private	_TtC17DeviceDiscoveryUI18DiscoveryViewModel	
+3810:0x2491baeac:  regular	_$s17DeviceDiscoveryUI17_DDNodeDecorationV_7preview10transferIDA2C4KindO_05SwiftC05ImageV7Sharing9SFAirDropO18TransferIdentifierVtcfC
+3972:0x2491bc374:  regular	_$s17DeviceDiscoveryUI36_DDNodeAskRequestDecorationViewModelV10transferID6prompt12payloadItems0M8URLItems13acceptActions13declineActionAC7Sharing9SFAirDropO18TransferIdentifierV_SSShyAJ0uV7ReceiveO0eF0V8ItemInfoVGShy10Foundation3URLVGSayAL06AcceptS0Oy_AP0Z11DestinationOGGAL07DeclineS0VtcfC

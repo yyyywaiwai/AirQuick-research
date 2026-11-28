@@ -1,0 +1,1093 @@
+Symtab
+------
+0x24910da38:  (__TEXT,__text) private	-[DDDevicePickerSceneViewController initWithBrowseDescriptor:parameters:]	
+0x24910db40:  (__TEXT,__text) private	___54-[DDDevicePickerSceneViewController setupSceneHosting]_block_invoke	
+0x24910db48:  (__TEXT,__text) non-external (was a private external)	-[DDDevicePickerSceneViewController _publicKeyFromParameters:]	
+0x24910dc8c:  (__TEXT,__text) private	___Block_byref_object_copy_	
+0x24910dc9c:  (__TEXT,__text) private	___Block_byref_object_dispose_	
+0x24910dca4:  (__TEXT,__text) private	___62-[DDDevicePickerSceneViewController _publicKeyFromParameters:]_block_invoke	
+0x24910dd24:  (__TEXT,__text) private	-[DDDevicePickerSceneViewController clientIsReady]	
+0x24910dd28:  (__TEXT,__text) private	-[DDDevicePickerSceneViewController _remoteSheet]	
+0x24910dd3c:  (__TEXT,__text) private	-[DDDevicePickerSceneViewController _deviceDiscoveryDismiss]	
+0x24910de0c:  (__TEXT,__text) private	___60-[DDDevicePickerSceneViewController _deviceDiscoveryDismiss]_block_invoke	
+0x24910de1c:  (__TEXT,__text) private	-[DDDevicePickerSceneViewController _devicePickerDidCreateApplicationServiceEndpoint:]	
+0x24910df1c:  (__TEXT,__text) private	___86-[DDDevicePickerSceneViewController _devicePickerDidCreateApplicationServiceEndpoint:]_block_invoke	
+0x24910dfd4:  (__TEXT,__text) private	-[DDDevicePickerSceneViewController _devicePickerDidCreateBonjourEndpoint:]	
+0x24910e0d4:  (__TEXT,__text) private	-[DDDevicePickerSceneViewController _devicePickerDidCreateBrowserResultData:]	
+0x24910e1e8:  (__TEXT,__text) private	___77-[DDDevicePickerSceneViewController _devicePickerDidCreateBrowserResultData:]_block_invoke	
+0x24910e230:  (__TEXT,__text) private	-[DDDevicePickerSceneViewController devicePickerCompletionHandler]	
+0x24910e244:  (__TEXT,__text) private	-[DDDevicePickerSceneViewController setDevicePickerCompletionHandler:]	
+0x24910e250:  (__TEXT,__text) private	-[DDDevicePickerSceneViewController devicePickerDataCompletionHandler]	
+0x24910e264:  (__TEXT,__text) private	-[DDDevicePickerSceneViewController setDevicePickerDataCompletionHandler:]	
+0x24910e270:  (__TEXT,__text) private	-[DDDevicePickerSceneViewController devicePickerCanceledHandler]	
+0x24910e284:  (__TEXT,__text) private	-[DDDevicePickerSceneViewController setDevicePickerCanceledHandler:]	
+0x24910e290:  (__TEXT,__text) private	-[DDDevicePickerSceneViewController browseDescriptor]	
+0x24910e2a4:  (__TEXT,__text) private	-[DDDevicePickerSceneViewController parameters]	
+0x24910e2b8:  (__TEXT,__text) private	-[DDDevicePickerSceneViewController .cxx_destruct]	
+0x24910e35c:  (__TEXT,__text) private	_OUTLINED_FUNCTION_0	
+0x24910e35c:  (__TEXT,__text) private	_OUTLINED_FUNCTION_0	
+0x24910e368:  (__TEXT,__text) private	_OUTLINED_FUNCTION_1	
+0x24910e380:  (__TEXT,__text) private	_OUTLINED_FUNCTION_2	
+0x24910e394:  (__TEXT,__text) private	_OUTLINED_FUNCTION_3	
+0x24910e3a0:  (__TEXT,__text) private	_OUTLINED_FUNCTION_4	
+0x24910e3c0:  (__TEXT,__text) private	_OUTLINED_FUNCTION_5	
+0x24910e3e0:  (__TEXT,__text) private	+[DDDevicePickerViewController isSupportedForBrowseDescriptor:parameters:]	
+0x24910e418:  (__TEXT,__text) private	___74+[DDDevicePickerViewController isSupportedForBrowseDescriptor:parameters:]_block_invoke	
+0x24910e478:  (__TEXT,__text) private	-[DDDevicePickerViewController initWithBrowseDescriptor:parameters:]	
+0x24910e568:  (__TEXT,__text) private	-[DDDevicePickerViewController viewDidLoad]	
+0x24910e848:  (__TEXT,__text) private	-[DDDevicePickerViewController setDevicePickerCompletionHandler:]	
+0x24910e85c:  (__TEXT,__text) private	-[DDDevicePickerViewController setDevicePickerDataCompletionHandler:]	
+0x24910e870:  (__TEXT,__text) private	-[DDDevicePickerViewController childViewController]	
+0x24910e884:  (__TEXT,__text) private	-[DDDevicePickerViewController setChildViewController:]	
+0x24910e898:  (__TEXT,__text) private	-[DDDevicePickerViewController devicePickerCompletionHandler]	
+0x24910e8ac:  (__TEXT,__text) private	-[DDDevicePickerViewController devicePickerDataCompletionHandler]	
+0x24910e8c0:  (__TEXT,__text) private	-[DDDevicePickerViewController devicePickerCanceledHandler]	
+0x24910e8d4:  (__TEXT,__text) private	-[DDDevicePickerViewController setDevicePickerCanceledHandler:]	
+0x24910e8e0:  (__TEXT,__text) private	-[DDDevicePickerViewController .cxx_destruct]	
+0x24910e95c:  (__TEXT,__text) non-external (was a private external)	+[DDDevicePickerViewControllerTV isSupportedForBrowseDescriptor:parameters:]	
+0x24910e994:  (__TEXT,__text) private	___76+[DDDevicePickerViewControllerTV isSupportedForBrowseDescriptor:parameters:]_block_invoke	
+0x24910e9f4:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV initWithBrowseDescriptor:parameters:]	
+0x24910eb48:  (__TEXT,__text) private	___70-[DDDevicePickerViewControllerTV initWithBrowseDescriptor:parameters:]_block_invoke	
+0x24910eb90:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV dealloc]	
+0x24910ec38:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV viewWillAppear:]	
+0x24910ecec:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV viewWillDisappear:]	
+0x24910ed60:  (__TEXT,__text) private	___45-[DDDevicePickerViewControllerTV _setupScene]_block_invoke	
+0x24910ee18:  (__TEXT,__text) private	___45-[DDDevicePickerViewControllerTV _setupScene]_block_invoke_2	
+0x24910eeac:  (__TEXT,__text) private	___45-[DDDevicePickerViewControllerTV _setupScene]_block_invoke_3	
+0x24910efc0:  (__TEXT,__text) private	___45-[DDDevicePickerViewControllerTV _setupScene]_block_invoke_4	
+0x24910efcc:  (__TEXT,__text) private	___45-[DDDevicePickerViewControllerTV _setupScene]_block_invoke_5	
+0x24910f030:  (__TEXT,__text) private	___45-[DDDevicePickerViewControllerTV _setupScene]_block_invoke_6	
+0x24910f034:  (__TEXT,__text) private	___45-[DDDevicePickerViewControllerTV _setupScene]_block_invoke_7	
+0x24910f27c:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV sceneDidDeactivate:withError:]	
+0x24910f344:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV scene:didReceiveActions:]	
+0x24910f570:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV scene:didUpdateClientSettingsWithDiff:oldClientSettings:transitionContext:]	
+0x24910f6c8:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV devicePickerCompletionHandler]	
+0x24910f6dc:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV setDevicePickerCompletionHandler:]	
+0x24910f6e8:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV devicePickerCanceledHandler]	
+0x24910f6fc:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV setDevicePickerCanceledHandler:]	
+0x24910f708:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV sceneWorkspace]	
+0x24910f71c:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV scene]	
+0x24910f730:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV scenePresenter]	
+0x24910f744:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV sceneView]	
+0x24910f758:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV focusDeferralAssertion]	
+0x24910f76c:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV setFocusDeferralAssertion:]	
+0x24910f780:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV browseDescriptor]	
+0x24910f794:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV wasInvalidated]	
+0x24910f7a8:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV setWasInvalidated:]	
+0x24910f7bc:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV finishedVendingEndpoint]	
+0x24910f7d0:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV setFinishedVendingEndpoint:]	
+0x24910f7e4:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV .cxx_destruct]	
+0x24910f8b0:  (__TEXT,__text) private	_OUTLINED_FUNCTION_0	
+0x24910f8c0:  (__TEXT,__text) private	_OUTLINED_FUNCTION_1	
+0x24910f8cc:  (__TEXT,__text) private	_OUTLINED_FUNCTION_3	
+0x24910f8d8:  (__TEXT,__text) private	-[_DDDevicePickerSceneSpecification clientSettingsClass]	
+0x24910f8e4:  (__TEXT,__text) private	-[_DDDevicePickerSceneSpecification settingsClass]	
+0x24910f8f0:  (__TEXT,__text) private	-[_DDDevicePickerSceneSpecification uiSceneSessionRole]	
+0x24910f900:  (__TEXT,__text) private	-[_DDDevicePickerUISceneSpecification uiSceneSessionRole]	
+0x24910f910:  (__TEXT,__text) private	-[_DDDevicePickerUISceneSpecification userActivity]	
+0x24910f950:  (__TEXT,__text) private	-[_DDPeoplePickerSceneSpecification clientSettingsClass]	
+0x24910f95c:  (__TEXT,__text) private	-[_DDPeoplePickerSceneSpecification settingsClass]	
+0x24910f968:  (__TEXT,__text) private	-[_DDPeoplePickerSceneSpecification uiSceneSessionRole]	
+0x24910f978:  (__TEXT,__text) private	-[_DDDevicePickerClientContext initWithSessionIdentifier:]	
+0x24910f9e8:  (__TEXT,__text) private	+[_DDDevicePickerClientContext supportsBSXPCSecureCoding]	
+0x24910f9f0:  (__TEXT,__text) private	-[_DDDevicePickerClientContext encodeWithBSXPCCoder:]	
+0x24910fa5c:  (__TEXT,__text) private	-[_DDDevicePickerClientContext initWithBSXPCCoder:]	
+0x24910fad4:  (__TEXT,__text) private	-[_DDDevicePickerClientContext sessionIdentifier]	
+0x24910fadc:  (__TEXT,__text) private	-[_DDDevicePickerClientContext .cxx_destruct]	
+0x24910fae8:  (__TEXT,__text) private	-[_DDUIAccountManager init]	
+0x24910fb70:  (__TEXT,__text) private	-[_DDUIAccountManager altDsidForiCloudAccount:completion:]	
+0x24910fd6c:  (__TEXT,__text) private	___58-[_DDUIAccountManager altDsidForiCloudAccount:completion:]_block_invoke	
+0x24910fde4:  (__TEXT,__text) private	-[_DDUIAccountManager nameComponentsForiCloudAccount:completion:]	
+0x24910ffd8:  (__TEXT,__text) private	___65-[_DDUIAccountManager nameComponentsForiCloudAccount:completion:]_block_invoke	
+0x249110050:  (__TEXT,__text) private	-[_DDUIAccountManager _updateMemberDataForiCloudAccount:completion:]	
+0x249110220:  (__TEXT,__text) private	___68-[_DDUIAccountManager _updateMemberDataForiCloudAccount:completion:]_block_invoke	
+0x249110348:  (__TEXT,__text) private	-[_DDUIAccountManager _findMemberForiCloudAccount:completionHandler:]	
+0x249110420:  (__TEXT,__text) private	___69-[_DDUIAccountManager _findMemberForiCloudAccount:completionHandler:]_block_invoke	
+0x2491105f0:  (__TEXT,__text) private	-[_DDUIAccountManager enabled]	
+0x2491105f8:  (__TEXT,__text) private	-[_DDUIAccountManager setEnabled:]	
+0x249110600:  (__TEXT,__text) private	-[_DDUIAccountManager iCloudToAltDSIDDictionary]	
+0x249110608:  (__TEXT,__text) private	-[_DDUIAccountManager setICloudToAltDSIDDictionary:]	
+0x249110614:  (__TEXT,__text) private	-[_DDUIAccountManager iCloudToNameComponentsDictionary]	
+0x24911061c:  (__TEXT,__text) private	-[_DDUIAccountManager setICloudToNameComponentsDictionary:]	
+0x249110628:  (__TEXT,__text) private	-[_DDUIAccountManager .cxx_destruct]	
+0x24911066c:  (__TEXT,__text) private	-[_DDUIArtificialPerson initGuestPairPerson]	
+0x2491106d8:  (__TEXT,__text) private	-[_DDUIArtificialPerson initSessionPairedPersonWithDevice:]	
+0x2491107c8:  (__TEXT,__text) private	-[_DDUIArtificialPerson description]	
+0x249110824:  (__TEXT,__text) private	-[_DDUIArtificialPerson rapportPerson]	
+0x24911082c:  (__TEXT,__text) private	-[_DDUIArtificialPerson name]	
+0x249110834:  (__TEXT,__text) private	-[_DDUIArtificialPerson setName:]	
+0x24911083c:  (__TEXT,__text) private	-[_DDUIArtificialPerson deviceModel]	
+0x249110844:  (__TEXT,__text) private	-[_DDUIArtificialPerson setDeviceModel:]	
+0x24911084c:  (__TEXT,__text) private	-[_DDUIArtificialPerson identifier]	
+0x249110854:  (__TEXT,__text) private	-[_DDUIArtificialPerson setIdentifier:]	
+0x24911085c:  (__TEXT,__text) private	-[_DDUIArtificialPerson accountAltDSID]	
+0x249110864:  (__TEXT,__text) private	-[_DDUIArtificialPerson setAccountAltDSID:]	
+0x24911086c:  (__TEXT,__text) private	-[_DDUIArtificialPerson accountIdentifier]	
+0x249110874:  (__TEXT,__text) private	-[_DDUIArtificialPerson setAccountIdentifier:]	
+0x24911087c:  (__TEXT,__text) private	-[_DDUIArtificialPerson .cxx_destruct]	
+0x2491108f0:  (__TEXT,__text) private	-[_DDUIEmptyDeviceGroup initWithName:]	
+0x249110960:  (__TEXT,__text) private	-[_DDUIEmptyDeviceGroup identifier]	
+0x24911096c:  (__TEXT,__text) private	-[_DDUIEmptyDeviceGroup accountIdentifier]	
+0x249110974:  (__TEXT,__text) private	-[_DDUIEmptyDeviceGroup accountAltDSID]	
+0x24911097c:  (__TEXT,__text) private	-[_DDUIEmptyDeviceGroup preferredDeviceType]	
+0x249110984:  (__TEXT,__text) private	-[_DDUIEmptyDeviceGroup name]	
+0x24911098c:  (__TEXT,__text) private	-[_DDUIEmptyDeviceGroup .cxx_destruct]	
+0x249110998:  (__TEXT,__text) private	-[DDDevicePickerSceneClientSettings mutableCopyWithZone:]	
+0x2491109d8:  (__TEXT,__text) private	-[DDDevicePickerSceneClientSettings endpointUUID]	
+0x249110a2c:  (__TEXT,__text) private	-[DDDevicePickerSceneClientSettings agentUUID]	
+0x249110a80:  (__TEXT,__text) private	-[DDDevicePickerMutableSceneClientSettings copyWithZone:]	
+0x249110ac0:  (__TEXT,__text) private	-[DDDevicePickerMutableSceneClientSettings endpointUUID]	
+0x249110b14:  (__TEXT,__text) private	-[DDDevicePickerMutableSceneClientSettings setEndpointUUID:]	
+0x249110b7c:  (__TEXT,__text) private	-[DDDevicePickerMutableSceneClientSettings agentUUID]	
+0x249110bd0:  (__TEXT,__text) private	-[DDDevicePickerMutableSceneClientSettings setAgentUUID:]	
+0x249110c38:  (__TEXT,__text) private	-[DDDevicePickerSceneSettings mutableCopyWithZone:]	
+0x249110c78:  (__TEXT,__text) private	-[DDDevicePickerSceneSettings serviceIdentifier]	
+0x249110ccc:  (__TEXT,__text) private	-[DDDevicePickerMutableSceneSettings copyWithZone:]	
+0x249110d0c:  (__TEXT,__text) private	-[DDDevicePickerMutableSceneSettings serviceIdentifier]	
+0x249110d60:  (__TEXT,__text) private	-[DDDevicePickerMutableSceneSettings setServiceIdentifier:]	
+0x249110dc8:  (__TEXT,__text) private	-[DDPeoplePickerSceneClientSettings mutableCopyWithZone:]	
+0x249110e08:  (__TEXT,__text) private	-[DDPeoplePickerSceneClientSettings connectedDeviceUUID]	
+0x249110e5c:  (__TEXT,__text) private	-[DDPeoplePickerMutableSceneClientSettings copyWithZone:]	
+0x249110e9c:  (__TEXT,__text) private	-[DDPeoplePickerMutableSceneClientSettings setConnectedDeviceUUID:]	
+0x249110f04:  (__TEXT,__text) private	-[DDPeoplePickerMutableSceneClientSettings connectedDeviceUUID]	
+0x249110f18:  (__TEXT,__text) private	-[DDPeoplePickerMutableSceneClientSettings .cxx_destruct]	
+0x249110f2c:  (__TEXT,__text) private	-[DDPeoplePickerSceneSettings mutableCopyWithZone:]	
+0x249110f6c:  (__TEXT,__text) private	-[DDPeoplePickerSceneSettings isDedicatedDevicePicker]	
+0x249110fc4:  (__TEXT,__text) private	-[DDPeoplePickerSceneSettings isMicOnlyDevicePicker]	
+0x24911101c:  (__TEXT,__text) private	-[DDPeoplePickerMutableSceneSettings copyWithZone:]	
+0x24911105c:  (__TEXT,__text) private	-[DDPeoplePickerMutableSceneSettings setDedicatedDevicePicker:]	
+0x2491110d4:  (__TEXT,__text) private	-[DDPeoplePickerMutableSceneSettings setMicOnlyDevicePicker:]	
+0x24911114c:  (__TEXT,__text) private	-[DDPeoplePickerMutableSceneSettings isDedicatedDevicePicker]	
+0x249111160:  (__TEXT,__text) private	-[DDPeoplePickerMutableSceneSettings isMicOnlyDevicePicker]	
+0x249111174:  (__TEXT,__text) private	+[DDDeviceDiscoveryDismissAction action]	
+0x2491111d4:  (__TEXT,__text) private	-[DDDeviceDiscoveryDismissAction performActionForSceneController:]	
+0x24911122c:  (__TEXT,__text) private	+[DDDevicePickerClientAction actionForDevicePickerCreatedEndpoint:]	
+0x2491112d4:  (__TEXT,__text) private	+[DDDevicePickerClientAction actionForDevicePickerCreatedBonjourEndpoint:]	
+0x24911137c:  (__TEXT,__text) private	+[DDDevicePickerClientAction actionForDevicePickerCreatedBrowserResultData:]	
+0x249111414:  (__TEXT,__text) private	-[DDDevicePickerClientAction performActionForSceneController:]	
+0x24911159c:  (__TEXT,__text) private	+[DDDevicePickerDebugErrorAction actionWithDebugError:]	
+0x249111634:  (__TEXT,__text) private	-[DDDevicePickerDebugErrorAction debugErrorActionContext]	
+0x249111688:  (__TEXT,__text) private	+[DDDevicePickerDismissSceneAction actionWithResult:]	
+0x249111720:  (__TEXT,__text) private	-[DDDevicePickerDismissSceneAction dismissSceneActionContext]	
+0x249111d48:  (__TEXT,__text) non-external (was a private external)	___swift_memcpy16_8	
+0x249111d54:  (__TEXT,__text) non-external (was a private external)	___swift_noop_void_return	
+0x249111d6c:  (__TEXT,__text) non-external (was a private external)	___swift_memcpy32_8	
+0x249112234:  (__TEXT,__text) non-external (was a private external)	___swift_project_value_buffer	
+0x24911226c:  (__TEXT,__text) non-external (was a private external)	___swift_allocate_value_buffer	
+0x249112af8:  (__TEXT,__text) non-external (was a private external)	___swift_instantiateConcreteTypeFromMangledNameV2	
+0x249113470:  (__TEXT,__text) non-external (was a private external)	___swift_instantiateConcreteTypeFromMangledNameAbstractV2	
+0x2491135f4:  (__TEXT,__text) non-external (was a private external)	___swift_memcpy0_1	
+0x2491136cc:  (__TEXT,__text) private	_CGSizeMake	
+0x249113b6c:  (__TEXT,__text) private	___swift_destroy_boxed_opaque_existential_0	
+0x249113b6c:  (__TEXT,__text) private	___swift_destroy_boxed_opaque_existential_0	
+0x249113b6c:  (__TEXT,__text) non-external (was a private external)	___swift_destroy_boxed_opaque_existential_0	
+0x249113b6c:  (__TEXT,__text) private	___swift_destroy_boxed_opaque_existential_0	
+0x249113b6c:  (__TEXT,__text) private	___swift_destroy_boxed_opaque_existential_0	
+0x249113b6c:  (__TEXT,__text) private	___swift_destroy_boxed_opaque_existential_0	
+0x249113b6c:  (__TEXT,__text) non-external (was a private external)	___swift_destroy_boxed_opaque_existential_0	
+0x249116d6c:  (__TEXT,__text) non-external (was a private external)	___swift_project_boxed_opaque_existential_1	
+0x249116d6c:  (__TEXT,__text) non-external (was a private external)	___swift_project_boxed_opaque_existential_1	
+0x2491181b4:  (__TEXT,__text) private	__swift_stdlib_malloc_size	
+0x2491189f8:  (__TEXT,__text) non-external (was a private external)	___swift_memcpy8_8	
+0x249118ac0:  (__TEXT,__text) non-external (was a private external)	___swift_memcpy24_8	
+0x2491196f4:  (__TEXT,__text) private	___swift_closure_destructor	
+0x24911bc88:  (__TEXT,__text) private	___swift_closure_destructor	
+0x24911bcdc:  (__TEXT,__text) private	___swift_closure_destructor.47	
+0x24911bd1c:  (__TEXT,__text) private	_block_copy_helper	
+0x24911bd2c:  (__TEXT,__text) private	_block_destroy_helper	
+0x2491244a8:  (__TEXT,__text) private	___swift_closure_destructor	
+0x2491249d8:  (__TEXT,__text) non-external (was a private external)	_get_enum_tag_for_layout_string 17DeviceDiscoveryUI24BoopSessionViewInitErrorO	
+0x2491249e4:  (__TEXT,__text) non-external (was a private external)	___swift_memcpy17_8	
+0x249124ab4:  (__TEXT,__text) non-external (was a private external)	_get_enum_tag_for_layout_string 10Foundation4DataV15_RepresentationO	
+0x249124ad0:  (__TEXT,__text) non-external (was a private external)	_get_enum_tag_for_layout_string 17DeviceDiscoveryUI16BoopSessionStateO	
+0x249124aec:  (__TEXT,__text) non-external (was a private external)	___swift_memcpy49_8	
+0x249124d54:  (__TEXT,__text) private	___swift_closure_destructor.38	
+0x249124f6c:  (__TEXT,__text) private	___swift_closure_destructor.38Tm	
+0x249125110:  (__TEXT,__text) private	___swift_closure_destructor.50	
+0x2491251e4:  (__TEXT,__text) private	___swift_closure_destructor.65	
+0x2491255b0:  (__TEXT,__text) private	___swift_closure_destructor.50Tm	
+0x249125828:  (__TEXT,__text) private	___swift_closure_destructor.74	
+0x249125fc0:  (__TEXT,__text) private	___swift_closure_destructor.105	
+0x249125fc4:  (__TEXT,__text) private	___swift_closure_destructor.29Tm	
+0x2491263e0:  (__TEXT,__text) non-external (was a private external)	_get_enum_tag_for_layout_string s5Error_pIegHzo_Sg	
+0x2491263e4:  (__TEXT,__text) non-external (was a private external)	_get_enum_tag_for_layout_string 10Foundation4DataVs5Error_pIegHgzo_Sg	
+0x249126404:  (__TEXT,__text) private	___swift_closure_destructor.41	
+0x24912640c:  (__TEXT,__text) private	___swift_closure_destructor.44	
+0x249126410:  (__TEXT,__text) private	___swift_closure_destructor.47	
+0x249126414:  (__TEXT,__text) private	___swift_closure_destructor.53	
+0x249126418:  (__TEXT,__text) private	___swift_closure_destructor.62	
+0x24912641c:  (__TEXT,__text) private	___swift_closure_destructor.71	
+0x249126420:  (__TEXT,__text) private	___swift_closure_destructor.29	
+0x249126f7c:  (__TEXT,__text) non-external (was a private external)	___swift_memcpy48_8	
+0x249127414:  (__TEXT,__text) private	___swift__destructor	
+0x24912744c:  (__TEXT,__text) private	___swift_closure_destructor	
+0x24912a35c:  (__TEXT,__text) non-external (was a private external)	___swift_memcpy1_1	
+0x24912a4c8:  (__TEXT,__text) non-external (was a private external)	_get_enum_tag_for_layout_string 17DeviceDiscoveryUI25NameDropSessionControllerC5State33_A7A3F10AD2D820400D6E87A9188FAB27LLO	
+0x2491372c0:  (__TEXT,__text) private	___swift__destructor	
+0x2491377ec:  (__TEXT,__text) private	___swift_closure_destructor	
+0x2491378d8:  (__TEXT,__text) private	___swift_closure_destructor.32	
+0x249137a40:  (__TEXT,__text) private	___swift_closure_destructor.36	
+0x249137bec:  (__TEXT,__text) private	___swift__destructor.42	
+0x249137c2c:  (__TEXT,__text) private	_block_copy_helper	
+0x249137c3c:  (__TEXT,__text) private	_block_destroy_helper	
+0x24913a654:  (__TEXT,__text) private	___swift_closure_destructor.47	
+0x24913a820:  (__TEXT,__text) private	___swift_closure_destructor.53	
+0x24913aae0:  (__TEXT,__text) private	___swift_closure_destructor.64	
+0x24913abe8:  (__TEXT,__text) private	___swift_closure_destructor.68	
+0x24913c188:  (__TEXT,__text) private	_block_copy_helper.73	
+0x24913c198:  (__TEXT,__text) private	_block_destroy_helper.74	
+0x24913c1a0:  (__TEXT,__text) private	___swift_closure_destructor.82	
+0x24913c40c:  (__TEXT,__text) private	___swift_closure_destructorTm	
+0x24913c524:  (__TEXT,__text) private	_block_copy_helper.98	
+0x24913c528:  (__TEXT,__text) private	_block_destroy_helper.99	
+0x24913c52c:  (__TEXT,__text) private	___swift_closure_destructor.59	
+0x24913c530:  (__TEXT,__text) private	___swift_closure_destructor.77	
+0x24913c534:  (__TEXT,__text) private	___swift_closure_destructor.94	
+0x249147dec:  (__TEXT,__text) private	___swift_closure_destructor	
+0x24914814c:  (__TEXT,__text) private	___swift_closure_destructor.12Tm	
+0x249148388:  (__TEXT,__text) private	___swift_closure_destructor.24	
+0x2491488bc:  (__TEXT,__text) private	___swift_closure_destructor.29	
+0x249149b04:  (__TEXT,__text) non-external (was a private external)	_get_enum_tag_for_layout_string 7SwiftUI4TextV7StorageO	
+0x249149b10:  (__TEXT,__text) non-external (was a private external)	_get_enum_tag_for_layout_string 7SwiftUI4TextVSg	
+0x249149b28:  (__TEXT,__text) non-external (was a private external)	_get_enum_tag_for_layout_string 17DeviceDiscoveryUI17NameDropViewModelV11HeaderStateO	
+0x249149b4c:  (__TEXT,__text) non-external (was a private external)	___swift_memcpy64_8	
+0x249149c9c:  (__TEXT,__text) private	___swift_closure_destructor.49	
+0x24914a7fc:  (__TEXT,__text) private	___swift_closure_destructor.101	
+0x24914aa28:  (__TEXT,__text) private	___swift_closure_destructor.113	
+0x24914b2b8:  (__TEXT,__text) private	___swift_closure_destructor.152	
+0x24914b2bc:  (__TEXT,__text) private	___swift_closure_destructor.93Tm	
+0x24914b2bc:  (__TEXT,__text) private	___swift_closure_destructor.93Tm	
+0x24914b2bc:  (__TEXT,__text) private	___swift_closure_destructor.93Tm	
+0x24914b3b0:  (__TEXT,__text) private	___swift_closure_destructor.157	
+0x24914b3e8:  (__TEXT,__text) private	___swift_closure_destructor.101Tm	
+0x24914c4c8:  (__TEXT,__text) private	___swift_closure_destructor.97	
+0x24914c4dc:  (__TEXT,__text) private	___swift_closure_destructor.15	
+0x24914c4e0:  (__TEXT,__text) private	___swift_closure_destructor.18	
+0x24914c4e4:  (__TEXT,__text) private	___swift_closure_destructor.21	
+0x24914c4e8:  (__TEXT,__text) private	___swift_closure_destructor.87	
+0x24914c4ec:  (__TEXT,__text) private	___swift_closure_destructor.90	
+0x24914c4f0:  (__TEXT,__text) private	___swift_closure_destructor.12	
+0x24914c4f4:  (__TEXT,__text) private	___swift_closure_destructor.116	
+0x24914c4f8:  (__TEXT,__text) private	___swift_closure_destructor.119	
+0x24914c4fc:  (__TEXT,__text) private	___swift_closure_destructor.122	
+0x24914c504:  (__TEXT,__text) private	___swift_closure_destructor.125	
+0x24914c508:  (__TEXT,__text) private	___swift_closure_destructor.138	
+0x24914c50c:  (__TEXT,__text) private	___swift_closure_destructor.93	
+0x24914c510:  (__TEXT,__text) private	___swift_closure_destructor.162	
+0x24914c5c8:  (__TEXT,__text) non-external (was a private external)	_get_enum_tag_for_layout_string 17DeviceDiscoveryUI17NameDropViewModelV11HeaderStateOSg	
+0x24914c5f4:  (__TEXT,__text) non-external (was a private external)	_get_enum_tag_for_layout_string SaySSG7symbols_SS4textSS13secondaryLinetSg	
+0x24914c60c:  (__TEXT,__text) non-external (was a private external)	_get_enum_tag_for_layout_string 17DeviceDiscoveryUI17NameDropViewModelV20ContactProviderStateOSg	
+0x24914c630:  (__TEXT,__text) non-external (was a private external)	___swift_memcpy168_8	
+0x24914cbb0:  (__TEXT,__text) non-external (was a private external)	___swift_memcpy40_8	
+0x24914ccd0:  (__TEXT,__text) non-external (was a private external)	_get_enum_tag_for_layout_string 7SwiftUI7BindingVySo7UIImageCSgGSg	
+0x24914e480:  (__TEXT,__text) private	___swift_closure_destructor	
+0x24914e4c0:  (__TEXT,__text) private	___swift_closure_destructor.22	
+0x24914e4d0:  (__TEXT,__text) private	_block_copy_helper	
+0x24914e4e0:  (__TEXT,__text) private	_block_destroy_helper	
+0x24914ea0c:  (__TEXT,__text) private	___swift_closure_destructor.26	
+0x24914ea10:  (__TEXT,__text) private	___swift_closure_destructor.32	
+0x24914ea14:  (__TEXT,__text) private	___swift_closure_destructor.38	
+0x24914ea18:  (__TEXT,__text) private	_block_copy_helper.28	
+0x24914ea1c:  (__TEXT,__text) private	_block_copy_helper.34	
+0x24914ea20:  (__TEXT,__text) private	_block_copy_helper.40	
+0x24914ea24:  (__TEXT,__text) private	_block_destroy_helper.29	
+0x24914ea28:  (__TEXT,__text) private	_block_destroy_helper.35	
+0x24914ea2c:  (__TEXT,__text) private	_block_destroy_helper.41	
+0x249151ea8:  (__TEXT,__text) private	_block_copy_helper	
+0x249151eb8:  (__TEXT,__text) private	_block_destroy_helper	
+0x249157578:  (__TEXT,__text) private	___swift_closure_destructor	
+0x249157638:  (__TEXT,__text) private	___swift_closure_destructor.15	
+0x249161288:  (__TEXT,__text) non-external (was a private external)	_get_enum_tag_for_layout_string 17DeviceDiscoveryUI0B20AppLaunchCoordinatorC17CoordinationErrorO	
+0x2491612a0:  (__TEXT,__text) non-external (was a private external)	_get_enum_tag_for_layout_string 17DeviceDiscoveryUI0B20AppLaunchCoordinatorC17CoordinationStateO	
+0x24916169c:  (__TEXT,__text) private	___swift_closure_destructor	
+0x249161754:  (__TEXT,__text) private	___swift_closure_destructor.19	
+0x24916178c:  (__TEXT,__text) private	___swift_closure_destructor.24	
+0x249161a1c:  (__TEXT,__text) private	___swift_closure_destructor.34	
+0x249161c48:  (__TEXT,__text) private	___swift_closure_destructor.53	
+0x249161dc0:  (__TEXT,__text) private	___swift_closure_destructor.28	
+0x249161dc4:  (__TEXT,__text) private	___swift_closure_destructor.38	
+0x249161dc8:  (__TEXT,__text) private	___swift_closure_destructor.48	
+0x249161dcc:  (__TEXT,__text) private	___swift_closure_destructor.44	
+0x249164e74:  (__TEXT,__text) private	___swift__destructor	
+0x249164eac:  (__TEXT,__text) private	___swift_closure_destructor	
+0x249164fb4:  (__TEXT,__text) private	___swift_closure_destructor.20	
+0x24916b7d0:  (__TEXT,__text) private	___swift__destructor	
+0x24916b810:  (__TEXT,__text) private	___swift_closure_destructor	
+0x24916b8c8:  (__TEXT,__text) private	___swift_closure_destructor.42	
+0x24916b900:  (__TEXT,__text) private	___swift__destructor.46	
+0x24916b9f4:  (__TEXT,__text) private	___swift_closure_destructor.58	
+0x24916cf40:  (__TEXT,__text) private	___swift_closure_destructor.53	
+0x24916cf44:  (__TEXT,__text) private	___swift_closure_destructor.62	
+0x24916cf48:  (__TEXT,__text) private	___swift_closure_destructor.49	
+0x24916cf4c:  (__TEXT,__text) non-external (was a private external)	___swift_memcpy2_1	
+0x249171164:  (__TEXT,__text) private	___swift_closure_destructor	
+0x2491769c0:  (__TEXT,__text) private	___swift_closure_destructor.19	
+0x249176bf8:  (__TEXT,__text) private	___swift_closure_destructor.23	
+0x249176ca8:  (__TEXT,__text) private	_keypath_set.34Tm	
+0x249177154:  (__TEXT,__text) private	___swift_closure_destructor.50	
+0x24917731c:  (__TEXT,__text) private	___swift_closure_destructor.3	
+0x249177320:  (__TEXT,__text) private	___swift_closure_destructor.54	
+0x24917a0c0:  (__TEXT,__text) private	___swift__destructor	
+0x24917a264:  (__TEXT,__text) private	___swift_closure_destructor	
+0x24917a358:  (__TEXT,__text) private	___swift_closure_destructor.16	
+0x24917ae58:  (__TEXT,__text) private	_keypath_set.26Tm	
+0x24917cbf4:  (__TEXT,__text) private	___swift_closure_destructor	
+0x24917cc90:  (__TEXT,__text) private	___swift_closure_destructorTm	
+0x24917cf5c:  (__TEXT,__text) private	___swift_closure_destructor.10	
+0x24917d164:  (__TEXT,__text) private	___swift_closure_destructor.7Tm	
+0x24917d334:  (__TEXT,__text) non-external (was a private external)	___swift_instantiateGenericMetadata	
+0x24917d518:  (__TEXT,__text) private	___swift_closure_destructor.4	
+0x24917d51c:  (__TEXT,__text) private	___swift_closure_destructor.7	
+0x24917d520:  (__TEXT,__text) private	___swift_closure_destructor.13	
+0x24917d524:  (__TEXT,__text) private	___swift_closure_destructor.16	
+0x24917d528:  (__TEXT,__text) private	___swift_closure_destructor.19	
+0x24917d52c:  (__TEXT,__text) private	___swift_closure_destructor.22	
+0x24917ead4:  (__TEXT,__text) private	___swift__destructor	
+0x24917eb0c:  (__TEXT,__text) private	___swift_closure_destructor	
+0x24917eb58:  (__TEXT,__text) private	_block_copy_helper	
+0x24917eb68:  (__TEXT,__text) private	_block_destroy_helper	
+0x249184d3c:  (__TEXT,__text) non-external (was a private external)	_get_enum_tag_for_layout_string 17DeviceDiscoveryUI19_DDContactInfoCacheC07ContactE0V3KeyV0G10IdentifierO	
+0x249186dc0:  (__TEXT,__text) private	___swift__destructor	
+0x249186df8:  (__TEXT,__text) private	___swift_closure_destructor	
+0x249187558:  (__TEXT,__text) private	___swift_closure_destructor.60	
+0x249187784:  (__TEXT,__text) private	___swift_closure_destructor.60Tm	
+0x249187a68:  (__TEXT,__text) private	___swift_closure_destructor.82	
+0x249187a70:  (__TEXT,__text) private	___swift_closure_destructorTm	
+0x249187e98:  (__TEXT,__text) private	___swift_closure_destructor.112	
+0x249188060:  (__TEXT,__text) private	___swift_closure_destructor.116	
+0x249188098:  (__TEXT,__text) private	___swift_closure_destructor.64	
+0x24918809c:  (__TEXT,__text) private	___swift_closure_destructor.86	
+0x2491880a0:  (__TEXT,__text) private	___swift_closure_destructor.99	
+0x2491880a4:  (__TEXT,__text) private	___swift_closure_destructor.37	
+0x2491880ac:  (__TEXT,__text) private	___swift__destructor.42	
+0x2491880b0:  (__TEXT,__text) private	___swift_closure_destructor.45	
+0x2491880b4:  (__TEXT,__text) private	___swift_closure_destructor.71	
+0x2491880b8:  (__TEXT,__text) private	___swift_closure_destructor.95	
+0x24918dc74:  (__TEXT,__text) private	___swift_closure_destructor	
+0x24918dd34:  (__TEXT,__text) private	___swift_closure_destructor.2	
+0x24918e4d0:  (__TEXT,__text) private	___swift_closure_destructor.18	
+0x24918e5f0:  (__TEXT,__text) private	___swift_closure_destructorTm	
+0x24918ecc8:  (__TEXT,__text) private	___swift_closure_destructor.2Tm	
+0x24918ef78:  (__TEXT,__text) private	___swift_closure_destructor.24	
+0x24918ef7c:  (__TEXT,__text) private	___swift_closure_destructor.52	
+0x24918ef80:  (__TEXT,__text) private	___swift_closure_destructor.9	
+0x24918ef84:  (__TEXT,__text) private	___swift_closure_destructor.12	
+0x24918ef88:  (__TEXT,__text) private	___swift_closure_destructor.15	
+0x24918ef90:  (__TEXT,__text) private	___swift_closure_destructor.21	
+0x24918ef98:  (__TEXT,__text) private	___swift_closure_destructor.31	
+0x24918ef9c:  (__TEXT,__text) private	___swift_closure_destructor.48	
+0x249190270:  (__TEXT,__text) private	___swift_closure_destructor	
+0x2491906f4:  (__TEXT,__text) private	___swift_closure_destructorTm	
+0x2491907e0:  (__TEXT,__text) private	___swift_closure_destructor.16	
+0x2491909c0:  (__TEXT,__text) private	___swift_closure_destructor.43	
+0x249190c90:  (__TEXT,__text) private	___swift_closure_destructor.8	
+0x249190c94:  (__TEXT,__text) private	___swift_closure_destructor.3	
+0x249190c98:  (__TEXT,__text) private	___swift_closure_destructor.47	
+0x249190c9c:  (__TEXT,__text) private	___swift_closure_destructor.11	
+0x24919ae70:  (__TEXT,__text) private	___swift_closure_destructor	
+0x24919aed0:  (__TEXT,__text) private	___swift_closure_destructor.22	
+0x24919af34:  (__TEXT,__text) private	_block_copy_helper	
+0x24919af44:  (__TEXT,__text) private	_block_destroy_helper	
+0x24919c33c:  (__TEXT,__text) private	___swift_closure_destructor.104	
+0x24919c448:  (__TEXT,__text) private	___swift_closure_destructor.39Tm	
+0x24919d004:  (__TEXT,__text) non-external (was a private external)	_get_enum_tag_for_layout_string 17DeviceDiscoveryUI19TappableColoredText33_84B88BC285F07FBED29E105A4C9FE900LLV9ComponentO	
+0x24919d010:  (__TEXT,__text) non-external (was a private external)	___swift_memcpy33_8	
+0x24919d31c:  (__TEXT,__text) private	___swift_closure_destructor.25	
+0x24919d320:  (__TEXT,__text) private	___swift_closure_destructor.93	
+0x24919d324:  (__TEXT,__text) private	___swift_closure_destructor.96	
+0x24919d328:  (__TEXT,__text) private	___swift_closure_destructor.100	
+0x24919d32c:  (__TEXT,__text) private	___swift_closure_destructor.122	
+0x24919d340:  (__TEXT,__text) private	___swift_closure_destructor.42	
+0x24919d344:  (__TEXT,__text) private	___swift_closure_destructor.45	
+0x24919d348:  (__TEXT,__text) private	___swift_closure_destructor.54	
+0x24919d34c:  (__TEXT,__text) private	___swift_closure_destructor.74	
+0x24919d350:  (__TEXT,__text) private	___swift_closure_destructor.85	
+0x24919d358:  (__TEXT,__text) private	___swift_closure_destructor.90	
+0x24919d35c:  (__TEXT,__text) private	___swift_closure_destructor.39	
+0x24919d360:  (__TEXT,__text) private	___swift_closure_destructor.107	
+0x24919d364:  (__TEXT,__text) private	___swift_closure_destructor.110	
+0x2491ad7dc:  (__TEXT,__text) private	___swift_closure_destructor	
+0x2491aead4:  (__TEXT,__text) private	___swift_closure_destructor.21	
+0x2491af2b0:  (__TEXT,__text) private	___swift_closure_destructor.69	
+0x2491b1b18:  (__TEXT,__text) private	___swift_closure_destructor.116	
+0x2491b22b4:  (__TEXT,__text) private	___swift_closure_destructorTm	
+0x2491b2898:  (__TEXT,__text) private	___swift_closure_destructor.122	
+0x2491b2934:  (__TEXT,__text) private	___swift_closure_destructor.135	
+0x2491b30b8:  (__TEXT,__text) private	___swift_closure_destructor.141	
+0x2491b36b4:  (__TEXT,__text) private	___swift_closure_destructor.144	
+0x2491b3cb8:  (__TEXT,__text) private	___swift_closure_destructor.144Tm	
+0x2491b42b0:  (__TEXT,__text) private	___swift_closure_destructor.155	
+0x2491b4350:  (__TEXT,__text) private	___swift_closure_destructor.122Tm	
+0x2491b4df0:  (__TEXT,__text) private	___swift_closure_destructor.3	
+0x2491b4df4:  (__TEXT,__text) private	___swift_closure_destructor.6	
+0x2491b4df8:  (__TEXT,__text) private	___swift_closure_destructor.9	
+0x2491b4dfc:  (__TEXT,__text) private	___swift_closure_destructor.13	
+0x2491b4e04:  (__TEXT,__text) private	___swift_closure_destructor.17	
+0x2491b4e0c:  (__TEXT,__text) private	___swift_closure_destructor.78	
+0x2491b4e10:  (__TEXT,__text) private	___swift_closure_destructor.119	
+0x2491b4e14:  (__TEXT,__text) private	___swift_closure_destructor.138	
+0x2491b4e18:  (__TEXT,__text) private	___swift_closure_destructor.147	
+0x2491b4e1c:  (__TEXT,__text) private	___swift_closure_destructor.152	
+0x2491b4e20:  (__TEXT,__text) private	___swift_closure_destructor.158	
+0x2491b74ac:  (__TEXT,__text) private	___swift__destructor	
+0x2491b74e4:  (__TEXT,__text) private	___swift_closure_destructor	
+0x2491b7524:  (__TEXT,__text) private	_block_copy_helper	
+0x2491b7534:  (__TEXT,__text) private	_block_destroy_helper	
+0x2491b9234:  (__TEXT,__text) private	___swift_closure_destructor	
+0x2491bac58:  (__TEXT,__text) private	___swift_closure_destructor	
+0x2491c5434:  (__TEXT,__text) private	___swift_closure_destructor	
+0x2491c7220:  (__TEXT,__text) non-external (was a private external)	_get_enum_tag_for_layout_string 17DeviceDiscoveryUI16_DDNodeViewModelV4KindO	
+0x2491d0330:  (__TEXT,__text) private	___swift_closure_destructor	
+0x2491d0b00:  (__TEXT,__text) private	___swift_closure_destructor.14	
+0x2491d0f30:  (__TEXT,__text) private	___swift_closure_destructor.39	
+0x2491d12c4:  (__TEXT,__text) private	_block_copy_helper	
+0x2491d12d4:  (__TEXT,__text) private	_block_destroy_helper	
+0x2491d1324:  (__TEXT,__text) private	___swift_closure_destructor.3Tm	
+0x2491d1e60:  (__TEXT,__text) private	___swift_closure_destructor.73	
+0x2491d1f00:  (__TEXT,__text) private	___swift_closure_destructor.76	
+0x2491d2174:  (__TEXT,__text) private	___swift_closure_destructor.80	
+0x2491d21ac:  (__TEXT,__text) private	___swift_closure_destructor.73Tm	
+0x2491d2744:  (__TEXT,__text) private	___swift_closure_destructor.90	
+0x2491d2848:  (__TEXT,__text) private	___swift_closure_destructor.96	
+0x2491d2908:  (__TEXT,__text) private	___swift_closure_destructor.96Tm	
+0x2491d2bd0:  (__TEXT,__text) private	_block_copy_helper.92	
+0x2491d2bd4:  (__TEXT,__text) private	_block_destroy_helper.93	
+0x2491d2bdc:  (__TEXT,__text) private	___swift_closure_destructor.6	
+0x2491d2be0:  (__TEXT,__text) private	___swift_closure_destructor.9	
+0x2491d2be4:  (__TEXT,__text) private	___swift_closure_destructor.3	
+0x2491d2be8:  (__TEXT,__text) private	___swift_closure_destructor.24	
+0x2491d2bec:  (__TEXT,__text) private	___swift_closure_destructor.43	
+0x2491d2bf0:  (__TEXT,__text) private	___swift_closure_destructor.47	
+0x2491d2bf4:  (__TEXT,__text) private	___swift_closure_destructor.50	
+0x2491d2bfc:  (__TEXT,__text) private	___swift_closure_destructor.55	
+0x2491d2c00:  (__TEXT,__text) private	___swift_closure_destructor.85	
+0x2491d2c04:  (__TEXT,__text) private	___swift_closure_destructor.99	
+0x2491d5550:  (__TEXT,__text) private	___swift_closure_destructor	
+0x2491d5590:  (__TEXT,__text) private	___swift__destructor	
+0x2491d55c8:  (__TEXT,__text) private	___swift_closure_destructor.24	
+0x2491d5610:  (__TEXT,__text) private	_block_copy_helper	
+0x2491d5620:  (__TEXT,__text) private	_block_destroy_helper	
+0x2491d56d0:  (__TEXT,__text) private	___swift_closure_destructor.27	
+0x2491d5718:  (__TEXT,__text) private	___swift_closure_destructor.31	
+0x2491d593c:  (__TEXT,__text) private	_block_copy_helper.33	
+0x2491d5940:  (__TEXT,__text) private	_block_destroy_helper.34	
+0x2491d6c60:  (__TEXT,__text) private	___swift_closure_destructor	
+0x2491f2864:  (__TEXT,__text) private	___swift_closure_destructor	
+0x2491f2b1c:  (__TEXT,__text) non-external (was a private external)	_get_enum_tag_for_layout_string 10Foundation4DataVSg	
+0x2491f2b44:  (__TEXT,__text) non-external (was a private external)	___swift_memcpy128_8	
+0x2491f2f40:  (__TEXT,__text) private	___swift_closure_destructor.59	
+0x2491f3198:  (__TEXT,__text) private	___swift_closure_destructor.62	
+0x2491f3310:  (__TEXT,__text) private	___swift_closure_destructor.65	
+0x2491f3524:  (__TEXT,__text) private	___swift_closure_destructor.71	
+0x2491f3620:  (__TEXT,__text) private	___swift_closure_destructor.75	
+0x2491f3700:  (__TEXT,__text) private	___swift_closure_destructor.79	
+0x2491f3728:  (__TEXT,__text) private	___swift_closure_destructor.87	
+0x2491f3824:  (__TEXT,__text) private	___swift_closure_destructor.75Tm	
+0x2491f3988:  (__TEXT,__text) private	___swift_closure_destructor.96	
+0x2491f399c:  (__TEXT,__text) private	___swift_closure_destructor.71Tm	
+0x2491f3a90:  (__TEXT,__text) private	___swift_closure_destructor.102	
+0x2491f3d7c:  (__TEXT,__text) private	___swift_closure_destructorTm	
+0x2491f3ed4:  (__TEXT,__text) private	___swift_closure_destructor.115	
+0x2491f461c:  (__TEXT,__text) private	___swift_closure_destructor.128	
+0x2491f4620:  (__TEXT,__text) private	___swift_closure_destructor.5Tm	
+0x2491f46f8:  (__TEXT,__text) private	___swift_closure_destructor.155	
+0x2491f46fc:  (__TEXT,__text) private	___swift_closure_destructor.49Tm	
+0x2491f4804:  (__TEXT,__text) private	___swift_closure_destructor.164	
+0x2491f4908:  (__TEXT,__text) private	___swift_closure_destructor.164Tm	
+0x2491f4c30:  (__TEXT,__text) private	___swift_closure_destructor.26	
+0x2491f4c34:  (__TEXT,__text) private	___swift_closure_destructor.53	
+0x2491f4c38:  (__TEXT,__text) private	___swift_closure_destructor.18	
+0x2491f4c3c:  (__TEXT,__text) private	___swift_closure_destructor.159	
+0x2491f4c50:  (__TEXT,__text) private	___swift_closure_destructor.14	
+0x2491f4c54:  (__TEXT,__text) private	___swift_closure_destructor.22	
+0x2491f4c58:  (__TEXT,__text) private	___swift_closure_destructor.91	
+0x2491f4c5c:  (__TEXT,__text) private	___swift_closure_destructor.111	
+0x2491f4c60:  (__TEXT,__text) private	___swift_closure_destructor.5	
+0x2491f4c64:  (__TEXT,__text) private	___swift_closure_destructor.49	
+0x2491f4c68:  (__TEXT,__text) private	___swift_closure_destructor.168	
+0x2491f6ccc:  (__TEXT,__text) private	___swift__destructor	
+0x2491f6d0c:  (__TEXT,__text) private	_block_copy_helper	
+0x2491f6d1c:  (__TEXT,__text) private	_block_destroy_helper	
+0x2491f6d24:  (__TEXT,__text) non-external (was a private external)	_get_enum_tag_for_layout_string 7SwiftUI11StateObjectV7StorageOy015DeviceDiscoveryB0012AnimatedViewC033_80F91FDBE7F6653CDE609CAC9E4568F9LLC_G	
+0x2491f6d30:  (__TEXT,__text) non-external (was a private external)	___swift_memcpy65_8	
+0x2491f6e60:  (__TEXT,__text) private	___swift_closure_destructor	
+0x2491f6e64:  (__TEXT,__text) private	___swift_closure_destructorTm	
+0x2491f7118:  (__TEXT,__text) private	___swift_closure_destructor.54	
+0x2491f712c:  (__TEXT,__text) private	___swift_closure_destructor.54Tm	
+0x2491f73c8:  (__TEXT,__text) private	___swift_closure_destructor.44	
+0x2491f73cc:  (__TEXT,__text) private	___swift_closure_destructor.57	
+0x2491f73d0:  (__TEXT,__text) private	___swift_closure_destructor.60	
+0x2492003e8:  (__TEXT,__text) non-external (was a private external)	_get_enum_tag_for_layout_string 17DeviceDiscoveryUI13DDPairingInfoVSg	
+0x249200400:  (__TEXT,__text) non-external (was a private external)	_get_enum_tag_for_layout_string 17DeviceDiscoveryUI14DAPairingStateO	
+0x2492006d0:  (__TEXT,__text) private	___swift_closure_destructor	
+0x249200714:  (__TEXT,__text) private	_block_copy_helper	
+0x249200724:  (__TEXT,__text) private	_block_destroy_helper	
+0x249200ca8:  (__TEXT,__text) private	___swift__destructor	
+0x249200ea0:  (__TEXT,__text) private	_block_copy_helper.17	
+0x249200ea4:  (__TEXT,__text) private	_block_copy_helper.20	
+0x249200ea8:  (__TEXT,__text) private	_block_destroy_helper.18	
+0x249200eac:  (__TEXT,__text) private	_block_destroy_helper.21	
+0x249201518:  (__TEXT,__text) private	___swift_closure_destructor	
+0x249201b60:  (__TEXT,__text) private	_block_copy_helper	
+0x249201b70:  (__TEXT,__text) private	_block_destroy_helper	
+0x2492038fc:  (__TEXT,__text) private	___swift_closure_destructor.2	
+0x249203914:  (__TEXT,__text) private	___swift_closure_destructor.5	
+0x24920394c:  (__TEXT,__text) private	_block_copy_helper.7	
+0x249203950:  (__TEXT,__text) private	_block_destroy_helper.8	
+0x249205300:  (__TEXT,__text) private	___swift__destructor	
+0x249206fc0:  (__TEXT,__text) private	___swift_closure_destructor	
+0x24920c0fc:  (__TEXT,__text) private	___swift__destructor	
+0x24920e8a4:  (__TEXT,__text) non-external (was a private external)	__swift_implicitisolationactor_to_executor_cast	
+0x24920e93c:  (__TEXT,__text) private	___swift__destructor	
+0x24920e974:  (__TEXT,__text) private	___swift_closure_destructor	
+0x2492190c8:  (__TEXT,__text) non-external (was a private external)	_get_enum_tag_for_layout_string 17DeviceDiscoveryUI0B5ErrorO	
+0x2492192d0:  (__TEXT,__text) private	___swift_closure_destructor	
+0x249219580:  (__TEXT,__text) private	___swift__destructor	
+0x249219614:  (__TEXT,__text) private	___swift_closure_destructor.40	
+0x24921980c:  (__TEXT,__text) private	___swift_closure_destructor.40Tm	
+0x24921b044:  (__TEXT,__text) private	___swift_closure_destructor.58	
+0x24922bbb8:  (__TEXT,__text) private	___swift_closure_destructor	
+0x249232ad4:  (__TEXT,__text) private	___swift_closure_destructor.53	
+0x249232ecc:  (__TEXT,__text) private	___swift_closure_destructor.69	
+0x249233094:  (__TEXT,__text) private	___swift__destructor	
+0x249233500:  (__TEXT,__text) private	___swift_closure_destructor.137	
+0x249233afc:  (__TEXT,__text) private	___swift_closure_destructor.57	
+0x249233b00:  (__TEXT,__text) private	___swift_closure_destructor.42	
+0x249233b04:  (__TEXT,__text) private	___swift__destructor.125	
+0x249239a64:  (__TEXT,__text) non-external (was a private external)	___swift_memcpy9_8	
+0x24923cb90:  (__TEXT,__text) private	___swift_closure_destructor	
+0x24923cc60:  (__TEXT,__text) private	_block_copy_helper	
+0x24923cc70:  (__TEXT,__text) private	_block_destroy_helper	
+0x24923cce4:  (__TEXT,__text) private	___swift_closure_destructor.4	
+0x24923ccec:  (__TEXT,__text) private	_block_copy_helper.18	
+0x24923ccf0:  (__TEXT,__text) private	_block_copy_helper.21	
+0x24923ccf4:  (__TEXT,__text) private	_block_copy_helper.24	
+0x24923ccf8:  (__TEXT,__text) private	_block_destroy_helper.19	
+0x24923ccfc:  (__TEXT,__text) private	_block_destroy_helper.22	
+0x24923cd00:  (__TEXT,__text) private	_block_destroy_helper.25	
+0x24923cd48:  (__TEXT,__text) private	_compatibilityInitializeAvailabilityCheck	
+0x24923cd50:  (__TEXT,__text) non-external (was a private external)	___isPlatformVersionAtLeast	
+0x24923ceb4:  (__TEXT,__text) private	_initializeAvailabilityCheck	
+0x24923cebc:  (__TEXT,__text) private	__initializeAvailabilityCheck	
+0x24923d1dc:  (__TEXT,__text) non-external (was a private external)	-[DDDevicePickerSceneViewController setupSceneHosting]	
+0x24923d648:  (__TEXT,__text) non-external (was a private external)	-[DDDevicePickerSceneViewController _invokeCompletionWithEndpoint:orError:]	
+0x24923d73c:  (__TEXT,__text) private	___75-[DDDevicePickerSceneViewController _devicePickerDidCreateBonjourEndpoint:]_block_invoke	
+0x24923d784:  (__TEXT,__text) non-external (was a private external)	-[DDDevicePickerSceneViewController _invokeCompletionWithData:orError:]	
+0x24923d894:  (__TEXT,__text) private	-[DDDevicePickerSceneViewController initWithBrowseDescriptor:parameters:].cold.1	
+0x24923d894:  (__TEXT,__text) private	-[DDDevicePickerSceneViewController initWithBrowseDescriptor:parameters:].cold.1	
+0x24923d8dc:  (__TEXT,__text) private	+[DDDevicePickerViewController isSupportedForBrowseDescriptor:parameters:].cold.1	
+0x24923d8f0:  (__TEXT,__text) non-external (was a private external)	-[DDDevicePickerViewControllerTV _tearDownScene]	
+0x24923da24:  (__TEXT,__text) non-external (was a private external)	-[DDDevicePickerViewControllerTV _setupScene]	
+0x24923ddac:  (__TEXT,__text) non-external (was a private external)	-[DDDevicePickerViewControllerTV _errorForDismissResult:]	
+0x24923ddf0:  (__TEXT,__text) non-external (was a private external)	-[DDDevicePickerViewControllerTV _invokeCompletionWithEndpoint:orError:]	
+0x24923df04:  (__TEXT,__text) private	___CRASHING_DUE_TO_PRIVACY_VIOLATION__	
+0x24923df24:  (__TEXT,__text) private	___108-[DDDevicePickerViewControllerTV scene:didUpdateClientSettingsWithDiff:oldClientSettings:transitionContext:]_block_invoke	
+0x24923e0c0:  (__TEXT,__text) private	+[DDDevicePickerViewControllerTV isSupportedForBrowseDescriptor:parameters:].cold.1	
+0x24923e0d4:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV initWithBrowseDescriptor:parameters:].cold.2	
+0x24923e114:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV initWithBrowseDescriptor:parameters:].cold.3	
+0x24923e13c:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV sceneDidDeactivate:withError:].cold.1	
+0x24923e194:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV scene:didReceiveActions:].cold.1	
+0x24923e200:  (__TEXT,__text) private	-[DDDevicePickerViewControllerTV scene:didReceiveActions:].cold.2	
+0x24923e290:  (__TEXT,__text) private	___69-[_DDUIAccountManager _findMemberForiCloudAccount:completionHandler:]_block_invoke.cold.1	
+0x24923e2dc:  (__TEXT,__text) private	-[DDDevicePickerClientAction performActionForSceneController:].cold.1	
+0x271909b48:  (__AUTH,__objc_data) external	_OBJC_CLASS_$_DDDeviceDiscoveryDismissAction	
+0x271909d70:  (__AUTH,__objc_data) external	_OBJC_CLASS_$_DDDeviceDiscoveryViewSettingsSwift	
+0x271909b98:  (__AUTH,__objc_data) external	_OBJC_CLASS_$_DDDevicePickerClientAction	
+0x271909be8:  (__AUTH,__objc_data) external	_OBJC_CLASS_$_DDDevicePickerDebugErrorAction	
+0x271909c38:  (__AUTH,__objc_data) external	_OBJC_CLASS_$_DDDevicePickerDismissSceneAction	
+0x2719098a0:  (__AUTH,__objc_data) external	_OBJC_CLASS_$_DDDevicePickerMutableSceneClientSettings	
+0x271909940:  (__AUTH,__objc_data) external	_OBJC_CLASS_$_DDDevicePickerMutableSceneSettings	
+0x2719098f0:  (__AUTH,__objc_data) external	_OBJC_CLASS_$_DDDevicePickerSceneClientSettings	
+0x271909990:  (__AUTH,__objc_data) external	_OBJC_CLASS_$_DDDevicePickerSceneSettings	
+0x2719095d0:  (__AUTH,__objc_data) external	_OBJC_CLASS_$_DDDevicePickerViewController	
+0x2719099e0:  (__AUTH,__objc_data) external	_OBJC_CLASS_$_DDPeoplePickerMutableSceneClientSettings	
+0x271909a80:  (__AUTH,__objc_data) external	_OBJC_CLASS_$_DDPeoplePickerMutableSceneSettings	
+0x271909a30:  (__AUTH,__objc_data) external	_OBJC_CLASS_$_DDPeoplePickerSceneClientSettings	
+0x271909ad0:  (__AUTH,__objc_data) external	_OBJC_CLASS_$_DDPeoplePickerSceneSettings	
+0x27190a3d0:  (__AUTH,__objc_data) external	_OBJC_CLASS_$__TtC17DeviceDiscoveryUI29DDDevicePairingViewController	
+0x271909b20:  (__AUTH,__objc_data) external	_OBJC_METACLASS_$_DDDeviceDiscoveryDismissAction	
+0x27190b140:  (__AUTH,__data) external	_OBJC_METACLASS_$_DDDeviceDiscoveryViewSettingsSwift	
+0x271909b70:  (__AUTH,__objc_data) external	_OBJC_METACLASS_$_DDDevicePickerClientAction	
+0x271909bc0:  (__AUTH,__objc_data) external	_OBJC_METACLASS_$_DDDevicePickerDebugErrorAction	
+0x271909c10:  (__AUTH,__objc_data) external	_OBJC_METACLASS_$_DDDevicePickerDismissSceneAction	
+0x271909918:  (__AUTH,__objc_data) external	_OBJC_METACLASS_$_DDDevicePickerMutableSceneClientSettings	
+0x2719099b8:  (__AUTH,__objc_data) external	_OBJC_METACLASS_$_DDDevicePickerMutableSceneSettings	
+0x2719098c8:  (__AUTH,__objc_data) external	_OBJC_METACLASS_$_DDDevicePickerSceneClientSettings	
+0x271909968:  (__AUTH,__objc_data) external	_OBJC_METACLASS_$_DDDevicePickerSceneSettings	
+0x2719095f8:  (__AUTH,__objc_data) external	_OBJC_METACLASS_$_DDDevicePickerViewController	
+0x271909a58:  (__AUTH,__objc_data) external	_OBJC_METACLASS_$_DDPeoplePickerMutableSceneClientSettings	
+0x271909af8:  (__AUTH,__objc_data) external	_OBJC_METACLASS_$_DDPeoplePickerMutableSceneSettings	
+0x271909a08:  (__AUTH,__objc_data) external	_OBJC_METACLASS_$_DDPeoplePickerSceneClientSettings	
+0x271909aa8:  (__AUTH,__objc_data) external	_OBJC_METACLASS_$_DDPeoplePickerSceneSettings	
+0x27190ba10:  (__AUTH,__data) external	_OBJC_METACLASS_$__TtC17DeviceDiscoveryUI29DDDevicePairingViewController	
+0x26910fa00:  (__DATA_CONST,__const) external	_UISceneSessionActivityType	
+0x26910fa20:  (__DATA_CONST,__const) external	_UISceneSessionRoleAdvertiser	
+0x26910fa18:  (__DATA_CONST,__const) external	_UISceneSessionRoleEndpointConfirmation	
+0x26910fa08:  (__DATA_CONST,__const) external	_UISceneSessionRoleEndpointPicker	
+0x26910fa10:  (__DATA_CONST,__const) external	_UISceneSessionRolePeoplePicker	
+              (undefined) external	_AXGuestPassServerServiceName	 (from AccessibilityUtilities)
+              (undefined) external	_CATransform3DMakeAffineTransform	 (from QuartzCore)
+              (undefined) external	_CGAffineTransformMakeScale	 (from CoreGraphics)
+              (undefined) external	_CGImageCreateWithImageInRect	 (from CoreGraphics)
+              (undefined) external	_CGImageGetHeight	 (from CoreGraphics)
+              (undefined) external	_CGImageGetWidth	 (from CoreGraphics)
+              (undefined) external	_CGRectGetHeight	 (from CoreGraphics)
+              (undefined) external	_CGRectGetMidX	 (from CoreGraphics)
+              (undefined) external	_CGRectGetMidY	 (from CoreGraphics)
+              (undefined) external	_CGRectGetWidth	 (from CoreGraphics)
+              (undefined) external	_CGRectIsEmpty	 (from CoreGraphics)
+              (undefined) external	_CGRectZero	 (from CoreGraphics)
+              (undefined) external	_CNContactEmailAddressesKey	 (from Contacts)
+              (undefined) external	_CNContactFamilyNameKey	 (from Contacts)
+              (undefined) external	_CNContactGivenNameKey	 (from Contacts)
+              (undefined) external	_CNContactIdentifierKey	 (from Contacts)
+              (undefined) external	_CNContactImageDataKey	 (from Contacts)
+              (undefined) external	_CNContactPhoneNumbersKey	 (from Contacts)
+              (undefined) external	_CNContactStoreDidChangeNotification	 (from Contacts)
+              (undefined) external	_CNContactThumbnailImageDataKey	 (from Contacts)
+              (undefined) external	_CNContactWallpaperKey	 (from Contacts)
+              (undefined) external	_CUNormalizeEmailAddress	 (from CoreUtils)
+              (undefined) external	_CUNormalizePhoneNumber	 (from CoreUtils)
+              (undefined) external	_DDUILocalizedString	 (from DeviceDiscoveryUICore)
+              (undefined) external	_DDUINearFieldIdentity	 (from DeviceDiscoveryUICore)
+              (undefined) external	_DDUINearFieldPublicKeyFromIdentity	 (from DeviceDiscoveryUICore)
+              (undefined) external	_GestaltCopyAnswer	 (from CoreUtils)
+              (undefined) external	_IsAppleInternalBuild	 (from CoreUtils)
+              (undefined) external	_MGCopyAnswer	 (from libMobileGestalt.dylib)
+              (undefined) external	_NSFontAttributeName	 (from UIFoundation)
+              (undefined) external	_NSRunLoopCommonModes	 (from CoreFoundation)
+              (undefined) weak external automatically hidden	_OBJC_CLASS_$_BKSHIDEventDeferringToken	 (from BackBoardServices)
+              (undefined) weak external automatically hidden	_OBJC_CLASS_$_BKSHIDEventDeliveryManager	 (from BackBoardServices)
+              (undefined) weak external automatically hidden	_OBJC_CLASS_$_BKSMutableHIDEventDeferringPredicate	 (from BackBoardServices)
+              (undefined) weak external automatically hidden	_OBJC_CLASS_$_BKSMutableHIDEventDeferringTarget	 (from BackBoardServices)
+              (undefined) external	_OBJC_CLASS_$_BSAction	 (from BaseBoard)
+              (undefined) external	_OBJC_CLASS_$_BSMutableSettings	 (from BaseBoard)
+              (undefined) external	_OBJC_CLASS_$_CALayer	 (from QuartzCore)
+              (undefined) external	_OBJC_CLASS_$_CAPackage	 (from QuartzCore)
+              (undefined) external	_OBJC_CLASS_$_CAState	 (from QuartzCore)
+              (undefined) external	_OBJC_CLASS_$_CAStateController	 (from QuartzCore)
+              (undefined) external	_OBJC_CLASS_$_CNAvatarViewController	 (from ContactsUI)
+              (undefined) external	_OBJC_CLASS_$_CNAvatarViewControllerSettings	 (from ContactsUI)
+              (undefined) external	_OBJC_CLASS_$_CNContact	 (from Contacts)
+              (undefined) external	_OBJC_CLASS_$_CNContactCardFieldPicker	 (from ContactsUI)
+              (undefined) external	_OBJC_CLASS_$_CNContactFetchRequest	 (from Contacts)
+              (undefined) external	_OBJC_CLASS_$_CNContactStore	 (from Contacts)
+              (undefined) external	_OBJC_CLASS_$_CNContactViewController	 (from ContactsUI)
+              (undefined) external	_OBJC_CLASS_$_CNImageDerivedColorBackgroundUtilities	 (from ContactsUI)
+              (undefined) external	_OBJC_CLASS_$_CNMutableContact	 (from Contacts)
+              (undefined) external	_OBJC_CLASS_$_CNUICoreImageDerivedColorGenerator	 (from ContactsUICore)
+              (undefined) external	_OBJC_CLASS_$_DADeviceAppAccessInfo	 (from DeviceAccess)
+              (undefined) external	_OBJC_CLASS_$_DADiscovery	 (from DeviceAccess)
+              (undefined) external	_OBJC_CLASS_$_DADiscoveryConfiguration	 (from DeviceAccess)
+              (undefined) external	_OBJC_CLASS_$_DAEventDevice	 (from DeviceAccess)
+              (undefined) external	_OBJC_CLASS_$_DAEventDeviceWiFiAwarePairingRequest	 (from DeviceAccess)
+              (undefined) external	_OBJC_CLASS_$_FAFetchFamilyCircleRequest	 (from FamilyCircle)
+              (undefined) weak external automatically hidden	_OBJC_CLASS_$_FBDisplayManager	 (from FrontBoard)
+              (undefined) external	_OBJC_CLASS_$_FBSSceneClientIdentity	 (from FrontBoardServices)
+              (undefined) weak external automatically hidden	_OBJC_CLASS_$_FBSceneWorkspace	 (from FrontBoard)
+              (undefined) external	_OBJC_CLASS_$_ISIcon	 (from IconServices)
+              (undefined) external	_OBJC_CLASS_$_ISImageDescriptor	 (from IconServices)
+              (undefined) external	_OBJC_CLASS_$_LSApplicationExtensionRecord	 (from CoreServices)
+              (undefined) external	_OBJC_CLASS_$_LSApplicationRecord	 (from CoreServices)
+              (undefined) external	_OBJC_CLASS_$_LSApplicationWorkspace	 (from CoreServices)
+              (undefined) external	_OBJC_CLASS_$_LSBundleRecord	 (from CoreServices)
+              (undefined) external	_OBJC_CLASS_$_NFHardwareManager	 (from NearField)
+              (undefined) external	_OBJC_CLASS_$_NSArray	 (from CoreFoundation)
+              (undefined) external	_OBJC_CLASS_$_NSAssertionHandler	 (from Foundation)
+              (undefined) external	_OBJC_CLASS_$_NSAttributedString	 (from Foundation)
+              (undefined) external	_OBJC_CLASS_$_NSBundle	 (from Foundation)
+              (undefined) external	_OBJC_CLASS_$_NSConstantIntegerNumber	 (from Foundation)
+              (undefined) external	_OBJC_CLASS_$_NSDictionary	 (from CoreFoundation)
+              (undefined) external	_OBJC_CLASS_$_NSFileManager	 (from Foundation)
+              (undefined) external	_OBJC_CLASS_$_NSItemProvider	 (from Foundation)
+              (undefined) external	_OBJC_CLASS_$_NSJSONSerialization	 (from Foundation)
+              (undefined) external	_OBJC_CLASS_$_NSLayoutConstraint	 (from Foundation)
+              (undefined) external	_OBJC_CLASS_$_NSLayoutManager	 (from UIFoundation)
+              (undefined) external	_OBJC_CLASS_$_NSMutableArray	 (from CoreFoundation)
+              (undefined) external	_OBJC_CLASS_$_NSMutableDictionary	 (from CoreFoundation)
+              (undefined) external	_OBJC_CLASS_$_NSNotificationCenter	 (from Foundation)
+              (undefined) external	_OBJC_CLASS_$_NSNumber	 (from Foundation)
+              (undefined) external	_OBJC_CLASS_$_NSObject	 (from libobjc.A.dylib)
+              (undefined) external	_OBJC_CLASS_$_NSPersonNameComponents	 (from Foundation)
+              (undefined) external	_OBJC_CLASS_$_NSProcessInfo	 (from Foundation)
+              (undefined) external	_OBJC_CLASS_$_NSRunLoop	 (from CoreFoundation)
+              (undefined) external	_OBJC_CLASS_$_NSString	 (from Foundation)
+              (undefined) external	_OBJC_CLASS_$_NSTextContainer	 (from UIFoundation)
+              (undefined) external	_OBJC_CLASS_$_NSTextStorage	 (from UIFoundation)
+              (undefined) external	_OBJC_CLASS_$_NSTimer	 (from CoreFoundation)
+              (undefined) external	_OBJC_CLASS_$_NSUserActivity	 (from CoreServices)
+              (undefined) external	_OBJC_CLASS_$_NSUserDefaults	 (from CoreFoundation)
+              (undefined) external	_OBJC_CLASS_$_NSValue	 (from Foundation)
+              (undefined) external	_OBJC_CLASS_$_OS_dispatch_queue	 (from libSystem.B.dylib)
+              (undefined) external	_OBJC_CLASS_$_PRSPosterArchiver	 (from PosterBoardServices)
+              (undefined) external	_OBJC_CLASS_$_PRUISIncomingCallPosterContext	 (from PosterBoardUIServices)
+              (undefined) external	_OBJC_CLASS_$_PRUISIncomingCallSnapshotDefinition	 (from PosterBoardUIServices)
+              (undefined) external	_OBJC_CLASS_$_PRUISPosterConfigurationUtilities	 (from PosterBoardUIServices)
+              (undefined) external	_OBJC_CLASS_$_PRUISPosterRenderingViewController	 (from PosterBoardUIServices)
+              (undefined) external	_OBJC_CLASS_$_PRUISPosterSnapshotController	 (from PosterBoardUIServices)
+              (undefined) external	_OBJC_CLASS_$_PRUISPosterSnapshotDescriptor	 (from PosterBoardUIServices)
+              (undefined) external	_OBJC_CLASS_$_PRUISPosterSnapshotRequest	 (from PosterBoardUIServices)
+              (undefined) external	_OBJC_CLASS_$_RBSProcessIdentity	 (from RunningBoardServices)
+              (undefined) external	_OBJC_CLASS_$_SBSLockScreenService	 (from SpringBoardServices)
+              (undefined) external	_OBJC_CLASS_$_SFUIAvatarImageRenderer	 (from SharingUI)
+              (undefined) external	_OBJC_CLASS_$_SFUIDevicePickerViewUtilities	 (from SharingUI)
+              (undefined) external	_OBJC_CLASS_$_SFUINearbySharingInteractionViewMetrics	 (from SharingUI)
+              (undefined) external	_OBJC_CLASS_$_SFWirelessSettingsController	 (from Sharing)
+              (undefined) external	_OBJC_CLASS_$_UIAccessibilityElement	 (from UIKit)
+              (undefined) external	_OBJC_CLASS_$_UIAction	 (from UIKit)
+              (undefined) external	_OBJC_CLASS_$_UIApplication	 (from UIKit)
+              (undefined) external	_OBJC_CLASS_$_UIApplicationSceneClientSettings	 (from UIKit)
+              (undefined) external	_OBJC_CLASS_$_UIApplicationSceneSettings	 (from UIKit)
+              (undefined) external	_OBJC_CLASS_$_UIApplicationSceneSpecification	 (from UIKit)
+              (undefined) external	_OBJC_CLASS_$_UIBarButtonItem	 (from UIKit)
+              (undefined) external	_OBJC_CLASS_$_UIBlurEffect	 (from UIKit)
+              (undefined) external	_OBJC_CLASS_$_UIColor	 (from UIKit)
+              (undefined) external	_OBJC_CLASS_$_UIDevice	 (from UIKit)
+              (undefined) external	_OBJC_CLASS_$_UIFont	 (from UIFoundation)
+              (undefined) external	_OBJC_CLASS_$_UIImage	 (from UIKit)
+              (undefined) external	_OBJC_CLASS_$_UIMutableApplicationSceneClientSettings	 (from UIKit)
+              (undefined) external	_OBJC_CLASS_$_UIMutableApplicationSceneSettings	 (from UIKit)
+              (undefined) external	_OBJC_CLASS_$_UINavigationController	 (from UIKit)
+              (undefined) external	_OBJC_CLASS_$_UIScreen	 (from UIKit)
+              (undefined) external	_OBJC_CLASS_$_UITapGestureRecognizer	 (from UIKit)
+              (undefined) external	_OBJC_CLASS_$_UIView	 (from UIKit)
+              (undefined) external	_OBJC_CLASS_$_UIViewController	 (from UIKit)
+              (undefined) external	_OBJC_CLASS_$_UIVisualEffectView	 (from UIKit)
+              (undefined) external	_OBJC_CLASS_$__TtCs12_SwiftObject	 (from libswiftCore.dylib)
+              (undefined) external	_OBJC_CLASS_$__UISceneHostingActionClientToHost	 (from UIKit)
+              (undefined) external	_OBJC_CLASS_$__UISceneHostingController	 (from UIKit)
+              (undefined) external	_OBJC_CLASS_$__UISceneHostingSceneSpecification	 (from UIKit)
+              (undefined) external	_OBJC_METACLASS_$_BSAction	 (from BaseBoard)
+              (undefined) external	_OBJC_METACLASS_$_CALayer	 (from QuartzCore)
+              (undefined) external	_OBJC_METACLASS_$_CNContactCardFieldPicker	 (from ContactsUI)
+              (undefined) external	_OBJC_METACLASS_$_CNContactViewController	 (from ContactsUI)
+              (undefined) external	_OBJC_METACLASS_$_NSObject	 (from libobjc.A.dylib)
+              (undefined) external	_OBJC_METACLASS_$_UIApplicationSceneClientSettings	 (from UIKit)
+              (undefined) external	_OBJC_METACLASS_$_UIApplicationSceneSettings	 (from UIKit)
+              (undefined) external	_OBJC_METACLASS_$_UIApplicationSceneSpecification	 (from UIKit)
+              (undefined) external	_OBJC_METACLASS_$_UIMutableApplicationSceneClientSettings	 (from UIKit)
+              (undefined) external	_OBJC_METACLASS_$_UIMutableApplicationSceneSettings	 (from UIKit)
+              (undefined) external	_OBJC_METACLASS_$_UINavigationController	 (from UIKit)
+              (undefined) external	_OBJC_METACLASS_$_UIView	 (from UIKit)
+              (undefined) external	_OBJC_METACLASS_$_UIViewController	 (from UIKit)
+              (undefined) external	_OBJC_METACLASS_$__TtCs12_SwiftObject	 (from libswiftCore.dylib)
+              (undefined) external	_OBJC_METACLASS_$__UISceneHostingActionClientToHost	 (from UIKit)
+              (undefined) external	_OBJC_METACLASS_$__UISceneHostingSceneSpecification	 (from UIKit)
+              (undefined) external	_PRPosterSnapshotDefinitionIdentifierIncomingCallPosterContentsOnly	 (from PosterBoardUIServices)
+              (undefined) external	_SFDeviceModelCodeGet	 (from Sharing)
+              (undefined) external	_SFIsClassroomEnabled	 (from Sharing)
+              (undefined) external	_UIAccessibilityTraitButton	 (from UIKit)
+              (undefined) external	_UIAccessibilityTraitStaticText	 (from UIKit)
+              (undefined) external	_UIFontTextStyleBody	 (from UIFoundation)
+              (undefined) external	_UIFontTextStyleCallout	 (from UIFoundation)
+              (undefined) external	_UIFontTextStyleCaption1	 (from UIFoundation)
+              (undefined) external	_UIFontTextStyleCaption2	 (from UIFoundation)
+              (undefined) external	_UIFontTextStyleFootnote	 (from UIFoundation)
+              (undefined) external	_UIFontTextStyleHeadline	 (from UIFoundation)
+              (undefined) external	_UIFontTextStyleLargeTitle	 (from UIFoundation)
+              (undefined) external	_UIFontTextStyleSubheadline	 (from UIFoundation)
+              (undefined) external	_UIFontTextStyleTitle1	 (from UIFoundation)
+              (undefined) external	_UIFontTextStyleTitle2	 (from UIFoundation)
+              (undefined) external	_UIFontTextStyleTitle3	 (from UIFoundation)
+              (undefined) external	_UIFontWeightHeavy	 (from UIFoundation)
+              (undefined) external	_UISceneDidEnterBackgroundNotification	 (from UIKit)
+              (undefined) external	_UISceneWillEnterForegroundNotification	 (from UIKit)
+              (undefined) external	_UIWindowDidMoveToScreenNotification	 (from UIKit)
+              (undefined) external	_UIWindowNewScreenUserInfoKey	 (from UIKit)
+              (undefined) external	__Block_copy	 (from libSystem.B.dylib)
+              (undefined) external	__Block_object_dispose	 (from libSystem.B.dylib)
+              (undefined) external	__Block_release	 (from libSystem.B.dylib)
+              (undefined) external	__DDUICoreLog	 (from DeviceDiscoveryUICore)
+              (undefined) external	__DDUICoreLogSubsystem	 (from DeviceDiscoveryUICore)
+              (undefined) external	__NSConcreteGlobalBlock	 (from libSystem.B.dylib)
+              (undefined) external	__NSConcreteStackBlock	 (from libSystem.B.dylib)
+              (undefined) external	__UISolariumEnabled	 (from UIKit)
+              (undefined) external	__Unwind_Resume	 (from libSystem.B.dylib)
+              (undefined) external	___CFConstantStringClassReference	 (from CoreFoundation)
+              (undefined) external	___chkstk_darwin	 (from libSystem.B.dylib)
+              (undefined) external	___objc_personality_v0	 (from libobjc.A.dylib)
+              (undefined) external	___stack_chk_fail	 (from libSystem.B.dylib)
+              (undefined) external	___stack_chk_guard	 (from libSystem.B.dylib)
+              (undefined) weak external automatically hidden	__availability_version_check	 (from libSystem.B.dylib)
+              (undefined) external	__dispatch_main_q	 (from libSystem.B.dylib)
+              (undefined) external	__objc_empty_cache	 (from libobjc.A.dylib)
+              (undefined) external	__os_log_error_impl	 (from libSystem.B.dylib)
+              (undefined) external	__os_log_impl	 (from libSystem.B.dylib)
+              (undefined) external	__swiftEmptyArrayStorage	 (from libswiftCore.dylib)
+              (undefined) external	__swiftEmptyDictionarySingleton	 (from libswiftCore.dylib)
+              (undefined) external	__swiftEmptySetSingleton	 (from libswiftCore.dylib)
+              (undefined) external	__swiftImmortalRefCount	 (from libswiftCore.dylib)
+              (undefined) weak external automatically hidden	__swift_FORCE_LOAD_$_swiftAVFoundation	 (from libswiftAVFoundation.dylib)
+              (undefined) weak external automatically hidden	__swift_FORCE_LOAD_$_swiftAccelerate	 (from libswiftAccelerate.dylib)
+              (undefined) weak external automatically hidden	__swift_FORCE_LOAD_$_swiftCompression	 (from libswiftCompression.dylib)
+              (undefined) weak external automatically hidden	__swift_FORCE_LOAD_$_swiftCoreAudio	 (from libswiftCoreAudio.dylib)
+              (undefined) weak external automatically hidden	__swift_FORCE_LOAD_$_swiftCoreAudio_Private	 (from libswiftCoreAudio_Private.dylib)
+              (undefined) weak external automatically hidden	__swift_FORCE_LOAD_$_swiftCoreFoundation	 (from libswiftCoreFoundation.dylib)
+              (undefined) weak external automatically hidden	__swift_FORCE_LOAD_$_swiftCoreImage	 (from libswiftCoreImage.dylib)
+              (undefined) weak external automatically hidden	__swift_FORCE_LOAD_$_swiftCoreLocation	 (from libswiftCoreLocation.dylib)
+              (undefined) weak external automatically hidden	__swift_FORCE_LOAD_$_swiftCoreMIDI	 (from libswiftCoreMIDI.dylib)
+              (undefined) weak external automatically hidden	__swift_FORCE_LOAD_$_swiftDispatch	 (from libswiftDispatch.dylib)
+              (undefined) weak external automatically hidden	__swift_FORCE_LOAD_$_swiftFoundation	 (from Foundation)
+              (undefined) weak external automatically hidden	__swift_FORCE_LOAD_$_swiftIntents	 (from libswiftIntents.dylib)
+              (undefined) weak external automatically hidden	__swift_FORCE_LOAD_$_swiftMLCompute	 (from libswiftMLCompute.dylib)
+              (undefined) weak external automatically hidden	__swift_FORCE_LOAD_$_swiftMetal	 (from libswiftMetal.dylib)
+              (undefined) weak external automatically hidden	__swift_FORCE_LOAD_$_swiftNaturalLanguage	 (from libswiftNaturalLanguage.dylib)
+              (undefined) weak external automatically hidden	__swift_FORCE_LOAD_$_swiftOSLog	 (from libswiftOSLog.dylib)
+              (undefined) weak external automatically hidden	__swift_FORCE_LOAD_$_swiftObjectiveC	 (from libswiftObjectiveC.dylib)
+              (undefined) weak external automatically hidden	__swift_FORCE_LOAD_$_swiftQuartzCore	 (from libswiftQuartzCore.dylib)
+              (undefined) weak external automatically hidden	__swift_FORCE_LOAD_$_swiftSpatial	 (from libswiftSpatial.dylib)
+              (undefined) weak external automatically hidden	__swift_FORCE_LOAD_$_swiftUIKit	 (from UIKit)
+              (undefined) weak external automatically hidden	__swift_FORCE_LOAD_$_swiftUniformTypeIdentifiers	 (from libswiftUniformTypeIdentifiers.dylib)
+              (undefined) weak external automatically hidden	__swift_FORCE_LOAD_$_swiftXPC	 (from libswiftXPC.dylib)
+              (undefined) weak external automatically hidden	__swift_FORCE_LOAD_$_swift_Builtin_float	 (from libswift_Builtin_float.dylib)
+              (undefined) weak external automatically hidden	__swift_FORCE_LOAD_$_swiftos	 (from libswiftos.dylib)
+              (undefined) weak external automatically hidden	__swift_FORCE_LOAD_$_swiftsimd	 (from libswiftsimd.dylib)
+              (undefined) external	__swift_stdlib_bridgeErrorToNSError	 (from libswiftCore.dylib)
+              (undefined) external	__swift_stdlib_reportUnimplementedInitializer	 (from libswiftCore.dylib)
+              (undefined) external	_abort	 (from libSystem.B.dylib)
+              (undefined) external	_arc4random_uniform	 (from libSystem.B.dylib)
+              (undefined) external	_bzero	 (from libSystem.B.dylib)
+              (undefined) external	_dispatch_assert_queue$V2	 (from libSystem.B.dylib)
+              (undefined) external	_dispatch_async	 (from libSystem.B.dylib)
+              (undefined) external	_dispatch_once	 (from libSystem.B.dylib)
+              (undefined) external	_dispatch_once_f	 (from libSystem.B.dylib)
+              (undefined) external	_dlsym	 (from libSystem.B.dylib)
+              (undefined) external	_fclose	 (from libSystem.B.dylib)
+              (undefined) external	_fopen	 (from libSystem.B.dylib)
+              (undefined) external	_fread	 (from libSystem.B.dylib)
+              (undefined) external	_free	 (from libSystem.B.dylib)
+              (undefined) external	_fseek	 (from libSystem.B.dylib)
+              (undefined) external	_ftell	 (from libSystem.B.dylib)
+              (undefined) external	_getpid	 (from libSystem.B.dylib)
+              (undefined) external	_kCAPackageTypeCAMLBundle	 (from QuartzCore)
+              (undefined) external	_kISImageDescriptorTableUIName	 (from IconServices)
+              (undefined) external	_kSecAttrKeyTypeECSECPrimeRandom	 (from Security)
+              (undefined) external	_malloc	 (from libSystem.B.dylib)
+              (undefined) external	_malloc_size	 (from libSystem.B.dylib)
+              (undefined) external	_memcmp	 (from libSystem.B.dylib)
+              (undefined) external	_memcpy	 (from libSystem.B.dylib)
+              (undefined) external	_memmove	 (from libSystem.B.dylib)
+              (undefined) external	_notify_register_dispatch	 (from libSystem.B.dylib)
+              (undefined) external	_nw_application_id_create_self	 (from Network)
+              (undefined) external	_nw_browse_descriptor_get_application_service_name	 (from Network)
+              (undefined) external	_nw_browse_descriptor_get_browse_scope	 (from Network)
+              (undefined) external	_nw_browse_descriptor_get_type	 (from Network)
+              (undefined) external	_nw_endpoint_copy_dictionary	 (from Network)
+              (undefined) external	_nw_endpoint_copy_public_keys	 (from Network)
+              (undefined) external	_nw_endpoint_create_application_service	 (from Network)
+              (undefined) external	_nw_endpoint_create_bonjour_service	 (from Network)
+              (undefined) external	_nw_endpoint_create_from_dictionary	 (from Network)
+              (undefined) external	_nw_endpoint_get_contact_id	 (from Network)
+              (undefined) external	_nw_endpoint_get_device_id	 (from Network)
+              (undefined) external	_nw_endpoint_get_device_model	 (from Network)
+              (undefined) external	_nw_endpoint_get_service_identifier	 (from Network)
+              (undefined) external	_nw_endpoint_set_agent_identifier	 (from Network)
+              (undefined) external	_nw_endpoint_set_contact_id	 (from Network)
+              (undefined) external	_nw_endpoint_set_device_model	 (from Network)
+              (undefined) external	_nw_endpoint_set_device_name	 (from Network)
+              (undefined) external	_nw_endpoint_set_public_keys	 (from Network)
+              (undefined) external	_nw_endpoint_set_txt_record	 (from Network)
+              (undefined) external	_nw_error_create_error_with_inferred_domain	 (from Network)
+              (undefined) external	_nw_parameters_copy_application_id	 (from Network)
+              (undefined) external	_nw_parameters_copy_default_protocol_stack	 (from Network)
+              (undefined) external	_nw_parameters_copy_dictionary	 (from Network)
+              (undefined) external	_nw_parameters_create	 (from Network)
+              (undefined) external	_nw_parameters_create_from_dictionary	 (from Network)
+              (undefined) external	_nw_parameters_set_application_id	 (from Network)
+              (undefined) external	_nw_parameters_set_pid	 (from Network)
+              (undefined) external	_nw_protocol_options_is_quic	 (from Network)
+              (undefined) external	_nw_protocol_stack_iterate_application_protocols	 (from Network)
+              (undefined) external	_nw_quic_options_copy_local_public_key	 (from Network)
+              (undefined) external	_nw_txt_record_create_dictionary_with_initial_length	 (from Network)
+              (undefined) external	_nw_txt_record_set_key	 (from Network)
+              (undefined) external	_objc_alloc	 (from libobjc.A.dylib)
+              (undefined) external	_objc_allocWithZone	 (from libobjc.A.dylib)
+              (undefined) external	_objc_alloc_init	 (from libobjc.A.dylib)
+              (undefined) external	_objc_autoreleaseReturnValue	 (from libobjc.A.dylib)
+              (undefined) external	_objc_claimAutoreleasedReturnValue	 (from libobjc.A.dylib)
+              (undefined) external	_objc_copyWeak	 (from libobjc.A.dylib)
+              (undefined) external	_objc_destroyWeak	 (from libobjc.A.dylib)
+              (undefined) external	_objc_enumerationMutation	 (from libobjc.A.dylib)
+              (undefined) external	_objc_initWeak	 (from libobjc.A.dylib)
+              (undefined) external	_objc_loadWeakRetained	 (from libobjc.A.dylib)
+              (undefined) external	_objc_msgSend	 (from libobjc.A.dylib)
+              (undefined) external	_objc_msgSendSuper2	 (from libobjc.A.dylib)
+              (undefined) external	_objc_opt_class	 (from libobjc.A.dylib)
+              (undefined) external	_objc_opt_isKindOfClass	 (from libobjc.A.dylib)
+              (undefined) external	_objc_opt_new	 (from libobjc.A.dylib)
+              (undefined) external	_objc_opt_respondsToSelector	 (from libobjc.A.dylib)
+              (undefined) external	_objc_opt_self	 (from libobjc.A.dylib)
+              (undefined) external	_objc_release	 (from libobjc.A.dylib)
+              (undefined) external	_objc_release_x1	 (from libobjc.A.dylib)
+              (undefined) external	_objc_release_x19	 (from libobjc.A.dylib)
+              (undefined) external	_objc_release_x20	 (from libobjc.A.dylib)
+              (undefined) external	_objc_release_x21	 (from libobjc.A.dylib)
+              (undefined) external	_objc_release_x22	 (from libobjc.A.dylib)
+              (undefined) external	_objc_release_x23	 (from libobjc.A.dylib)
+              (undefined) external	_objc_release_x24	 (from libobjc.A.dylib)
+              (undefined) external	_objc_release_x25	 (from libobjc.A.dylib)
+              (undefined) external	_objc_release_x26	 (from libobjc.A.dylib)
+              (undefined) external	_objc_release_x27	 (from libobjc.A.dylib)
+              (undefined) external	_objc_release_x28	 (from libobjc.A.dylib)
+              (undefined) external	_objc_release_x8	 (from libobjc.A.dylib)
+              (undefined) external	_objc_release_x9	 (from libobjc.A.dylib)
+              (undefined) external	_objc_retain	 (from libobjc.A.dylib)
+              (undefined) external	_objc_retainAutoreleaseReturnValue	 (from libobjc.A.dylib)
+              (undefined) external	_objc_retainAutoreleasedReturnValue	 (from libobjc.A.dylib)
+              (undefined) external	_objc_retain_x1	 (from libobjc.A.dylib)
+              (undefined) external	_objc_retain_x10	 (from libobjc.A.dylib)
+              (undefined) external	_objc_retain_x19	 (from libobjc.A.dylib)
+              (undefined) external	_objc_retain_x2	 (from libobjc.A.dylib)
+              (undefined) external	_objc_retain_x20	 (from libobjc.A.dylib)
+              (undefined) external	_objc_retain_x21	 (from libobjc.A.dylib)
+              (undefined) external	_objc_retain_x22	 (from libobjc.A.dylib)
+              (undefined) external	_objc_retain_x23	 (from libobjc.A.dylib)
+              (undefined) external	_objc_retain_x24	 (from libobjc.A.dylib)
+              (undefined) external	_objc_retain_x25	 (from libobjc.A.dylib)
+              (undefined) external	_objc_retain_x26	 (from libobjc.A.dylib)
+              (undefined) external	_objc_retain_x27	 (from libobjc.A.dylib)
+              (undefined) external	_objc_retain_x28	 (from libobjc.A.dylib)
+              (undefined) external	_objc_retain_x3	 (from libobjc.A.dylib)
+              (undefined) external	_objc_retain_x8	 (from libobjc.A.dylib)
+              (undefined) external	_objc_setProperty_nonatomic_copy	 (from libobjc.A.dylib)
+              (undefined) external	_objc_storeStrong	 (from libobjc.A.dylib)
+              (undefined) external	_os_log_create	 (from libSystem.B.dylib)
+              (undefined) external	_os_log_type_enabled	 (from libSystem.B.dylib)
+              (undefined) external	_rewind	 (from libSystem.B.dylib)
+              (undefined) external	_sscanf	 (from libSystem.B.dylib)
+              (undefined) external	_swift_allocBox	 (from libswiftCore.dylib)
+              (undefined) external	_swift_allocError	 (from libswiftCore.dylib)
+              (undefined) external	_swift_allocObject	 (from libswiftCore.dylib)
+              (undefined) external	_swift_arrayDestroy	 (from libswiftCore.dylib)
+              (undefined) external	_swift_arrayInitWithCopy	 (from libswiftCore.dylib)
+              (undefined) external	_swift_arrayInitWithTakeBackToFront	 (from libswiftCore.dylib)
+              (undefined) external	_swift_arrayInitWithTakeFrontToBack	 (from libswiftCore.dylib)
+              (undefined) external	_swift_asyncLet_begin	 (from libswift_Concurrency.dylib)
+              (undefined) external	_swift_asyncLet_finish	 (from libswift_Concurrency.dylib)
+              (undefined) external	_swift_asyncLet_get_throwing	 (from libswift_Concurrency.dylib)
+              (undefined) external	_swift_beginAccess	 (from libswiftCore.dylib)
+              (undefined) external	_swift_bridgeObjectRelease	 (from libswiftCore.dylib)
+              (undefined) external	_swift_bridgeObjectRelease_n	 (from libswiftCore.dylib)
+              (undefined) external	_swift_bridgeObjectRetain	 (from libswiftCore.dylib)
+              (undefined) external	_swift_bridgeObjectRetain_n	 (from libswiftCore.dylib)
+              (undefined) external	_swift_checkMetadataState	 (from libswiftCore.dylib)
+              (undefined) external	_swift_continuation_await	 (from libswift_Concurrency.dylib)
+              (undefined) external	_swift_continuation_init	 (from libswift_Concurrency.dylib)
+              (undefined) external	_swift_continuation_resume	 (from libswift_Concurrency.dylib)
+              (undefined) external	_swift_coroFrameAlloc	 (from libswiftCore.dylib)
+              (undefined) external	_swift_cvw_allocateGenericValueMetadataWithLayoutString	 (from libswiftCore.dylib)
+              (undefined) external	_swift_cvw_assignWithCopy	 (from libswiftCore.dylib)
+              (undefined) external	_swift_cvw_assignWithTake	 (from libswiftCore.dylib)
+              (undefined) external	_swift_cvw_destroy	 (from libswiftCore.dylib)
+              (undefined) external	_swift_cvw_enumFn_getEnumTag	 (from libswiftCore.dylib)
+              (undefined) external	_swift_cvw_initEnumMetadataMultiPayloadWithLayoutString	 (from libswiftCore.dylib)
+              (undefined) external	_swift_cvw_initEnumMetadataSinglePayloadWithLayoutString	 (from libswiftCore.dylib)
+              (undefined) external	_swift_cvw_initStructMetadataWithLayoutString	 (from libswiftCore.dylib)
+              (undefined) external	_swift_cvw_initWithCopy	 (from libswiftCore.dylib)
+              (undefined) external	_swift_cvw_initWithTake	 (from libswiftCore.dylib)
+              (undefined) external	_swift_cvw_initializeBufferWithCopyOfBuffer	 (from libswiftCore.dylib)
+              (undefined) external	_swift_cvw_multiPayloadEnumGeneric_destructiveInjectEnumTag	 (from libswiftCore.dylib)
+              (undefined) external	_swift_cvw_multiPayloadEnumGeneric_getEnumTag	 (from libswiftCore.dylib)
+              (undefined) external	_swift_cvw_singlePayloadEnumGeneric_destructiveInjectEnumTag	 (from libswiftCore.dylib)
+              (undefined) external	_swift_cvw_singlePayloadEnumGeneric_getEnumTag	 (from libswiftCore.dylib)
+              (undefined) external	_swift_deallocClassInstance	 (from libswiftCore.dylib)
+              (undefined) external	_swift_deallocObject	 (from libswiftCore.dylib)
+              (undefined) external	_swift_deallocPartialClassInstance	 (from libswiftCore.dylib)
+              (undefined) external	_swift_defaultActor_deallocate	 (from libswift_Concurrency.dylib)
+              (undefined) external	_swift_defaultActor_destroy	 (from libswift_Concurrency.dylib)
+              (undefined) external	_swift_defaultActor_initialize	 (from libswift_Concurrency.dylib)
+              (undefined) external	_swift_deletedMethodError	 (from libswiftCore.dylib)
+              (undefined) external	_swift_dynamicCast	 (from libswiftCore.dylib)
+              (undefined) external	_swift_dynamicCastObjCClass	 (from libswiftCore.dylib)
+              (undefined) external	_swift_endAccess	 (from libswiftCore.dylib)
+              (undefined) external	_swift_errorRelease	 (from libswiftCore.dylib)
+              (undefined) external	_swift_errorRetain	 (from libswiftCore.dylib)
+              (undefined) external	_swift_getAtKeyPath	 (from libswiftCore.dylib)
+              (undefined) external	_swift_getEnumCaseMultiPayload	 (from libswiftCore.dylib)
+              (undefined) external	_swift_getEnumTagSinglePayloadGeneric	 (from libswiftCore.dylib)
+              (undefined) external	_swift_getErrorValue	 (from libswiftCore.dylib)
+              (undefined) external	_swift_getForeignTypeMetadata	 (from libswiftCore.dylib)
+              (undefined) external	_swift_getFunctionTypeMetadata0	 (from libswiftCore.dylib)
+              (undefined) external	_swift_getGenericMetadata	 (from libswiftCore.dylib)
+              (undefined) external	_swift_getKeyPath	 (from libswiftCore.dylib)
+              (undefined) external	_swift_getObjCClassFromMetadata	 (from libswiftCore.dylib)
+              (undefined) external	_swift_getObjCClassMetadata	 (from libswiftCore.dylib)
+              (undefined) external	_swift_getObjectType	 (from libswiftCore.dylib)
+              (undefined) external	_swift_getOpaqueTypeConformance2	 (from libswiftCore.dylib)
+              (undefined) external	_swift_getOpaqueTypeMetadata2	 (from libswiftCore.dylib)
+              (undefined) external	_swift_getSingletonMetadata	 (from libswiftCore.dylib)
+              (undefined) external	_swift_getTupleTypeMetadata	 (from libswiftCore.dylib)
+              (undefined) external	_swift_getTypeByMangledNameInContext2	 (from libswiftCore.dylib)
+              (undefined) external	_swift_getTypeByMangledNameInContextInMetadataState2	 (from libswiftCore.dylib)
+              (undefined) external	_swift_getWitnessTable	 (from libswiftCore.dylib)
+              (undefined) external	_swift_initStackObject	 (from libswiftCore.dylib)
+              (undefined) external	_swift_isEscapingClosureAtFileLocation	 (from libswiftCore.dylib)
+              (undefined) external	_swift_isUniquelyReferenced_nonNull_native	 (from libswiftCore.dylib)
+              (undefined) external	_swift_isaMask	 (from libswiftCore.dylib)
+              (undefined) external	_swift_lookUpClassMethod	 (from libswiftCore.dylib)
+              (undefined) external	_swift_once	 (from libswiftCore.dylib)
+              (undefined) external	_swift_release	 (from libswiftCore.dylib)
+              (undefined) external	_swift_release_n	 (from libswiftCore.dylib)
+              (undefined) external	_swift_release_x1	 (from libswiftCore.dylib)
+              (undefined) external	_swift_release_x10	 (from libswiftCore.dylib)
+              (undefined) external	_swift_release_x12	 (from libswiftCore.dylib)
+              (undefined) external	_swift_release_x19	 (from libswiftCore.dylib)
+              (undefined) external	_swift_release_x20	 (from libswiftCore.dylib)
+              (undefined) external	_swift_release_x21	 (from libswiftCore.dylib)
+              (undefined) external	_swift_release_x22	 (from libswiftCore.dylib)
+              (undefined) external	_swift_release_x23	 (from libswiftCore.dylib)
+              (undefined) external	_swift_release_x24	 (from libswiftCore.dylib)
+              (undefined) external	_swift_release_x25	 (from libswiftCore.dylib)
+              (undefined) external	_swift_release_x26	 (from libswiftCore.dylib)
+              (undefined) external	_swift_release_x27	 (from libswiftCore.dylib)
+              (undefined) external	_swift_release_x28	 (from libswiftCore.dylib)
+              (undefined) external	_swift_release_x3	 (from libswiftCore.dylib)
+              (undefined) external	_swift_release_x8	 (from libswiftCore.dylib)
+              (undefined) external	_swift_release_x9	 (from libswiftCore.dylib)
+              (undefined) external	_swift_retain	 (from libswiftCore.dylib)
+              (undefined) external	_swift_retain_n	 (from libswiftCore.dylib)
+              (undefined) external	_swift_retain_x1	 (from libswiftCore.dylib)
+              (undefined) external	_swift_retain_x10	 (from libswiftCore.dylib)
+              (undefined) external	_swift_retain_x12	 (from libswiftCore.dylib)
+              (undefined) external	_swift_retain_x19	 (from libswiftCore.dylib)
+              (undefined) external	_swift_retain_x2	 (from libswiftCore.dylib)
+              (undefined) external	_swift_retain_x20	 (from libswiftCore.dylib)
+              (undefined) external	_swift_retain_x21	 (from libswiftCore.dylib)
+              (undefined) external	_swift_retain_x22	 (from libswiftCore.dylib)
+              (undefined) external	_swift_retain_x23	 (from libswiftCore.dylib)
+              (undefined) external	_swift_retain_x24	 (from libswiftCore.dylib)
+              (undefined) external	_swift_retain_x25	 (from libswiftCore.dylib)
+              (undefined) external	_swift_retain_x26	 (from libswiftCore.dylib)
+              (undefined) external	_swift_retain_x27	 (from libswiftCore.dylib)
+              (undefined) external	_swift_retain_x28	 (from libswiftCore.dylib)
+              (undefined) external	_swift_retain_x8	 (from libswiftCore.dylib)
+              (undefined) external	_swift_retain_x9	 (from libswiftCore.dylib)
+              (undefined) external	_swift_setDeallocating	 (from libswiftCore.dylib)
+              (undefined) external	_swift_slowAlloc	 (from libswiftCore.dylib)
+              (undefined) external	_swift_slowDealloc	 (from libswiftCore.dylib)
+              (undefined) external	_swift_stdlib_random	 (from libswiftCore.dylib)
+              (undefined) external	_swift_storeEnumTagMultiPayload	 (from libswiftCore.dylib)
+              (undefined) external	_swift_storeEnumTagSinglePayloadGeneric	 (from libswiftCore.dylib)
+              (undefined) external	_swift_task_alloc	 (from libswift_Concurrency.dylib)
+              (undefined) external	_swift_task_create	 (from libswift_Concurrency.dylib)
+              (undefined) external	_swift_task_dealloc	 (from libswift_Concurrency.dylib)
+              (undefined) external	_swift_task_future_wait_throwing	 (from libswift_Concurrency.dylib)
+              (undefined) external	_swift_task_switch	 (from libswift_Concurrency.dylib)
+              (undefined) external	_swift_unexpectedError	 (from libswiftCore.dylib)
+              (undefined) external	_swift_unknownObjectRelease	 (from libswiftCore.dylib)
+              (undefined) external	_swift_unknownObjectRetain	 (from libswiftCore.dylib)
+              (undefined) external	_swift_unknownObjectWeakAssign	 (from libswiftCore.dylib)
+              (undefined) external	_swift_unknownObjectWeakDestroy	 (from libswiftCore.dylib)
+              (undefined) external	_swift_unknownObjectWeakInit	 (from libswiftCore.dylib)
+              (undefined) external	_swift_unknownObjectWeakLoadStrong	 (from libswiftCore.dylib)
+              (undefined) external	_swift_updateClassMetadata2	 (from libswiftCore.dylib)
+              (undefined) external	_swift_weakDestroy	 (from libswiftCore.dylib)
+              (undefined) external	_swift_weakInit	 (from libswiftCore.dylib)
+              (undefined) external	_swift_weakLoadStrong	 (from libswiftCore.dylib)
+              (undefined) external	_swift_willThrow	 (from libswiftCore.dylib)
+              (undefined) external	_swift_willThrowTypedImpl	 (from libswiftCore.dylib)
+              (undefined) external	_uuid_is_null	 (from libSystem.B.dylib)
+              (undefined) external	_xpc_dictionary_create	 (from libSystem.B.dylib)
+              (undefined) external	_xpc_dictionary_get_data	 (from libSystem.B.dylib)
+              (undefined) external	_xpc_dictionary_set_data	 (from libSystem.B.dylib)
+              (undefined) external	_xpc_get_type	 (from libSystem.B.dylib)

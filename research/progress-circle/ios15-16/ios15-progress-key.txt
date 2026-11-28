@@ -1,0 +1,17 @@
+
++[NSProgress(SFAirDropTransferProgressAdditions) sf_publishingKeyForApp:sessionID:]:
+0x1d0276b2c:  ff 83 00 d1   sub	sp, sp, #0x20
+0x1d0276b30:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x1d0276b34:  fd 43 00 91   add	fp, sp, #0x10
+0x1d0276b38:  c8 c7 11 d0   adrp	x8, 0x1f3b70000
+0x1d0276b3c:  00 1d 45 f9   ldr	x0, [x8, #0xa38] ; NSString
+0x1d0276b40:  08 42 e5 d0   adrp	x8, 0x19aab8000
+0x1d0276b44:  01 c9 2c 91   add	x1, x8, #0xb32 ; stringWithFormat:
+0x1d0276b48:  e2 0f 00 a9   stp	x2, x3, [sp]
+0x1d0276b4c:  42 7b 0e f0   adrp	x2, 0x1ed1e1000
+0x1d0276b50:  42 80 00 91   add	x2, x2, #0x20 ; "%@.%@"
+0x1d0276b54:  16 7a 27 96   bl	j__objc_msgSend
+0x1d0276b58:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x1d0276b5c:  ff 83 00 91   add	sp, sp, #0x20
+0x1d0276b60:  c0 03 5f d6   ret
+

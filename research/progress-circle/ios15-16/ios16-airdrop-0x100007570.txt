@@ -1,0 +1,86 @@
+
+sub_100007570:
+0x100007570:  ff 83 04 d1   sub	sp, sp, #0x120
+0x100007574:  fc 6f 0d a9   stp	x28, x27, [sp, #0xd0]
+0x100007578:  f8 5f 0e a9   stp	x24, x23, [sp, #0xe0]
+0x10000757c:  f6 57 0f a9   stp	x22, x21, [sp, #0xf0]
+0x100007580:  f4 4f 10 a9   stp	x20, x19, [sp, #0x100]
+0x100007584:  fd 7b 11 a9   stp	fp, lr, [sp, #0x110]
+0x100007588:  fd 43 04 91   add	fp, sp, #0x110
+0x10000758c:  f3 03 00 aa   mov	x19, x0
+0x100007590:  1f 20 03 d5   nop
+0x100007594:  28 61 08 58   ldr	x8, 0x1000181b8 ; __got.___stack_chk_guard
+0x100007598:  08 01 40 f9   ldr	x8, [x8]
+0x10000759c:  a8 83 1b f8   stur	x8, [fp, #-0x48]
+0x1000075a0:  1f 20 03 d5   nop
+0x1000075a4:  b4 c7 0b 98   ldrsw	x20, 0x10001ee98
+0x1000075a8:  02 68 74 f8   ldr	x2, [x0, x20]
+0x1000075ac:  e2 00 00 b4   cbz	x2, loc_1000075c8 ; ⤵ 0x1c
+0x1000075b0:  1f 20 03 d5   nop
+0x1000075b4:  a0 be 0b 58   ldr	x0, 0x10001ed88 ; class_NSProgress
+0x1000075b8:  b2 1c 00 94   bl	j__objc_msgSend(x0, "_removeSubscriber:")
+0x1000075bc:  68 6a 74 f8   ldr	x8, [x19, x20]
+0x1000075c0:  7f 6a 34 f8   str	xzr, [x19, x20]
+0x1000075c4:  e5 1b 00 94   bl	j__objc_release_x8
+0x1000075c8:  ; loc_1000075c8
+0x1000075c8:  00 e4 00 4f   movi	v0.16b, #0
+0x1000075cc:  e0 03 01 ad   stp	q0, q0, [sp, #0x20]
+0x1000075d0:  e0 03 00 ad   stp	q0, q0, [sp]
+0x1000075d4:  1f 20 03 d5   nop
+0x1000075d8:  36 c4 0b 98   ldrsw	x22, 0x10001ee5c
+0x1000075dc:  60 6a 76 f8   ldr	x0, [x19, x22]
+0x1000075e0:  a8 1d 00 94   bl	j__objc_msgSend(x0, "allKeys")
+0x1000075e4:  9b 1b 00 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1000075e8:  f4 03 00 aa   mov	x20, x0
+0x1000075ec:  e2 03 00 91   mov	x2, sp
+0x1000075f0:  e3 23 01 91   add	x3, sp, #0x48
+0x1000075f4:  04 02 80 52   mov	w4, #0x10
+0x1000075f8:  f2 1e 00 94   bl	j__objc_msgSend(x0, "countByEnumeratingWithState:objects:count:")
+0x1000075fc:  20 03 00 b4   cbz	x0, loc_100007660 ; ⤵ 0x64
+0x100007600:  f5 03 00 aa   mov	x21, x0
+0x100007604:  e8 0b 40 f9   ldr	x8, [sp, #0x10]
+0x100007608:  17 01 40 f9   ldr	x23, [x8]
+0x10000760c:  ; loc_10000760c
+0x10000760c:  18 00 80 d2   mov	x24, #0
+0x100007610:  ; loc_100007610
+0x100007610:  e8 0b 40 f9   ldr	x8, [sp, #0x10]
+0x100007614:  08 01 40 f9   ldr	x8, [x8]
+0x100007618:  1f 01 17 eb   cmp	x8, x23
+0x10000761c:  60 00 00 54   b.eq	loc_100007628 ; ⤵ 0xc
+0x100007620:  e0 03 14 aa   mov	x0, x20
+0x100007624:  94 1b 00 94   bl	j__objc_enumerationMutation
+0x100007628:  ; loc_100007628
+0x100007628:  e8 07 40 f9   ldr	x8, [sp, #0x8]
+0x10000762c:  02 79 78 f8   ldr	x2, [x8, x24, lsl #0x3]
+0x100007630:  e0 03 13 aa   mov	x0, x19
+0x100007634:  53 27 00 94   bl	j__objc_msgSend(x0, "unpublishedProgressForPersonWithRealName:")
+0x100007638:  18 07 00 91   add	x24, x24, #0x1
+0x10000763c:  bf 02 18 eb   cmp	x21, x24
+0x100007640:  81 fe ff 54   b.ne	loc_100007610 ; ⤴ -0x30
+0x100007644:  e2 03 00 91   mov	x2, sp
+0x100007648:  e3 23 01 91   add	x3, sp, #0x48
+0x10000764c:  e0 03 14 aa   mov	x0, x20
+0x100007650:  04 02 80 52   mov	w4, #0x10
+0x100007654:  db 1e 00 94   bl	j__objc_msgSend(x0, "countByEnumeratingWithState:objects:count:")
+0x100007658:  f5 03 00 aa   mov	x21, x0
+0x10000765c:  80 fd ff b5   cbnz	x0, loc_10000760c ; ⤴ -0x50
+0x100007660:  ; loc_100007660
+0x100007660:  a3 1b 00 94   bl	j__objc_release_x20
+0x100007664:  60 6a 76 f8   ldr	x0, [x19, x22]
+0x100007668:  ce 22 00 94   bl	j__objc_msgSend(x0, "removeAllObjects")
+0x10000766c:  a8 83 5b f8   ldur	x8, [fp, #-0x48]
+0x100007670:  1f 20 03 d5   nop
+0x100007674:  29 5a 08 58   ldr	x9, 0x1000181b8 ; __got.___stack_chk_guard
+0x100007678:  29 01 40 f9   ldr	x9, [x9]
+0x10000767c:  3f 01 08 eb   cmp	x9, x8
+0x100007680:  01 01 00 54   b.ne	loc_1000076a0 ; ⤵ 0x20
+0x100007684:  fd 7b 51 a9   ldp	fp, lr, [sp, #0x110]
+0x100007688:  f4 4f 50 a9   ldp	x20, x19, [sp, #0x100]
+0x10000768c:  f6 57 4f a9   ldp	x22, x21, [sp, #0xf0]
+0x100007690:  f8 5f 4e a9   ldp	x24, x23, [sp, #0xe0]
+0x100007694:  fc 6f 4d a9   ldp	x28, x27, [sp, #0xd0]
+0x100007698:  ff 83 04 91   add	sp, sp, #0x120
+0x10000769c:  c0 03 5f d6   ret
+0x1000076a0:  ; loc_1000076a0
+0x1000076a0:  27 1b 00 94   bl	j____stack_chk_fail
+

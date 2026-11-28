@@ -1,0 +1,4 @@
+645b7abcf74abfe724a8dd5ad46ccd99b498da2a91e57d299a81b4d6edf946bd  .build/ios18-static/sender-audit/binaries/DeviceDiscoveryUI
+47c6c74e070d32ffe447d91ba661021b09043e75e81b3daba2e6fc66fbb7a71d  .build/progress-circle-static18-27/ios27-extracted/DeviceDiscoveryUI
+e0a29a6d00e601e4a391793b2a81034136fb65fd3edc624a32a40929727e2d19  .build/ios18-static/sender-audit/binaries/ShareSheet
+f64fe85079a093c70fc62a5d1f21e3c49b94116315112ca9a33e378a3287d662  .build/ios27-static/27.0-release/filesystem/24A437__iPhone17,3/System/Library/PrivateFrameworks/Sharing.framework/PlugIns/AirDrop.appex/AirDrop

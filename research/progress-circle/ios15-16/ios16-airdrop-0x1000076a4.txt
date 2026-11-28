@@ -1,0 +1,128 @@
+
+sub_1000076a4:
+0x1000076a4:  ff 03 05 d1   sub	sp, sp, #0x140
+0x1000076a8:  fc 6f 0e a9   stp	x28, x27, [sp, #0xe0]
+0x1000076ac:  fa 67 0f a9   stp	x26, x25, [sp, #0xf0]
+0x1000076b0:  f8 5f 10 a9   stp	x24, x23, [sp, #0x100]
+0x1000076b4:  f6 57 11 a9   stp	x22, x21, [sp, #0x110]
+0x1000076b8:  f4 4f 12 a9   stp	x20, x19, [sp, #0x120]
+0x1000076bc:  fd 7b 13 a9   stp	fp, lr, [sp, #0x130]
+0x1000076c0:  fd c3 04 91   add	fp, sp, #0x130
+0x1000076c4:  f4 03 03 aa   mov	x20, x3
+0x1000076c8:  f5 03 00 aa   mov	x21, x0
+0x1000076cc:  1f 20 03 d5   nop
+0x1000076d0:  48 57 08 58   ldr	x8, 0x1000181b8 ; __got.___stack_chk_guard
+0x1000076d4:  08 01 40 f9   ldr	x8, [x8]
+0x1000076d8:  a8 03 1a f8   stur	x8, [fp, #-0x60]
+0x1000076dc:  b7 1b 00 94   bl	j__objc_retain_x2
+0x1000076e0:  f3 03 00 aa   mov	x19, x0
+0x1000076e4:  b8 1b 00 94   bl	j__objc_retain_x20
+0x1000076e8:  f4 03 00 aa   mov	x20, x0
+0x1000076ec:  1f 20 03 d5   nop
+0x1000076f0:  68 bb 0b 98   ldrsw	x8, 0x10001ee5c
+0x1000076f4:  a0 6a 68 f8   ldr	x0, [x21, x8]
+0x1000076f8:  f3 07 00 f9   str	x19, [sp, #0x8]
+0x1000076fc:  e2 03 13 aa   mov	x2, x19
+0x100007700:  e3 03 14 aa   mov	x3, x20
+0x100007704:  bf 24 00 94   bl	j__objc_msgSend(x0, "setObject:forKeyedSubscript:")
+0x100007708:  00 e4 00 4f   movi	v0.16b, #0
+0x10000770c:  e0 83 01 ad   stp	q0, q0, [sp, #0x30]
+0x100007710:  e0 83 00 ad   stp	q0, q0, [sp, #0x10]
+0x100007714:  f5 03 00 f9   str	x21, [sp]
+0x100007718:  e0 03 15 aa   mov	x0, x21
+0x10000771c:  29 1e 00 94   bl	j__objc_msgSend(x0, "collectionView")
+0x100007720:  4c 1b 00 94   bl	j__objc_claimAutoreleasedReturnValue
+0x100007724:  f7 03 00 aa   mov	x23, x0
+0x100007728:  86 27 00 94   bl	j__objc_msgSend(x0, "visibleCells")
+0x10000772c:  49 1b 00 94   bl	j__objc_claimAutoreleasedReturnValue
+0x100007730:  f6 03 00 aa   mov	x22, x0
+0x100007734:  77 1b 00 94   bl	j__objc_release_x23
+0x100007738:  e2 43 00 91   add	x2, sp, #0x10
+0x10000773c:  e3 43 01 91   add	x3, sp, #0x50
+0x100007740:  e0 03 16 aa   mov	x0, x22
+0x100007744:  04 02 80 52   mov	w4, #0x10
+0x100007748:  9e 1e 00 94   bl	j__objc_msgSend(x0, "countByEnumeratingWithState:objects:count:")
+0x10000774c:  c0 05 00 b4   cbz	x0, loc_100007804 ; ⤵ 0xb8
+0x100007750:  f7 03 00 aa   mov	x23, x0
+0x100007754:  e8 13 40 f9   ldr	x8, [sp, #0x20]
+0x100007758:  1c 01 40 f9   ldr	x28, [x8]
+0x10000775c:  b5 00 00 f0   adrp	x21, 0x10001e000
+0x100007760:  ; loc_100007760
+0x100007760:  13 00 80 d2   mov	x19, #0
+0x100007764:  ; loc_100007764
+0x100007764:  e8 13 40 f9   ldr	x8, [sp, #0x20]
+0x100007768:  08 01 40 f9   ldr	x8, [x8]
+0x10000776c:  1f 01 1c eb   cmp	x8, x28
+0x100007770:  60 00 00 54   b.eq	loc_10000777c ; ⤵ 0xc
+0x100007774:  e0 03 16 aa   mov	x0, x22
+0x100007778:  3f 1b 00 94   bl	j__objc_enumerationMutation
+0x10000777c:  ; loc_10000777c
+0x10000777c:  e8 0f 40 f9   ldr	x8, [sp, #0x18]
+0x100007780:  18 79 73 f8   ldr	x24, [x8, x19, lsl #0x3]
+0x100007784:  a0 5a 46 f9   ldr	x0, [x21, #0xcb0]
+0x100007788:  47 1b 00 94   bl	j__objc_opt_class
+0x10000778c:  e1 03 00 aa   mov	x1, x0
+0x100007790:  e0 03 18 aa   mov	x0, x24
+0x100007794:  47 1b 00 94   bl	j__objc_opt_isKindOfClass
+0x100007798:  20 02 00 36   tbz	w0, #0, loc_1000077dc ; ⤵ 0x44
+0x10000779c:  e0 03 18 aa   mov	x0, x24
+0x1000077a0:  f8 21 00 94   bl	j__objc_msgSend(x0, "person")
+0x1000077a4:  2b 1b 00 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1000077a8:  f9 03 00 aa   mov	x25, x0
+0x1000077ac:  55 22 00 94   bl	j__objc_msgSend(x0, "realName")
+0x1000077b0:  28 1b 00 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1000077b4:  fa 03 00 aa   mov	x26, x0
+0x1000077b8:  e2 03 14 aa   mov	x2, x20
+0x1000077bc:  61 20 00 94   bl	j__objc_msgSend(x0, "isEqualToString:")
+0x1000077c0:  fb 03 00 aa   mov	x27, x0
+0x1000077c4:  5c 1b 00 94   bl	j__objc_release_x26
+0x1000077c8:  9b 00 00 34   cbz	w27, loc_1000077d8 ; ⤵ 0x10
+0x1000077cc:  e0 03 18 aa   mov	x0, x24
+0x1000077d0:  e2 07 40 f9   ldr	x2, [sp, #0x8]
+0x1000077d4:  9b 24 00 94   bl	j__objc_msgSend(x0, "setProgress:")
+0x1000077d8:  ; loc_1000077d8
+0x1000077d8:  54 1b 00 94   bl	j__objc_release_x25
+0x1000077dc:  ; loc_1000077dc
+0x1000077dc:  73 06 00 91   add	x19, x19, #0x1
+0x1000077e0:  ff 02 13 eb   cmp	x23, x19
+0x1000077e4:  01 fc ff 54   b.ne	loc_100007764 ; ⤴ -0x80
+0x1000077e8:  e2 43 00 91   add	x2, sp, #0x10
+0x1000077ec:  e3 43 01 91   add	x3, sp, #0x50
+0x1000077f0:  e0 03 16 aa   mov	x0, x22
+0x1000077f4:  04 02 80 52   mov	w4, #0x10
+0x1000077f8:  72 1e 00 94   bl	j__objc_msgSend(x0, "countByEnumeratingWithState:objects:count:")
+0x1000077fc:  f7 03 00 aa   mov	x23, x0
+0x100007800:  00 fb ff b5   cbnz	x0, loc_100007760 ; ⤴ -0xa0
+0x100007804:  ; loc_100007804
+0x100007804:  40 1b 00 94   bl	j__objc_release_x22
+0x100007808:  e0 03 40 f9   ldr	x0, [sp]
+0x10000780c:  05 21 00 94   bl	j__objc_msgSend(x0, "magicHeadVC")
+0x100007810:  10 1b 00 94   bl	j__objc_claimAutoreleasedReturnValue
+0x100007814:  f5 03 00 aa   mov	x21, x0
+0x100007818:  f3 07 40 f9   ldr	x19, [sp, #0x8]
+0x10000781c:  a0 00 00 b4   cbz	x0, loc_100007830 ; ⤵ 0x14
+0x100007820:  e0 03 15 aa   mov	x0, x21
+0x100007824:  e2 03 13 aa   mov	x2, x19
+0x100007828:  e3 03 14 aa   mov	x3, x20
+0x10000782c:  3d 26 00 94   bl	j__objc_msgSend(x0, "subscribedProgress:forPersonWithRealName:")
+0x100007830:  ; loc_100007830
+0x100007830:  32 1b 00 94   bl	j__objc_release_x21
+0x100007834:  2e 1b 00 94   bl	j__objc_release_x20
+0x100007838:  2a 1b 00 94   bl	j__objc_release_x19
+0x10000783c:  a8 03 5a f8   ldur	x8, [fp, #-0x60]
+0x100007840:  1f 20 03 d5   nop
+0x100007844:  a9 4b 08 58   ldr	x9, 0x1000181b8 ; __got.___stack_chk_guard
+0x100007848:  29 01 40 f9   ldr	x9, [x9]
+0x10000784c:  3f 01 08 eb   cmp	x9, x8
+0x100007850:  21 01 00 54   b.ne	loc_100007874 ; ⤵ 0x24
+0x100007854:  fd 7b 53 a9   ldp	fp, lr, [sp, #0x130]
+0x100007858:  f4 4f 52 a9   ldp	x20, x19, [sp, #0x120]
+0x10000785c:  f6 57 51 a9   ldp	x22, x21, [sp, #0x110]
+0x100007860:  f8 5f 50 a9   ldp	x24, x23, [sp, #0x100]
+0x100007864:  fa 67 4f a9   ldp	x26, x25, [sp, #0xf0]
+0x100007868:  fc 6f 4e a9   ldp	x28, x27, [sp, #0xe0]
+0x10000786c:  ff 03 05 91   add	sp, sp, #0x140
+0x100007870:  c0 03 5f d6   ret
+0x100007874:  ; loc_100007874
+0x100007874:  b2 1a 00 94   bl	j____stack_chk_fail
+

@@ -1,0 +1,52 @@
+
+-[SFAirDropActivityViewController subscribeToProgresses]:
+0x1edf2e678:  ff 83 01 d1   sub	sp, sp, #0x60
+0x1edf2e67c:  f6 57 03 a9   stp	x22, x21, [sp, #0x30]
+0x1edf2e680:  f4 4f 04 a9   stp	x20, x19, [sp, #0x40]
+0x1edf2e684:  fd 7b 05 a9   stp	fp, lr, [sp, #0x50]
+0x1edf2e688:  fd 43 01 91   add	fp, sp, #0x50
+0x1edf2e68c:  a8 f0 11 b0   adrp	x8, 0x211d43000
+0x1edf2e690:  16 f9 81 b9   ldrsw	x22, [x8, #0x1f8] ; _OBJC_IVAR_$_SFAirDropActivityViewController._progressToken
+0x1edf2e694:  08 68 76 f8   ldr	x8, [x0, x22]
+0x1edf2e698:  68 04 00 b5   cbnz	x8, loc_1edf2e724 ; ⤵ 0x8c
+0x1edf2e69c:  f3 03 00 aa   mov	x19, x0
+0x1edf2e6a0:  a8 f0 11 90   adrp	x8, 0x211d42000
+0x1edf2e6a4:  14 25 46 f9   ldr	x20, [x8, #0xc48] ; NSProgress
+0x1edf2e6a8:  a8 f0 11 b0   adrp	x8, 0x211d43000
+0x1edf2e6ac:  08 f1 80 b9   ldrsw	x8, [x8, #0xf0] ; _OBJC_IVAR_$_SFAirDropActivityViewController._sendingAppBundleID
+0x1edf2e6b0:  02 68 68 f8   ldr	x2, [x0, x8]
+0x1edf2e6b4:  a8 f0 11 b0   adrp	x8, 0x211d43000
+0x1edf2e6b8:  08 11 81 b9   ldrsw	x8, [x8, #0x110] ; _OBJC_IVAR_$_SFAirDropActivityViewController._sessionID
+0x1edf2e6bc:  03 68 68 f8   ldr	x3, [x0, x8]
+0x1edf2e6c0:  e0 03 14 aa   mov	x0, x20
+0x1edf2e6c4:  17 e9 00 94   bl	j__objc_msgSend(x0, "sf_publishingKeyForApp:sessionID:")
+0x1edf2e6c8:  2f a4 3d 95   bl	_objc_claimAutoreleasedReturnValue_stub
+0x1edf2e6cc:  f5 03 00 aa   mov	x21, x0
+0x1edf2e6d0:  a8 bf 10 90   adrp	x8, 0x20f722000
+0x1edf2e6d4:  08 c1 41 f9   ldr	x8, [x8, #0x380] ; _ptr._OBJC_CLASS_$___NSStackBlock__
+0x1edf2e6d8:  e8 07 00 f9   str	x8, [sp, #0x8]
+0x1edf2e6dc:  e8 00 00 b0   adrp	x8, 0x1edf4b000
+0x1edf2e6e0:  00 89 44 fd   ldr	d0, [x8, #0x910]
+0x1edf2e6e4:  08 00 00 90   adrp	x8, 0x1edf2e000
+0x1edf2e6e8:  08 e1 1c 91   add	x8, x8, #0x738 ; ___56-[SFAirDropActivityViewController subscribeToProgresses]_block_invoke
+0x1edf2e6ec:  e0 0b 00 fd   str	d0, [sp, #0x10]
+0x1edf2e6f0:  29 bd 0f d0   adrp	x9, 0x20d6d4000
+0x1edf2e6f4:  29 e1 05 91   add	x9, x9, #0x178 ; data_20d6d4178 (SharingUI/__DATA_CONST.__const)
+0x1edf2e6f8:  e8 a7 01 a9   stp	x8, x9, [sp, #0x18]
+0x1edf2e6fc:  f3 17 00 f9   str	x19, [sp, #0x28]
+0x1edf2e700:  e3 23 00 91   add	x3, sp, #0x8
+0x1edf2e704:  e0 03 14 aa   mov	x0, x20
+0x1edf2e708:  e2 03 15 aa   mov	x2, x21
+0x1edf2e70c:  0d c8 00 94   bl	j__objc_msgSend(x0, "_addSubscriberForCategory:usingPublishingHandler:")
+0x1edf2e710:  1d a4 3d 95   bl	_objc_claimAutoreleasedReturnValue_stub
+0x1edf2e714:  68 6a 76 f8   ldr	x8, [x19, x22]
+0x1edf2e718:  60 6a 36 f8   str	x0, [x19, x22]
+0x1edf2e71c:  68 a4 3d 95   bl	_objc_release_x8_stub
+0x1edf2e720:  4f a4 3d 95   bl	_objc_release_x21_stub
+0x1edf2e724:  ; loc_1edf2e724
+0x1edf2e724:  fd 7b 45 a9   ldp	fp, lr, [sp, #0x50]
+0x1edf2e728:  f4 4f 44 a9   ldp	x20, x19, [sp, #0x40]
+0x1edf2e72c:  f6 57 43 a9   ldp	x22, x21, [sp, #0x30]
+0x1edf2e730:  ff 83 01 91   add	sp, sp, #0x60
+0x1edf2e734:  c0 03 5f d6   ret
+

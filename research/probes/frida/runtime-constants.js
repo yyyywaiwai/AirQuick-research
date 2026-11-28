@@ -1,0 +1,3 @@
+for(const n of ['kSFOperationSessionIDKey','kSFOperationFilesKey','kSFOperationFileNameKey','kSFOperationItemsKey','kSFOperationSenderIDKey','kSFOperationSenderComputerNameKey','kSFOperationTotalBytesKey','kSFOperationBytesCopiedKey','kSFOperationErrorKey','kSFOperationDestinationURLKey']){let p=Module.findGlobalExportByName(n);if(p)send({n,value:new ObjC.Object(p.readPointer()).toString()});}
+const m=Process.getModuleByName('sharingd');for(const off of [0x1e0,0x1d0,0x1c0,0x1c8,0x1d8]){let p=m.base.add(0x104887000-0x104000000+off);send({off,p:p.toString()});}
+for(const c of ['SFAirDropNode','SDAirDropSession'])send({c,ivars:ObjC.classes[c]?.$ownMethods.filter(m=>/Notification|Progress|init/.test(m))});

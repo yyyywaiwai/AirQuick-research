@@ -1,0 +1,67 @@
+
+-[UIAirDropGroupActivityCell _updateProgress:animated:]:
+0x19e8b6394:  ff 03 02 d1   sub	sp, sp, #0x80
+0x19e8b6398:  e9 23 04 6d   stp	d9, d8, [sp, #0x40]
+0x19e8b639c:  f6 57 05 a9   stp	x22, x21, [sp, #0x50]
+0x19e8b63a0:  f4 4f 06 a9   stp	x20, x19, [sp, #0x60]
+0x19e8b63a4:  fd 7b 07 a9   stp	fp, lr, [sp, #0x70]
+0x19e8b63a8:  fd c3 01 91   add	fp, sp, #0x70
+0x19e8b63ac:  f4 03 02 aa   mov	x20, x2
+0x19e8b63b0:  08 40 60 1e   fmov	d8, d0
+0x19e8b63b4:  f3 03 00 aa   mov	x19, x0
+0x19e8b63b8:  7a 40 03 94   bl	_objc_msgSend$stateBeingRestored
+0x19e8b63bc:  f5 03 00 aa   mov	x21, x0
+0x19e8b63c0:  ff 1f 00 f9   str	xzr, [sp, #0x38]
+0x19e8b63c4:  e0 e3 00 91   add	x0, sp, #0x38
+0x19e8b63c8:  e1 03 13 aa   mov	x1, x19
+0x19e8b63cc:  bb c4 f3 94   bl	_objc_initWeak_stub
+0x19e8b63d0:  e0 03 13 aa   mov	x0, x19
+0x19e8b63d4:  4b 02 03 94   bl	_objc_msgSend$circleProgressView
+0x19e8b63d8:  9a c4 f3 94   bl	_objc_claimAutoreleasedReturnValue_stub
+0x19e8b63dc:  f3 03 00 aa   mov	x19, x0
+0x19e8b63e0:  95 02 35 0a   bic	w21, w20, w21
+0x19e8b63e4:  c8 1e 1e f0   adrp	x8, 0x1dac91000
+0x19e8b63e8:  08 61 47 f9   ldr	x8, [x8, #0xec0] ; _ptr._OBJC_CLASS_$___NSStackBlock__
+0x19e8b63ec:  e8 03 00 f9   str	x8, [sp]
+0x19e8b63f0:  e8 03 00 90   adrp	x8, 0x19e932000
+0x19e8b63f4:  00 d9 47 fd   ldr	d0, [x8, #0xfb0]
+0x19e8b63f8:  e0 07 00 fd   str	d0, [sp, #0x8]
+0x19e8b63fc:  08 00 00 90   adrp	x8, 0x19e8b6000
+0x19e8b6400:  08 41 12 91   add	x8, x8, #0x490 ; ___55-[UIAirDropGroupActivityCell _updateProgress:animated:]_block_invoke
+0x19e8b6404:  69 62 1c d0   adrp	x9, 0x1d7504000
+0x19e8b6408:  29 01 3b 91   add	x9, x9, #0xec0 ; data_1d7504ec0 (ShareSheet/__DATA_CONST.__const)
+0x19e8b640c:  e8 27 01 a9   stp	x8, x9, [sp, #0x10]
+0x19e8b6410:  e8 03 00 91   mov	x8, sp
+0x19e8b6414:  14 81 00 91   add	x20, x8, #0x20
+0x19e8b6418:  e1 e3 00 91   add	x1, sp, #0x38
+0x19e8b641c:  e0 03 14 aa   mov	x0, x20
+0x19e8b6420:  8b c4 f3 94   bl	_objc_copyWeak_stub
+0x19e8b6424:  e8 17 00 fd   str	d8, [sp, #0x28]
+0x19e8b6428:  f5 c3 00 39   strb	w21, [sp, #0x30]
+0x19e8b642c:  e3 03 00 91   mov	x3, sp
+0x19e8b6430:  e0 03 13 aa   mov	x0, x19
+0x19e8b6434:  00 41 60 1e   fmov	d0, d8
+0x19e8b6438:  e2 03 15 aa   mov	x2, x21
+0x19e8b643c:  81 37 03 94   bl	_objc_msgSend$setProgress:animated:completion:
+0x19e8b6440:  bf c4 f3 94   bl	_objc_release_x19_stub
+0x19e8b6444:  e0 03 14 aa   mov	x0, x20
+0x19e8b6448:  84 c4 f3 94   bl	_objc_destroyWeak_stub
+0x19e8b644c:  e0 e3 00 91   add	x0, sp, #0x38
+0x19e8b6450:  82 c4 f3 94   bl	_objc_destroyWeak_stub
+0x19e8b6454:  fd 7b 47 a9   ldp	fp, lr, [sp, #0x70]
+0x19e8b6458:  f4 4f 46 a9   ldp	x20, x19, [sp, #0x60]
+0x19e8b645c:  f6 57 45 a9   ldp	x22, x21, [sp, #0x50]
+0x19e8b6460:  e9 23 44 6d   ldp	d9, d8, [sp, #0x40]
+0x19e8b6464:  ff 03 02 91   add	sp, sp, #0x80
+0x19e8b6468:  c0 03 5f d6   ret
+0x19e8b646c:  f3 03 00 aa   mov	x19, x0
+0x19e8b6470:  e0 03 14 aa   mov	x0, x20
+0x19e8b6474:  79 c4 f3 94   bl	_objc_destroyWeak_stub
+0x19e8b6478:  02 00 00 14   b	loc_19e8b6480 ; ⤵ 0x8
+0x19e8b647c:  f3 03 00 aa   mov	x19, x0
+0x19e8b6480:  ; loc_19e8b6480
+0x19e8b6480:  e0 e3 00 91   add	x0, sp, #0x38
+0x19e8b6484:  75 c4 f3 94   bl	_objc_destroyWeak_stub
+0x19e8b6488:  e0 03 13 aa   mov	x0, x19
+0x19e8b648c:  e6 c3 f3 94   bl	__Unwind_Resume_stub
+

@@ -1,0 +1,253 @@
+sil_stage canonical
+
+import Builtin
+import Swift
+import SwiftShims
+
+import Foundation
+
+import SwiftUI
+
+import Sharing
+
+import DeviceDiscoveryUI
+
+@_cdecl("aq_probe")
+public func aqProbe(_ raw: UnsafeRawPointer, _ endpointString: UnsafePointer<Int8>, _ transferString: UnsafePointer<Int8>, _ progress: Double)
+
+// @objc aqProbe(_:_:_:_:)
+// Isolation: unspecified
+sil [thunk] [asmname "aq_probe"] @$s7AQProbe7aqProbeyySV_SPys4Int8VGAESdtFTo : $@convention(c) (UnsafeRawPointer, UnsafePointer<Int8>, UnsafePointer<Int8>, Double) -> () {
+// %0                                             // user: %5
+// %1                                             // user: %5
+// %2                                             // user: %5
+// %3                                             // user: %5
+bb0(%0 : $UnsafeRawPointer, %1 : $UnsafePointer<Int8>, %2 : $UnsafePointer<Int8>, %3 : $Double):
+  // function_ref aqProbe(_:_:_:_:)
+  %4 = function_ref @$s7AQProbe7aqProbeyySV_SPys4Int8VGAESdtF : $@convention(thin) (UnsafeRawPointer, UnsafePointer<Int8>, UnsafePointer<Int8>, Double) -> () // user: %5
+  %5 = apply %4(%0, %1, %2, %3) : $@convention(thin) (UnsafeRawPointer, UnsafePointer<Int8>, UnsafePointer<Int8>, Double) -> () // user: %6
+  return %5                                       // id: %6
+} // end sil function '$s7AQProbe7aqProbeyySV_SPys4Int8VGAESdtFTo'
+
+// aqProbe(_:_:_:_:)
+// Isolation: unspecified
+sil @$s7AQProbe7aqProbeyySV_SPys4Int8VGAESdtF : $@convention(thin) (UnsafeRawPointer, UnsafePointer<Int8>, UnsafePointer<Int8>, Double) -> () {
+// %0 "raw"                                       // users: %89, %4
+// %1 "endpointString"                            // users: %13, %5
+// %2 "transferString"                            // users: %30, %6
+// %3 "progress"                                  // users: %48, %7
+bb0(%0 : $UnsafeRawPointer, %1 : $UnsafePointer<Int8>, %2 : $UnsafePointer<Int8>, %3 : $Double):
+  debug_value %0, let, name "raw", argno 1        // id: %4
+  debug_value %1, let, name "endpointString", argno 2 // id: %5
+  debug_value %2, let, name "transferString", argno 3 // id: %6
+  debug_value %3, let, name "progress", argno 4   // id: %7
+  %8 = alloc_stack [lexical] [var_decl] $UUID, let, name "endpoint" // users: %106, %105, %96, %39, %38, %23, %20
+  %9 = alloc_stack $Optional<UUID>                // users: %24, %22, %19, %18, %17, %15
+  %10 = metatype $@thin UUID.Type                 // user: %15
+  %11 = metatype $@thin String.Type               // user: %13
+  // function_ref String.init(cString:)
+  %12 = function_ref @$sSS7cStringSSSPys4Int8VG_tcfC : $@convention(method) (UnsafePointer<Int8>, @thin String.Type) -> @owned String // user: %13
+  %13 = apply %12(%1, %11) : $@convention(method) (UnsafePointer<Int8>, @thin String.Type) -> @owned String // users: %16, %15
+  // function_ref UUID.init(uuidString:)
+  %14 = function_ref @$s10Foundation4UUIDV10uuidStringACSgSSh_tcfC : $@convention(method) (@guaranteed String, @thin UUID.Type) -> @out Optional<UUID> // user: %15
+  %15 = apply %14(%9, %13, %10) : $@convention(method) (@guaranteed String, @thin UUID.Type) -> @out Optional<UUID>
+  release_value %13                               // id: %16
+  switch_enum_addr %9, case #Optional.some!enumelt: bb2, case #Optional.none!enumelt: bb1 // id: %17
+
+bb1:                                              // Preds: bb0
+  destroy_addr %9                                 // id: %18
+  dealloc_stack %9                                // id: %19
+  dealloc_stack %8                                // id: %20
+  br bb5                                          // id: %21
+
+bb2:                                              // Preds: bb0
+  %22 = unchecked_inplace_enum_data_addr %9, #Optional.some!enumelt // user: %23
+  copy_addr [take] %22 to [init] %8               // id: %23
+  dealloc_stack %9                                // id: %24
+  %25 = alloc_stack [lexical] [var_decl] $UUID, let, name "transfer" // users: %104, %103, %81, %42, %37
+  %26 = alloc_stack $Optional<UUID>               // users: %43, %41, %36, %35, %34, %32
+  %27 = metatype $@thin UUID.Type                 // user: %32
+  %28 = metatype $@thin String.Type               // user: %30
+  // function_ref String.init(cString:)
+  %29 = function_ref @$sSS7cStringSSSPys4Int8VG_tcfC : $@convention(method) (UnsafePointer<Int8>, @thin String.Type) -> @owned String // user: %30
+  %30 = apply %29(%2, %28) : $@convention(method) (UnsafePointer<Int8>, @thin String.Type) -> @owned String // users: %33, %32
+  // function_ref UUID.init(uuidString:)
+  %31 = function_ref @$s10Foundation4UUIDV10uuidStringACSgSSh_tcfC : $@convention(method) (@guaranteed String, @thin UUID.Type) -> @out Optional<UUID> // user: %32
+  %32 = apply %31(%26, %30, %27) : $@convention(method) (@guaranteed String, @thin UUID.Type) -> @out Optional<UUID>
+  release_value %30                               // id: %33
+  switch_enum_addr %26, case #Optional.some!enumelt: bb4, case #Optional.none!enumelt: bb3 // id: %34
+
+bb3:                                              // Preds: bb2
+  destroy_addr %26                                // id: %35
+  dealloc_stack %26                               // id: %36
+  dealloc_stack %25                               // id: %37
+  destroy_addr %8                                 // id: %38
+  dealloc_stack %8                                // id: %39
+  br bb5                                          // id: %40
+
+bb4:                                              // Preds: bb2
+  %41 = unchecked_inplace_enum_data_addr %26, #Optional.some!enumelt // user: %42
+  copy_addr [take] %41 to [init] %25              // id: %42
+  dealloc_stack %26                               // id: %43
+  %44 = alloc_stack [lexical] [var_decl] $_DDNodeDecoration.Kind, let, name "kind" // users: %102, %101, %68, %64, %45
+  %45 = init_enum_data_addr %44, #_DDNodeDecoration.Kind.transferring!enumelt // user: %63
+  %46 = integer_literal $Builtin.Int1, -1         // user: %47
+  %47 = struct $Bool (%46)                        // user: %62
+  %48 = enum $Optional<Double>, #Optional.some!enumelt, %3 // user: %62
+  %49 = string_literal utf8 ""                    // user: %54
+  %50 = integer_literal $Builtin.Word, 0          // user: %54
+  %51 = integer_literal $Builtin.Int1, -1         // user: %54
+  %52 = metatype $@thin String.Type               // user: %54
+  // function_ref String.init(_builtinStringLiteral:utf8CodeUnitCount:isASCII:)
+  %53 = function_ref @$sSS21_builtinStringLiteral17utf8CodeUnitCount7isASCIISSBp_BwBi1_tcfC : $@convention(method) (Builtin.RawPointer, Builtin.Word, Builtin.Int1, @thin String.Type) -> @owned String // user: %54
+  %54 = apply %53(%49, %50, %51, %52) : $@convention(method) (Builtin.RawPointer, Builtin.Word, Builtin.Int1, @thin String.Type) -> @owned String // user: %62
+  %55 = enum $Optional<Int>, #Optional.none!enumelt // user: %62
+  %56 = integer_literal $Builtin.Int64, 0         // user: %57
+  %57 = struct $Int (%56)                         // user: %62
+  %58 = integer_literal $Builtin.Int64, 0         // user: %59
+  %59 = struct $Int (%58)                         // user: %62
+  // function_ref closure #1 in aqProbe(_:_:_:_:)
+  %60 = function_ref @$s7AQProbe7aqProbeyySV_SPys4Int8VGAESdtFyycfU_ : $@convention(thin) () -> () // user: %61
+  %61 = thin_to_thick_function %60 to $@callee_guaranteed () -> () // user: %62
+  %62 = tuple $(isSending: Bool, progress: Optional<Double>, itemsDescription: String, totalBytes: Optional<Int>, bytesCopied: Int, timeRemainingInSeconds: Int, cancel: @callee_guaranteed () -> ()) (%47, %48, %54, %55, %57, %59, %61) // user: %63
+  store %62 to %45                                // id: %63
+  inject_enum_addr %44, #_DDNodeDecoration.Kind.transferring!enumelt // id: %64
+  %65 = alloc_stack [lexical] [var_decl] $_DDNodeDecoration, let, name "decoration" // users: %100, %99, %96, %86
+  %66 = metatype $@thin _DDNodeDecoration.Type    // user: %86
+  %67 = alloc_stack $_DDNodeDecoration.Kind       // users: %88, %86, %68
+  copy_addr %44 to [init] %67                     // id: %68
+  %69 = metatype $@thin Image.Type                // user: %77
+  %70 = string_literal utf8 "doc.fill"            // user: %75
+  %71 = integer_literal $Builtin.Word, 8          // user: %75
+  %72 = integer_literal $Builtin.Int1, -1         // user: %75
+  %73 = metatype $@thin String.Type               // user: %75
+  // function_ref String.init(_builtinStringLiteral:utf8CodeUnitCount:isASCII:)
+  %74 = function_ref @$sSS21_builtinStringLiteral17utf8CodeUnitCount7isASCIISSBp_BwBi1_tcfC : $@convention(method) (Builtin.RawPointer, Builtin.Word, Builtin.Int1, @thin String.Type) -> @owned String // user: %75
+  %75 = apply %74(%70, %71, %72, %73) : $@convention(method) (Builtin.RawPointer, Builtin.Word, Builtin.Int1, @thin String.Type) -> @owned String // user: %77
+  // function_ref Image.init(systemName:)
+  %76 = function_ref @$s7SwiftUI5ImageV10systemNameACSS_tcfC : $@convention(method) (@owned String, @thin Image.Type) -> @owned Image // user: %77
+  %77 = apply %76(%75, %69) : $@convention(method) (@owned String, @thin Image.Type) -> @owned Image // user: %86
+  %78 = alloc_stack $SFAirDrop.TransferIdentifier // users: %87, %86, %83
+  %79 = metatype $@thin SFAirDrop.TransferIdentifier.Type // user: %83
+  %80 = alloc_stack $UUID                         // users: %84, %83, %81
+  copy_addr %25 to [init] %80                     // id: %81
+  // function_ref SFAirDrop.TransferIdentifier.init(_:)
+  %82 = function_ref @$s7Sharing9SFAirDropO18TransferIdentifierVyAE10Foundation4UUIDVcfC : $@convention(method) (@in UUID, @thin SFAirDrop.TransferIdentifier.Type) -> @out SFAirDrop.TransferIdentifier // user: %83
+  %83 = apply %82(%78, %80, %79) : $@convention(method) (@in UUID, @thin SFAirDrop.TransferIdentifier.Type) -> @out SFAirDrop.TransferIdentifier
+  dealloc_stack %80                               // id: %84
+  // function_ref _DDNodeDecoration.init(_:preview:transferID:)
+  %85 = function_ref @$s17DeviceDiscoveryUI17_DDNodeDecorationV_7preview10transferIDA2C4KindO_05SwiftC05ImageV7Sharing9SFAirDropO18TransferIdentifierVtcfC : $@convention(method) (@in _DDNodeDecoration.Kind, @owned Image, @in SFAirDrop.TransferIdentifier, @thin _DDNodeDecoration.Type) -> @out _DDNodeDecoration // user: %86
+  %86 = apply %85(%65, %67, %77, %78, %66) : $@convention(method) (@in _DDNodeDecoration.Kind, @owned Image, @in SFAirDrop.TransferIdentifier, @thin _DDNodeDecoration.Type) -> @out _DDNodeDecoration
+  dealloc_stack %78                               // id: %87
+  dealloc_stack %67                               // id: %88
+  %89 = struct_extract %0, #UnsafeRawPointer._rawValue // user: %90
+  %90 = pointer_to_address %89 to [strict] $*AirDropDiscoveryView // user: %91
+  %91 = begin_access [read] [unsafe] %90          // users: %94, %93
+  %92 = alloc_stack $AirDropDiscoveryView         // users: %98, %97, %96, %93
+  copy_addr %91 to [init] %92                     // id: %93
+  end_access %91                                  // id: %94
+  // function_ref AirDropDiscoveryView.decorate(_:with:)
+  %95 = function_ref @$s17DeviceDiscoveryUI07AirDropB4ViewV8decorate_4withy10Foundation4UUIDV_AA17_DDNodeDecorationVtF : $@convention(method) (@in_guaranteed UUID, @in_guaranteed _DDNodeDecoration, @in_guaranteed AirDropDiscoveryView) -> () // user: %96
+  %96 = apply %95(%8, %65, %92) : $@convention(method) (@in_guaranteed UUID, @in_guaranteed _DDNodeDecoration, @in_guaranteed AirDropDiscoveryView) -> ()
+  destroy_addr %92                                // id: %97
+  dealloc_stack %92                               // id: %98
+  destroy_addr %65                                // id: %99
+  dealloc_stack %65                               // id: %100
+  destroy_addr %44                                // id: %101
+  dealloc_stack %44                               // id: %102
+  destroy_addr %25                                // id: %103
+  dealloc_stack %25                               // id: %104
+  destroy_addr %8                                 // id: %105
+  dealloc_stack %8                                // id: %106
+  br bb6                                          // id: %107
+
+bb5:                                              // Preds: bb3 bb1
+  br bb6                                          // id: %108
+
+bb6:                                              // Preds: bb4 bb5
+  %109 = tuple ()                                 // user: %110
+  return %109                                     // id: %110
+} // end sil function '$s7AQProbe7aqProbeyySV_SPys4Int8VGAESdtF'
+
+// String.init(cString:)
+// Isolation: unspecified
+sil @$sSS7cStringSSSPys4Int8VG_tcfC : $@convention(method) (UnsafePointer<Int8>, @thin String.Type) -> @owned String
+
+// UUID.init(uuidString:)
+// Isolation: unspecified
+sil [available 6.0] @$s10Foundation4UUIDV10uuidStringACSgSSh_tcfC : $@convention(method) (@guaranteed String, @thin UUID.Type) -> @out Optional<UUID>
+
+// Bool.init(_builtinBooleanLiteral:)
+// Isolation: unspecified
+sil public_external [transparent] [_semantics "bool.literal_init"] @$sSb22_builtinBooleanLiteralSbBi1__tcfC : $@convention(method) (Builtin.Int1, @thin Bool.Type) -> Bool {
+// %0                                             // user: %2
+bb0(%0 : $Builtin.Int1, %1 : $@thin Bool.Type):
+  %2 = struct $Bool (%0)                          // user: %3
+  return %2                                       // id: %3
+} // end sil function '$sSb22_builtinBooleanLiteralSbBi1__tcfC'
+
+// String.init(_builtinStringLiteral:utf8CodeUnitCount:isASCII:)
+// Isolation: unspecified
+sil [heuristic_always_inline] [readonly] [_semantics "string.makeUTF8"] @$sSS21_builtinStringLiteral17utf8CodeUnitCount7isASCIISSBp_BwBi1_tcfC : $@convention(method) (Builtin.RawPointer, Builtin.Word, Builtin.Int1, @thin String.Type) -> @owned String
+
+// Int.init(_builtinIntegerLiteral:)
+// Isolation: unspecified
+sil public_external [transparent] @$sSi22_builtinIntegerLiteralSiBI_tcfC : $@convention(method) (Builtin.IntLiteral, @thin Int.Type) -> Int {
+// %0                                             // user: %2
+bb0(%0 : $Builtin.IntLiteral, %1 : $@thin Int.Type):
+  %2 = builtin "s_to_s_checked_trunc_IntLiteral_Int64"(%0) : $(Builtin.Int64, Builtin.Int1) // user: %3
+  %3 = tuple_extract %2, 0                        // user: %4
+  %4 = struct $Int (%3)                           // user: %5
+  return %4                                       // id: %5
+} // end sil function '$sSi22_builtinIntegerLiteralSiBI_tcfC'
+
+// closure #1 in aqProbe(_:_:_:_:)
+// Isolation: nonisolated
+sil private @$s7AQProbe7aqProbeyySV_SPys4Int8VGAESdtFyycfU_ : $@convention(thin) () -> () {
+bb0:
+  %0 = tuple ()                                   // user: %1
+  return %0                                       // id: %1
+} // end sil function '$s7AQProbe7aqProbeyySV_SPys4Int8VGAESdtFyycfU_'
+
+// Image.init(systemName:)
+// Isolation: unspecified
+sil [available 13.0] @$s7SwiftUI5ImageV10systemNameACSS_tcfC : $@convention(method) (@owned String, @thin Image.Type) -> @owned Image
+
+// SFAirDrop.TransferIdentifier.init(_:)
+// Isolation: unspecified
+sil @$s7Sharing9SFAirDropO18TransferIdentifierVyAE10Foundation4UUIDVcfC : $@convention(method) (@in UUID, @thin SFAirDrop.TransferIdentifier.Type) -> @out SFAirDrop.TransferIdentifier
+
+// _DDNodeDecoration.init(_:preview:transferID:)
+// Isolation: unspecified
+sil @$s17DeviceDiscoveryUI17_DDNodeDecorationV_7preview10transferIDA2C4KindO_05SwiftC05ImageV7Sharing9SFAirDropO18TransferIdentifierVtcfC : $@convention(method) (@in _DDNodeDecoration.Kind, @owned Image, @in SFAirDrop.TransferIdentifier, @thin _DDNodeDecoration.Type) -> @out _DDNodeDecoration
+
+// UnsafeRawPointer.assumingMemoryBound<A>(to:)
+// Isolation: unspecified
+sil public_external [transparent] @$sSV19assumingMemoryBound2toSPyxGxm_tlF : $@convention(method) <T where T : ~Copyable> (@thick T.Type, UnsafeRawPointer) -> UnsafePointer<T> {
+// %1                                             // user: %2
+bb0(%0 : $@thick T.Type, %1 : $UnsafeRawPointer):
+  %2 = struct_extract %1, #UnsafeRawPointer._rawValue // user: %3
+  %3 = struct $UnsafePointer<T> (%2)              // user: %4
+  return %3                                       // id: %4
+} // end sil function '$sSV19assumingMemoryBound2toSPyxGxm_tlF'
+
+// UnsafePointer<>.pointee.unsafeAddressor
+// Isolation: unspecified
+sil shared [transparent] @$sSPsRi_zrlE7pointeexvlu : $@convention(method) <Pointee where Pointee : ~Copyable> (UnsafePointer<Pointee>) -> UnsafePointer<Pointee> {
+[%0: escape v** => %r.v**, escape v**.c*.v** => %r.v**.c*.v**]
+[global: ]
+// %0                                             // user: %1
+bb0(%0 : $UnsafePointer<Pointee>):
+  return %0                                       // id: %1
+} // end sil function '$sSPsRi_zrlE7pointeexvlu'
+
+// AirDropDiscoveryView.decorate(_:with:)
+// Isolation: unspecified
+sil @$s17DeviceDiscoveryUI07AirDropB4ViewV8decorate_4withy10Foundation4UUIDV_AA17_DDNodeDecorationVtF : $@convention(method) (@in_guaranteed UUID, @in_guaranteed _DDNodeDecoration, @in_guaranteed AirDropDiscoveryView) -> ()
+
+
+
+// Mappings from '#fileID' to '#filePath':
+//   'AQProbe/Probe.swift' => 'research/progress-circle-ios18-27/abi-fixture/Probe.swift'
+
+

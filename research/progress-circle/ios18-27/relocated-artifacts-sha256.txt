@@ -1,0 +1,4 @@
+d3c965806730dd4a45c016a1c058e64310d2000c8a9c0d17ae7fea1534ca9285  .build/progress-circle-static18-27/ios18-extracted/Sharing
+47c6c74e070d32ffe447d91ba661021b09043e75e81b3daba2e6fc66fbb7a71d  .build/progress-circle-static18-27/ios27-extracted/DeviceDiscoveryUI
+79358e0aa30e71e918e9ca39e4c1272cf2f6957cf1b022bd5922dde4745e9f5e  .build/progress-circle-static18-27/abi-fixture/Probe.o
+5d0b53b1b1b051a003d9b1336f43676b5c5485e53a5459d2d2f35a6bf1afbd82  .build/progress-circle-static18-27/ios18-kvo-jumptable.bin

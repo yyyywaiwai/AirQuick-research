@@ -1,0 +1,3 @@
+send(Process.enumerateModules().filter(x=>!x.path.startsWith('/System/')&&!x.path.startsWith('/usr/lib/')).map(x=>({name:x.name,path:x.path})));
+for(const mod of Process.enumerateModules()){if(mod.name.includes('dyld'))send({name:mod.name,dl:mod.enumerateExports().filter(x=>['dlopen','dlerror'].includes(x.name))});}
+const f=new NativeFunction(Module.getGlobalExportByName('dlopen').and(ptr('0x0000000fffffffff')),'pointer',['pointer','int']);let a=f(Memory.allocUtf8String('/does-not-exist-airquick'),2);const er=new NativeFunction(Module.getGlobalExportByName('dlerror').and(ptr('0x0000000fffffffff')),'pointer',[])();send({a:a.toString(),error:er.isNull()?null:er.readUtf8String()});

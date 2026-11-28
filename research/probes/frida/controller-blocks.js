@@ -1,0 +1,2 @@
+function sig(p){const flags=p.add(8).readU32();let r={flags};if(flags&0x40000000){let d=p.add(24).readPointer().add(16);if(flags&0x2000000)d=d.add(16);r.signature=d.readPointer().readUtf8String();}return r;}
+for(const v of ObjC.chooseSync(ObjC.classes.SDShareSheetAirDropController)){let out={self:v.handle.toString(),session:v.sessionID().toString(),available:v.availableNodes()?.toString()};for(const m of ['availableNodesChangedHandler','transferUpdateChangedHandler']){const b=v[m]();out[m]=b?sig(b.handle):null;}send(out);}

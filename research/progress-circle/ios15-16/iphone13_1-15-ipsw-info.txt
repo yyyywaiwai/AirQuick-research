@@ -1,0 +1,28 @@
+
+[IPSW Info]
+===========
+Version        = 15.0
+BuildVersion   = 19A346
+OS Type        = Production
+FileSystem     = 018-80219-001.dmg
+RestoreRamDisk = [038-42528-639.dmg 038-42637-641.dmg]
+
+Devices
+-------
+
+iPhone 12 mini
+ > iPhone13,1_D52GAP_19A346
+   - TimeStamp: 18 Aug 2021 20:49:38 PDT
+   - KernelCache: kernelcache.release.iphone13
+   - CPU: A14 Bionic (ARMv8.5-A), ID: t8101
+   - BootLoaders
+       * iBEC.d52g.RELEASE.im4p
+       * iBoot.d52g.RELEASE.im4p
+       * iBSS.d52g.RELEASE.im4p
+       * LLB.d52g.RELEASE.im4p
+       * sep-firmware.d52g.RELEASE.im4p
+
+iPhone 12 mini
+ > iPhone13,1_D52GDEV_19A346
+   - TimeStamp: 18 Aug 2021 20:49:39 PDT
+
