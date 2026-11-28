@@ -15,7 +15,7 @@
 ## ビルドとローカル試験
 
 - tweak を arm64 / arm64e、最低 iOS 15.0 でビルド。ImageIO は OS の framework を使用し、外部依存は追加していない。
-- Core は今回変更していない。0.1.11 のビルド成果物を、Core・SDK の source manifest と framework hash を照合して再利用した。今回 Core を clean rebuild した結果ではない。
+- Core は今回変更していない。Core・SDK の source manifest と framework hash を照合して、0.1.11 のビルド成果物を再利用した。今回 Core を clean rebuild した結果ではない。
 - 既存の native-node / browser / controller 回帰に加え、metadata の PNG decode・画素・所有 UUID の限定・不正入力・block ABI・native 透過・空 container の protocol を検査した。
 - 最終 host suite 全項目、package 検査、`git diff --check` は PASS。結果は `.build/modern-icon-20261103/` に保存。Simulator XCTest は未実施。
 

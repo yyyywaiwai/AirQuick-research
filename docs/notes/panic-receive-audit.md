@@ -6,13 +6,13 @@
 - `research/evidence/panic-20261031/panic-full-2026-10-31-045625.000.ips` は 04:56:25 に kernel の AppleARMWatchdogTimer が「watchdogd から 90 秒 check-in なし」を検出したと記録する。watchdog 自体の backtrace はトリガーの位置であり、最初の原因の特定にはならない。
 - この full panic の stackshot では、PID 40507 diagnosticd の唯一の thread 3403856 は `mach_msg send` で `com.apple.diagnosticd` 宛の in-transit port を待ち、turnstile に同 thread を待っていると記録される。SpringBoard PID 40525 main、thermalmonitord 40523、runningboardd 40522、wifid 40526、frida-server 40487、sharingd 39619 の複数 thread、および watchdogd の診断 thread も同 endpoint / thread への待機として記録される。これは snapshot 時点の待機関係であり、どの作業が最初の契機かは示さない。
 - diagnosticd や再起動後の SpringBoard などの frame は既存 crash report と UUID が一致する Dopamine 側 dyld と systemhook を含むが、スタックへの出現は原因の証明ではない。sharingd の記録された user frame は sharingd 本体・dyld・共有キャッシュ等で、AirQuick または AirQuickCore に帰属する frame は確認できなかった。実行履歴全体や snapshot 前の状態を否定するものではない。
-- `xpcproxy-2026-10-31-044821.ips` は約 8 分前の別の dyld initializer 中 `SIGTRAP`、`ExcUserFault_diagnosticd-2026-10-31-045652.ips` は full panic 後に記録された別の simulated `EXC_GUARD` / LIBXPC fault である。これらだけで今回の原因や時系列上の必然的な繋がりは判定できない。
+- `xpcproxy-2026-10-31-044821.ips` は約 8 分前の別の dyld initializer 中の `SIGTRAP`、`ExcUserFault_diagnosticd-2026-10-31-045652.ips` は full panic 後に記録された別の simulated `EXC_GUARD` / LIBXPC fault である。これらだけで今回の原因や時系列上の必然的な繋がりは判定できない。
 
 ## 障害時点の AirQuick ソースのリスク（因果関係は未実証）
 
 1. `Sources/AirQuickTweak/AQLifecycle.mm` は sharingd の main queue 上で、2 秒ごとに `CFPreferencesAppSynchronize` と値取得を同期実行する。設定サービスが応答しない場合、受信設定以外の sharingd main queue を巻き込んで停滞する可能性がある。この snapshot で当該呼出しが待っていた証拠はない。
 2. `Sources/AirQuickTweak/AQReceiving.mm` は main 上で CRK の生成、metadata 取得、invalidate を行う。CRK constructor の manager activate は以前の静的解析で確認済みで、private XPC 等の停滞が main に伝播する可能性がある。ただしその場で同期的に待っていたことは示されていない。
-3. `Sources/AirQuickCore/InboundNearbyConnection.swift` の progress は各受信 chunk ごとに main へ dispatch し、bridge がさらに main に dispatch し、AQReceiving が classroom server queue に update を投げる。大きな転送や遅い相手では未処理更新と callback が蓄積し得る。今回の 51 bytes 実験で蓄積が起きた証拠はない。
+3. `Sources/AirQuickCore/InboundNearbyConnection.swift` の progress は受信 chunk ごとに main へ dispatch し、bridge がさらに main に dispatch し、AQReceiving が classroom server queue に update を投げる。大きな転送や遅い相手では未処理更新と callback が蓄積し得る。今回の 51 bytes 実験で蓄積が起きた証拠はない。
 4. AQUpdate は main→server queue→main を `dispatch_async` で接続し、AQNativeResponse も main へ非同期に渡す。短い `@synchronized` は native ID と server 参照の保護に使い、元の accept/cancel 実装は lock の外で呼ぶ。見えた範囲では explicit `dispatch_sync` / semaphore wait による循環はないが、private API 内部の同期処理や lock は未解明。
 5. server が completion を返さない場合、queued block と受信 state の保持が長期化し得る。実際の保持グラフや積み上がりは未観測で、これを watchdog の原因と断定しない。受信停止は進行中転送を cancel するため、今後変更するなら部分ファイル保護を維持する必要がある。
 

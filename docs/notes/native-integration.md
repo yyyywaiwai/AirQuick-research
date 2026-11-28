@@ -47,7 +47,7 @@ Quick Share の通信、発見・転送 ID 管理、受信処理を sharingd に
 
 実装仮説：切り替えが Quick Share の間だけ controller の有効期間に `AQNearbyBridge.startDiscovery` を開始し、`AQDevicesChanged` の完全なデバイス一覧から安定した node を管理する。各 Quick Share ID と NSUUID、表示名を対応付け、追加・削除ごとに controller の観測済み通知経路を使って候補配列を更新する。差分配列と block の引数がわかるまでは `setAvailableNodes:` が通知するかも未確定。切り替え OFF、`invalidate` 時に探索を停止し、共有シート消滅後の callback と古い node を破棄する。AirDrop を残すか置き換えるかは明示切り替えに従い、通常 AirDrop の配列と参照寿命を壊さない。
 
-選択イベントの `send:to:itemPreviewData:requestSource:` を確認し、対象 node のみ元処理を横取り、通常 node は必ず原処理へ。`items` の実体と sandbox extension／provider の有効期間を追跡し、URL が読める期間に処理する。読めない／URL 以外のものは成功扱いしない。`AQNearbyBridge.sendToDevice:urls:identifier:` には **Quick Share の device ID、読める file URL 配列、固有の transfer ID** を渡す。node UUID／session ID／transfer ID を混同しない。画面キャンセルは該当 transfer ID を `cancelTransfer:` に渡し、接続中も転送中も二重完了しないようにする。
+選択イベントの `send:to:itemPreviewData:requestSource:` を確認し、対象 node のみ元処理を横取りし、通常 node は必ず原処理へ渡す。`items` の実体と sandbox extension／provider の有効期間を追跡し、URL が読める期間に処理する。読めない／URL 以外のものは成功扱いしない。`AQNearbyBridge.sendToDevice:urls:identifier:` には **Quick Share の device ID、読める file URL 配列、固有の transfer ID** を渡す。node UUID／session ID／transfer ID を混同しない。画面キャンセルは該当 transfer ID を `cancelTransfer:` に渡し、接続中も転送中も二重完了しないようにする。
 
 `AQTransferChanged` の outgoing 値は現行 Swift ソース上 `connecting`, `waiting`（PIN 付き）, `sending`（`progress` 任意）, `finished`（1.0）, `failed`（error）, `cancelled`。`SDShareSheetAirDropTransferUpdate` に変換する**値と通知手順は未解明**。本物の AirDrop で接続・承認待ち・進行・完了・拒否・キャンセル・切断を各々トレースし、state 数値、progress 単位、sessionID / realName の一致条件、handler のシグネチャを確定する。見た目だけ完了にしない。PIN 確認の表示先も未確定で、認証情報を隠して自動承認しない。
 
@@ -120,7 +120,7 @@ clang++ -std=c++17 -fobjc-arc -fblocks -framework Foundation tests/AQLifecycle/m
 
 実機で CRK クライアントの ask がサーバーに到達せず、純正受信 UI の起動も確認できなかったため、受信試作は `SDAirDropClassroomTransferManager` の init / activate 時に対象 server を捕捉し、同 manager の `dispatchQueue` 上で update を直接呼ぶよう変更した。CRK は転送 ID と情報辞書の生成に使用する。server の accept / cancel は元実装を実行したうえで AQ 自身の native ID のみに橋渡しし、通常の AirDrop の経路は変更しない。server が捕捉できない場合は転送を中止する。コードの native UI・実機転送は未確認である。
 
-変更後の受信 mock は `AQ_RECEIVING_TEST` が必要：
+変更後の受信 mock は `AQ_RECEIVING_TEST` が必要。
 
 ```sh
 clang++ -std=c++17 -DAQ_RECEIVING_TEST -fobjc-arc -fblocks -framework Foundation Sources/AirQuickTweak/AQReceiving.mm tests/AQReceiving/main.mm -o /tmp/airquick-receiving-test && /tmp/airquick-receiving-test
@@ -142,7 +142,7 @@ clang++ -std=c++17 -DAQ_RECEIVING_TEST -fobjc-arc -fblocks -framework Foundation
 
 ### callback 直接テストのキュー調査
 
-`native-accept-guarded.jsonl` で現行 iOS 17.0 `sharingd` の `AirDropUISessionClient.acceptWasRequestedForTransferIdentifier:` を executable range 内の image offset `0x3686a8` と確認し、`/usr/libexec/sharingd` の取得コピー（SHA-256 `c4c0bc87ef12e3cb416416020e9f69af6cfca9da3873859d329771080fcc6b43`、UUID `F75B938A-B135-337C-A4FF-A462EB25D096`）をオフライン解析した。selector は内部 helper を通じ delegate の callback を同期呼出しするため、内部で指定 queue へ切り替わるとは見なせない。`native-accept-ivar-layout.jsonl` と `native-accept-queue-layout.jsonl` では queue の ivar offset 8、および観測時の client 1 個の queue が `OS_dispatch_queue_serial` の isa に一致した。
+`native-accept-guarded.jsonl` で現行 iOS 17.0 `sharingd` の `AirDropUISessionClient.acceptWasRequestedForTransferIdentifier:` を executable range 内の image offset `0x3686a8` と確認し、`/usr/libexec/sharingd` の取得コピー（SHA-256 `c4c0bc87ef12e3cb416416020e9f69af6cfca9da3873859d329771080fcc6b43`、UUID `F75B938A-B135-337C-A4FF-A462EB25D096`）をオフライン解析した。selector は内部 helper を通じ delegate の callback を同期呼出しするため、内部で指定 queue へ切り替わるとは見なせない。`native-accept-ivar-layout.jsonl` と `native-accept-queue-layout.jsonl` では、queue の ivar offset が 8 であり、観測時の client 1 個の queue が `OS_dispatch_queue_serial` の isa に一致した。
 
 `research/probes/frida/accept-native-callback.js` はテスト専用で、初期値のままでは実行を拒否する。実行者が同一試行の純正 banner の目視証拠、core/native ID、PIN、51 bytes のファイル名、client/queue pointer を設定した場合に限り、実行時の一致と期限を検査し、当該 serial queue で callback を一度呼ぶ。callback の直接呼出しは実際の UI ボタン操作の証明にはならない。筆者はこの callback を実行していない。
 
@@ -164,7 +164,7 @@ clang++ -std=c++17 -DAQ_RECEIVING_TEST -fobjc-arc -fblocks -framework Foundation
 
 `research/probes/abi/modern-selection-abi.sh` は端末を使わず、現在の iOS SDK で Swift の `NSObject` extension `UUID` 引数と Objective-C の `__attribute__((swiftcall))`／`swift_context` fixture を arm64e 向けにコンパイルする。生成 IR では Swift が `swiftcc ... (ptr noalias, ptr swiftself)`、ObjC が `swiftcc ... (ptr, ptr swiftself)`。生成アセンブリの replacement は x0 を保存し、x20 の context を受け取り、元処理への分岐で x0 と x20 を復元する。これは**使用中のコンパイラによるコンパイル結果だけ**で、当該 iOS 17 実機の private 関数 prototype、UUID のメモリ layout、ownership、actor、PAC、branch target 同定、引数以外の状態を保証しない。iOS 17 用の完全に同じコンパイラ・SDK でもない。
 
-最小案は、版と実行バイナリを厳密に識別したうえで同期入口に Swift calling convention に一致する replacement を設け、保持された対象 UUID のみ元関数を呼ばず、他の UUID は元関数にそのまま渡すこと。ただし対象値の 16-byte 表現、両 callsite、エントリ命令および hook PAC を independently 検証し、他の AirDrop 経路・一時的な候補変更で誤判定しないことが前提。UIDevice を用いた試験は行っていない。既知 Quick Share の処理を単に return するだけでは共有アイテムの取得、native UI の状態更新、host callback、PIN、progress、cancel、再選択の処理は実装されない。特に `existingItemDataTask` は `0x100019e54–0x100019e60` で確認され、非 nil なら既存 Swift task を retain し、nil なら `0x100019edc–0x100019fa0` で task を構築して保持する。選択時に ObjC の item-data request completion が必ず新たに呼ばれるとは限らない。元の request の completion を観測し既存 item data の可用性・寿命を検証するか、正しい host request と同期させることが必要で、現段階では有効な URL を取得できる最小 hook を断定できない。
+最小案は、版と実行バイナリを厳密に識別したうえで同期入口に Swift calling convention に一致する replacement を設け、保持された対象 UUID のみ元関数を呼ばず、他の UUID は元関数にそのまま渡すこと。ただし対象値の 16-byte 表現、両 callsite、エントリ命令および hook PAC を独立に検証し、他の AirDrop 経路・一時的な候補変更で誤判定しないことが前提。UIDevice を用いた試験は行っていない。既知 Quick Share の処理を単に return するだけでは共有アイテムの取得、native UI の状態更新、host callback、PIN、progress、cancel、再選択の処理は実装されない。特に `existingItemDataTask` は `0x100019e54–0x100019e60` で確認され、非 nil なら既存 Swift task を retain し、nil なら `0x100019edc–0x100019fa0` で task を構築して保持する。選択時に ObjC の item-data request completion が必ず新たに呼ばれるとは限らない。元の request の completion を観測し既存 item data の可用性・寿命を検証するか、正しい host request と同期させることが必要で、現段階では有効な URL を取得できる最小 hook を断定できない。
 
 アイテムの明示 request 再利用候補について、`0x100023c80–0x100023cb8` は `AirDropExtensionActivity` を new、`setMaxPreviews:3`、`itemDataRequest` を順に呼ぶ。`AirDropExtensionActivity -itemDataRequest`（`0x10000ddd8–0x10000de24`）は `ss_activityTypeToReportToHost`、`ss_activitySpecificExtensionItemDataRequestInfo` を読み、`+[UISUIActivityExtensionItemDataRequest requestForActivity:activityType:activitySpecificMetadata:]` で request を作る（selector refs の fixup を照合）。navigation controller の `airDropViewServiceRequestingSharedItemsWithDataRequest:completionHandler:` は `0x100029240–0x100029250` で host に転送する。これはネイティブと同じ request を組み立てる候補であるが、入口で実際に navigation controller や host が生きていること、二重 request、completion の queue と寿命、file provider のアクセス延長および XPC sandbox extension は未検証。host に準備がなければ nil・failure を扱い、実機で成功したと扱わない。
 
@@ -196,7 +196,7 @@ host mock `tests/tweak/AQModernSelectionTests.mm` で identity／tombstone／未
 
 ## 専用画面の sharingd XPC 境界の追加調査（オフライン、2026-10-31）
 
-対象は `.build/native/sharingd`（SHA-256 `c4c0bc87ef12e3cb416416020e9f69af6cfca9da3873859d329771080fcc6b43`）と、DeviceSupport の iOS 17.0 21A329 `Sharing.framework/Sharing`（`e2d4d4733061b2ae97f7ac355250b0b56029aa8e013cda0ed46eb109cfa4b6ad`）。`SharingXPCServices.framework/SharingXPCServices`（`8ab134b75a0028145d07b173514732e1a4698277aded97703bef74e559f806fa`）は手元の画像では `__text` が 0 bytes、バージョン symbol のみで実装根拠に使えない。端末アクセス・実行時フック・送信は行っていない。
+対象は `.build/native/sharingd`（SHA-256 `c4c0bc87ef12e3cb416416020e9f69af6cfca9da3873859d329771080fcc6b43`）と、DeviceSupport の iOS 17.0 21A329 `Sharing.framework/Sharing`（`e2d4d4733061b2ae97f7ac355250b0b56029aa8e013cda0ed46eb109cfa4b6ad`）。`SharingXPCServices.framework/SharingXPCServices`（`8ab134b75a0028145d07b173514732e1a4698277aded97703bef74e559f806fa`）は手元のイメージでは `__text` が 0 bytes、バージョン symbol のみで実装根拠に使えない。端末アクセス・実行時フック・送信は行っていない。
 
 ### Objective-C XPC 入口
 
@@ -211,15 +211,15 @@ host mock `tests/tweak/AQModernSelectionTests.mm` で identity／tombstone／未
      completion:(void (^)(NSData *, id, id, id))completion;
 ```
 
-`Sharing` の `__INSTANCE_METHODS__TtCC7Sharing13SFXPCListener16ClientConnection`（`0x1d9676498`）の該当 entry は selector と encoding `v60@0:8@16@24@32@40B48@?52` を指す。同画像の詳細 encoding は 2 container がそれぞれ `_SFXPCAsyncSequenceContainerProtocol` と `_SFXPCBlockContainerProtocol`、completion が `(NSData *, _SFXPCAsyncSequenceContainerProtocol *, _SFXPCBlockContainerProtocol *, _SFXPCError *)` であることを示す。詳細 encoding と method entry の対応は型列の照合であり、実行中の argument／selector dispatch は未実測。entry の IMP は `0x1a73b049c`、`0x1a73b0570` で Swift helper `0x1a73ae240` に引数を渡す。画像は shared-cache 抽出版のため、表示アドレスは unslid 値。
+`Sharing` の `__INSTANCE_METHODS__TtCC7Sharing13SFXPCListener16ClientConnection`（`0x1d9676498`）の該当 entry は selector と encoding `v60@0:8@16@24@32@40B48@?52` を指す。同イメージの詳細 encoding は 2 container がそれぞれ `_SFXPCAsyncSequenceContainerProtocol` と `_SFXPCBlockContainerProtocol`、completion が `(NSData *, _SFXPCAsyncSequenceContainerProtocol *, _SFXPCBlockContainerProtocol *, _SFXPCError *)` であることを示す。詳細 encoding と method entry の対応は型列の照合であり、実行中の argument／selector dispatch は未実測。entry の IMP は `0x1a73b049c`、`0x1a73b0570` で Swift helper `0x1a73ae240` に引数を渡す。イメージは shared-cache 抽出版のため、表示アドレスは unslid 値。
 
-`SFAirDropInvocationsSend` と `Sharing.SFAirDropInvocations.Cancel` は `SFXPCInvocation` 派生 class として同画像にある。したがって invocation class と service listener を限定した ObjC 観測点は候補になる。ただしこの selector は複数 invocation の共通入口であり、Send であることだけでは Quick Share 対象であることを識別できない。通常 AirDrop や他 invocation は元実装に引数・completion を変更せず渡す必要がある。初期化や構築を行う根拠にはならない。
+`SFAirDropInvocationsSend` と `Sharing.SFAirDropInvocations.Cancel` は `SFXPCInvocation` 派生 class として同イメージにある。したがって invocation class と service listener を限定した ObjC 観測点は候補になる。ただしこの selector は複数 invocation の共通入口であり、Send であることだけでは Quick Share 対象であることを識別できない。通常 AirDrop や他 invocation は元実装に引数・completion を変更せず渡す必要がある。初期化や構築を行う根拠にはならない。
 
 ### Send / Cancel と progress の型
 
 `__swift5_assocty` の Send conformance record `0x1a745ee20` は `Parameters` → typeref `0x1a74502c6`（`SFAirDropSend.Request`）、`Response` → `0x1a74509f4`（`SFXPCProgressTask<SFAirDropSend.Transfer, SFAirDropSend.Transfer>`）を示す。隣の Cancel record `0x1a745ee40` は Parameters が `SFAirDrop.TransferIdentifier`、Response が `VoidResponse`。 同 TransferIdentifier の field descriptor `0x1a745d7b4` の唯一の `id` は Foundation.UUID（typeref `0x1a744d42e`）で、Send.Request の id もこの型。送信時に endpoint UUID → QS device ID だけでなく transfer UUID → 同一 progress task／QS 転送 ID の対応が必要。これは型の関連付けであり、この XPC 呼出のバイト列を ObjC の `NSDictionary` として読み書きできるという証明ではない。
 
-`__swift5_fieldmd` の Request descriptor `0x1a745c4f0` と CodingKeys `0x1a745c56c` は `id`, `type`, `urls`, `endpointID`, `urlsPromise`, `urlsMetadata`, `itemPreviewData`, `itemDescription`, `requestSource` を列挙する。`SFSecurityScopedURL` descriptor `0x1a745b3a4` は `url`, `sandboxToken`。sharingd の import も `Request.endpointID`, `urls`, `urlsPromise` の getter と `SFXPCBlock<VoidParameters, [SFSecurityScopedURL]>` を確認できる。よって直接 URL 配列がない場合や security token の寿命を無視して `NSURL` を取り出せるとは仮定しない。
+`__swift5_fieldmd` の Request descriptor `0x1a745c4f0` と CodingKeys `0x1a745c56c` は `id`, `type`, `urls`, `endpointID`, `urlsPromise`, `urlsMetadata`, `itemPreviewData`, `itemDescription`, `requestSource` を列挙する。`SFSecurityScopedURL` descriptor `0x1a745b3a4` は `url`, `sandboxToken`。sharingd の import でも `Request.endpointID`, `urls`, `urlsPromise` の getter と `SFXPCBlock<VoidParameters, [SFSecurityScopedURL]>` を確認できる。よって直接 URL 配列がない場合や security token の寿命を無視して `NSURL` を取り出せるとは仮定しない。
 
 `SFXPCProgressTask` の descriptor `0x1a745de08` と CodingKeys は `initialValue`, `sequence`, `finalValueBlock`。`SFXPCAsyncSequence` と `SFXPCBlock` の CodingKeys はいずれも `uuid` を含む。`SFAirDropSend.Transfer` は `id`, `startDate`, `state`, `sendRequest`, `bundleIdentifier`, `receiverName` を持ち、state metadata には `created`, `waitingForAskResponse`, `transferring`, `completedSuccessfully`, `transferFailed` 等がある。sharingd の `0x10035a358` と `0x10035a8c8` は `SFProgressTask<Transfer, Transfer>.xpc` getter を呼ぶ。そのため、完了 block に結果を一回返すだけでは、sequence・finalValueBlock・キャンセルと一貫した native progress を再現したことにならない。
 

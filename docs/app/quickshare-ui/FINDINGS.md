@@ -2,7 +2,7 @@
 
 ## 対象と限界
 
-Xiaomi 14（23127PN0CG、Android 16）、日本語、1200 × 2670 px、480 dpi（3 px/dp）。Google Play 開発者サービス `com.google.android.gms` 26.43.30、versionCode 264330035。対象は実機で起動中の `com.google.android.gms.nearby.sharing.main.MainActivity`。APK と個人情報を含む送信／設定画面は `.build/airquick-app/` にのみ保存し Git 対象外。受信画面 `01-main.png` とメニュー `03-menu.png` はこのディレクトリ。個別の画面・文言・色・余白は端末のテーマ、状態、版、言語の影響を受ける。
+Xiaomi 14（23127PN0CG、Android 16）、日本語、1200 × 2670 px、480 dpi（3 px/dp）。Google Play 開発者サービス `com.google.android.gms` 26.43.30、versionCode 264330035。対象は実機で起動中の `com.google.android.gms.nearby.sharing.main.MainActivity`。APK と個人情報を含む送信／設定画面は `.build/airquick-app/` にのみ保存し Git 対象外。受信画面 `01-main.png` とメニュー `03-menu.png` はこのディレクトリ。個別の画面・文言・色・余白は端末のテーマ、状態、バージョン、言語の影響を受ける。
 
 `base.apk` SHA-256: `8395c70a5e4ffbe2712aea7e1045d700b282f0a67d19b80686c595c991f12112`。manifest と resources は Android SDK `aapt2` で調査。JADX の単一クラス逆コンパイルでは `MainActivity` は `blhe` を継承する薄いクラス、`blhe` は Chimera の GmsActivityProxy であった。これは画面の実装・音声呼び出しの特定ではない。REA doctor は Codex 登録なし、JADX MCP JAR なしと診断したため設定を変更せず、上記のローカルツールを使用した。
 
@@ -16,9 +16,9 @@ Xiaomi 14（23127PN0CG、Android 16）、日本語、1200 × 2670 px、480 dpi�
 
 ## APK 資源の出所
 
-`drawable/gs_quick_share_vd_24` (`0x7f0806bc`, `res/H2T.xml`) の vector path を CMP `quick_share.xml` に移植。アプリアイコン `drawable/sharing_ic_v3` (`0x7f080fca`, `res/782.xml`) は adaptive icon で、その前景 `sharing_ic_v3_foreground` は同じ Quick Share vector。背景は `google_blue500`。CMP 移植ではテーマ依存 tint を除き fill を黒にしてあり呼び出し側で着色する。
+`drawable/gs_quick_share_vd_24` (`0x7f0806bc`, `res/H2T.xml`) の vector path を CMP `quick_share.xml` に移植。アプリアイコン `drawable/sharing_ic_v3` (`0x7f080fca`, `res/782.xml`) は adaptive icon で、その前景 `sharing_ic_v3_foreground` は同じ Quick Share vector。背景は `google_blue500`。CMP 移植ではテーマ依存 tint を除き fill を黒にしてあり、呼び出し側で着色する。
 
-以下も資源名から画面に対応しそうな候補として vector の path を抽出したもので、画面の実参照は未確定。各ファイル名に `qs_` を接頭：
+以下も資源名から画面に対応しそうな候補として vector の path を抽出したもので、画面の実参照は未確定。各ファイル名に `qs_` を接頭。
 
 | CMP drawable | APK resource | APK path |
 |---|---|---|

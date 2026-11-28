@@ -31,8 +31,8 @@ cadc 版の最初の 4 MiB 試行（PIN 2792）は 08:06:40 に承認前の Near
 ### 直前の 5b31 版での追加実機試験
 
 - 07:53:55、専用 AirDrop の Xiaomi 14 を選択し、Android に PIN 2701 と 1 file / 51 B を確認。07:53:57 に純正の候補を再タップし、Core cancelled と Android「転送をキャンセルしました」を確認した。`research/evidence/modern-dedicated-cancel-proof-20261031.txt` と `research/evidence/modern-dedicated-cancel-android-20261031.txt`。
-- 同じ画面での直後の試行は未承認で失敗した。07:55:12 の terminal state=4 / cancelled=0 は拒否を意味せず、根因は未確定。現行版は host の既存 item-data task に合わせ、provider request と結果を session 内で共有するよう変更したが、実機での改善確認は別途必要。
-- Done で閉じて専用画面を開き直した試行では PIN 6105 を Android に確認。07:57:18 に Android の「承認しない」を明示操作し、Android「転送が拒否されました」、iPhone の純正候補「失敗」を確認。`research/evidence/modern-dedicated-reject-android-20261031.txt`、`research/evidence/modern-dedicated-reject-result-ocr-20261031.txt`、`.build/icli-native-reject-result.png`。
+- 同じ画面での直後の試行は未承認で失敗した。07:55:12 の terminal state=4 / cancelled=0 は拒否を意味せず、根本原因は未確定。現行版は host の既存 item-data task に合わせ、provider request と結果を session 内で共有するよう変更したが、実機での改善確認は別途必要。
+- Done で閉じて専用画面を開き直した試行では PIN 6105 を Android に確認。07:57:18 に Android の「承認しない」を明示的に操作し、Android「転送が拒否されました」、iPhone の純正候補「失敗」を確認。`research/evidence/modern-dedicated-reject-android-20261031.txt`、`research/evidence/modern-dedicated-reject-result-ocr-20261031.txt`、`.build/icli-native-reject-result.png`。
 - Android の当該ファイル prefix の保存先には 05:46 と 06:38 の既存ファイルだけがあり、取消・拒否による新規保存は観測しなかった。`research/evidence/modern-cancel-reject-no-new-files-20261031.txt`。
 - 07:59 の health 確認では uptime 3:02、新しい panic report は見つからず、最新は 04:56。これは長時間安定性や原因解決の証明ではない。`research/evidence/modern-after-bidir-cancel-health-20261031.txt`。
 
@@ -102,7 +102,7 @@ iPhone 側の最初の `stat -f` は GNU stat の引数と合わず失敗した�
 
 iOS 17 の静的解析では、共有シートは progress を 100 で割り、入力 state は Waiting=3/11、Sending=7、Sent=9、Failed=10、Declined=4 と分かった。従来の 0–1 進捗と仮の状態値は誤りだったため、ソースで百分率変換・有限値チェック・状態対応を修正した。また、純正の再タップ取消は controller ではなく `SFAirDropNode.cancelSend` を呼ぶため、`SDShareSheetSession cancelAirDropForNode:` で自身の転送 ID だけを取り消す経路を追加した。
 
-取消は送信ごとの ID と atomic cancelled token を使い、登録前の取消、controller 無効化後の取消、古い ID / token が新しい転送に及ぶ競合をホストで検証した。PIN も表示名ではなく device ID に結び付け、同名の別端末に表示しないよう修正した。これらはホストで検証してビルドしたが、修正版の実機表示・取消は未確認。[ビルド記録](build-test.md) で、保存成功版・後続ビルド・実機導入状態を区別する。
+取消には送信ごとの ID と atomic cancelled token を使い、登録前の取消、controller 無効化後の取消、古い ID / token が新しい転送に及ぶ競合をホストで検証した。PIN も表示名ではなく device ID に結び付け、同名の別端末に表示しないよう修正した。これらはホストで検証してビルドしたが、修正版の実機表示・取消は未確認。[ビルド記録](build-test.md) で、保存成功版・後続ビルド・実機導入状態を区別する。
 
 ## 当時：専用 AirDrop 画面は未接続
 

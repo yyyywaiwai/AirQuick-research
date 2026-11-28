@@ -9,9 +9,9 @@
 
 ## 選択時終了：純正nodeの内部前提を満たしていなかった
 
-先行候補は`SFAirDropNode`へUUIDや表示名を設定したが、内部の`node`（SFNode）を設定していなかった。iOS 16の純正選択処理は送信フックの前に候補を`NSMutableSet`へ追加し、純正`-hash`は内部nodeを無条件で`CFHash`へ渡す。同版の`CFHash(NULL)`はtrapする。純正`isEqual:`でも内部nodeがない合成候補同士を等しいと扱い得る。
+先行候補は`SFAirDropNode`へUUIDや表示名を設定したが、内部の`node`（SFNode）を設定していなかった。iOS 16の純正選択処理は送信フックの前に候補を`NSMutableSet`へ追加し、純正`-hash`は内部nodeを無条件で`CFHash`へ渡す。同バージョンの`CFHash(NULL)`はtrapする。純正`isEqual:`でも、内部nodeがない合成候補同士を等しいと扱い得る。
 
-これは具体的な実装不備であり、従来のNSObject hash/equalityを使うhost mockでは再現していなかった。今回の動画の終了原因への帰属には対応するcrash reportがないが、欠陥経路自体を修正した。
+これは具体的な実装不備であり、従来のNSObject hash/equalityを使うhost mockでは再現していなかった。今回の動画の終了原因への帰属には、対応するcrash reportがないが、欠陥経路自体を修正した。
 
 ### 修正
 
@@ -42,7 +42,7 @@ SDK側では再利用clientの切断closureが初回openの`remotePeripheral`を
 - adapter→bridgeで異名・同名2台の公開snapshot `1→2→1→2→2→0`を確認。実無線探索の試験ではない。
 - 製品SDKの実open／disconnectメソッドを原文抽出してcompileし、B/A/Bの正しい切断先、元delegate解除、他peer維持、空・重複disconnectを検査。各旧コードは期待どおり失敗、最終コードはPASS。
 - 最終ソースのhost全suiteを単独実行してPASS。Coreを含めarm64／arm64eをclean buildし、SDK graph flags／Swift importer flags／固定ソース、deb配置・CPU・ライセンスと全4 sliceの最低iOS 15.0を確認した。
-- 今回はSDKを修正したためCoreも再ビルドしており、先行版とのbyte-identicalではない。
+- 今回はSDKを修正したためCoreも再ビルドしており、先行版とbyte-identicalではない。
 
 修正候補は **0.1.1**。SHA-256：
 

@@ -2,7 +2,7 @@
 
 ## 未脱獄 iOS アプリ（AirQuickApp）
 
-Compose Multiplatform / Material 3 Expressive の独立アプリです。Bundle ID は `com.yyyywaiwai.AirQuickApp`、deployment target は iOS 16.0 です。0.1.3（build 4）では BLE 探索を復活し、LAN の通信を優先して、接続できない場合に Android の転送用 AP を利用する構成を実装しました。iPad Air M2 と Xiaomi 14 で、同一 LAN と Android の転送用 AP の両経路について、各方向 1 回ずつ 16 MiB のファイル転送と受信 SHA-256 一致を確認しました。大容量・長時間の転送と iOS 16 実機は未検証です。以前の LAN 専用版 0.1.2（build 3）の 16 MiB 双方向転送・SHA-256 一致は先行バージョンの記録です。
+Compose Multiplatform / Material 3 Expressive の独立アプリです。Bundle ID は `com.yyyywaiwai.AirQuickApp`、deployment target は iOS 16.0 です。0.1.3（build 4）では BLE 探索を復活させ、LAN の通信を優先して、接続できない場合に Android の転送用 AP を利用する構成を実装しました。iPad Air M2 と Xiaomi 14 で、同一 LAN と Android の転送用 AP の両経路について、各方向 1 回ずつ 16 MiB のファイル転送と受信 SHA-256 一致を確認しました。大容量・長時間の転送と iOS 16 実機は未検証です。以前の LAN 専用版 0.1.2（build 3）の 16 MiB 双方向転送・SHA-256 一致は先行バージョンの記録です。
 
 [実装・ビルド手順](app/monorepo-app-readme.md) / [BLE・LAN・AP 対応の検証状況](app/BLE-LAN-AP-VALIDATION-20261106.md) / [同一 LAN 専用版の検証](app/LAN-ONLY-VALIDATION-20261105.md) / [実機検証・未確認項目](app/VALIDATION.md) / [旧 AP 対応の記録](app/HOTSPOT-VALIDATION-20261104.md)
 
@@ -10,15 +10,15 @@ Compose Multiplatform / Material 3 Expressive の独立アプリです。Bundle 
 
 **実験段階です。** 通信、保存先、純正 UI の状態、端末の安定性には未解決の点があります。導入前にデータをバックアップし、実験を中止できるよう復元手順を確認してください。
 
-送受信不具合の報告には、別パッケージの **AirQuick Diagnostics 0.2.5** で iOS 側の環境・注入状態・private API の型・Bluetooth 接続経過・転送の進捗率を1本のログにまとめられます。同梱の「AirQuick診断」アプリで記録・停止・共有でき、PCは不要です。[導入・取得・削除手順](https://github.com/yyyywaiwai/AirQuickTweak/blob/main/diagnostics/README.md)。本体の通信処理は変更しません。
+送受信不具合の報告用に、別パッケージの **AirQuick Diagnostics 0.2.5** で iOS 側の環境・注入状態・private API の型・Bluetooth 接続経過・転送の進捗率を1本のログにまとめられます。同梱の「AirQuick診断」アプリで記録・停止・共有でき、PCは不要です。[導入・取得・削除手順](https://github.com/yyyywaiwai/AirQuickTweak/blob/main/diagnostics/README.md)。本体の通信処理は変更しません。
 
 ## 0.1.15：iOS 15 で LAN 外の Android が見つからない問題を修正
 
-iPhone 6s（iOS 15.8.8）では、AirDrop 拡張内で動く Nearby の Bluetooth 権限が拒否状態になり、共通 LAN がないときに必要な BLE スキャンが開始されていませんでした。AirQuick 0.1.15（rootless deb） は、iOS 15 に限り、インストール時に AirDrop 拡張の Bluetooth 権限レコードが存在しない場合だけ追加します。既存の権限設定は上書きせず、本パッケージが追加したレコードは、内容が変わっていなければ削除時または 0.1.14 以前へのダウングレード時に取り消します。iOS 16 以降の権限データは変更しません。
+iPhone 6s（iOS 15.8.8）では、AirDrop 拡張内で動く Nearby の Bluetooth 権限が拒否状態になり、共通 LAN がないときに必要な BLE スキャンが開始されていませんでした。AirQuick 0.1.15（rootless deb） は、iOS 15 に限り、インストール時に AirDrop 拡張の Bluetooth 権限レコードが存在しない場合だけ、そのレコードを追加します。既存の権限設定は上書きせず、本パッケージが追加したレコードは、内容が変わっていなければ削除時または 0.1.14 以前へのダウングレード時に取り消します。iOS 16 以降の権限データは変更しません。
 
 実機では、Android 側の Wi-Fi をオン・アクセスポイント未接続にして共通 LAN をなくした状態で、更新後の iPhone 6s の AirDrop 画面に Nothing Phone (2) が表示され、BLE スキャンの受信ログも記録されました。同じ条件で 6s から URL を送信し、Android 側で承認すると「受信しました」、iPhone 側で「送信済み」となりました。承認しないまま待った試行では Android 側の確認待ちが約 30 秒でタイムアウトしました。
 
-独立アプリの AirQuickApp は iOS 16.0 以降が対象で、iPhone 6s では動作対象外です。今回の権限修正は iOS 15 の純正 AirDrop 拡張に限られ、AirQuickApp の Bluetooth 権限や通信処理は変更しません。
+独立アプリの AirQuickApp は iOS 16.0 以降が対象で、iPhone 6s は動作対象外です。今回の権限修正は iOS 15 の純正 AirDrop 拡張に限られ、AirQuickApp の Bluetooth 権限や通信処理は変更しません。
 
 ## 0.1.14：古い通信ライブラリが同梱される問題を修正
 
@@ -33,14 +33,14 @@ AirQuick 0.1.14（rootless deb） は報告時のdebug版から上書き更新�
 
 ## 0.1.13：LAN外のiPhone間探索と送信の修正
 
-AirQuick導入済みiPhone同士が共通LANの外で見つからない報告を受け、次を修正しました。
+AirQuick導入済みiPhone同士が共通LANの外で見つからないという報告を受け、次を修正しました。
 
 - **Apple端末間の探索・接続：** NearbyのWi-Fi LAN用Bonjourブラウザ・リスナー・接続にもpeer-to-peerを有効にし、共通APなしのApple端末間経路を利用する構成にしました。独立アプリ側のAWDL無効化方針は変更していません。
 - **BLE広告取得：** L2CAPで広告を取得できなければGATTへ戻します。GATTの空読み出しは成功扱いにせず、再試行の対象にします。空または無関係なservice dataやUUIDの順番によって、Apple形式のlocal name広告が隠れる問題も修正しました。
 - **送信中の探索：** 広告取得用のL2CAP／GATTに別のcentralとそのcentralが所有するperipheralを使用します。探索が転送用peripheralのdelegateや接続を置き換えないようにし、期限後のcallbackも破棄します。既存の独立アプリ用分離処理は共有SDKへ統合しました。
 - **探索開始失敗：** 受信・探索が要求されている間は開始失敗後に再試行します。停止済み・古い世代の結果からは再開しません。Diagnostics 0.2.5は開始結果の数値を保存します。
 - **Windows向け：** 取り込み済みの添付ID／payload ID対応と、UTF-8ファイル名・ルート相対フォルダの正規化を修正版に含めます。text／URLの添付ID回帰試験も追加しました。
-- **更新時の競合：** 旧`dev.airquick`との`Conflicts`／`Replaces`を復元し、同じ導入先へ旧新パッケージが併存しないようにしました。
+- **更新時の競合：** 旧`dev.airquick`との`Conflicts`／`Replaces`を復元し、同じ導入先に新旧パッケージが併存しないようにしました。
 
 ### 修正版パッケージ
 
@@ -65,7 +65,7 @@ iPhone 6s（iOS 15.8.5）のログは候補0件で、BLEの探索・開始結果
 
 **0.1.9受信承認の修正候補：** 0.1.8の追加ログでは保存前の承認待ちで停止していたため、ClassroomのXPC接続に依存せず、通常の受信delegateからもAirQuick所有の承認・取消を取得するよう修正しました。両経路の重複通知と純正AirDropの転送IDを保護しています。[追加ログ・変更・再試験手順](reports/iphone8-consent-log-fix-20261103.md)。報告されたiPhone 8 / iOS 16.7.9での解消確認はこれからです。
 
-**0.1.8受信修正候補：** 受け入れ後、保存検証中の相手切断によって受信結果を破棄する競合を修正しました。Diagnostics 0.2.2ではP2Pの停止位置も保存します。候補は `.build/iphone8-receive-20261103/packages/com.yyyywaiwai.airquick_0.1.8_iphoneos-arm64.deb`。ホスト回帰・SDK回帰・両CPUビルド・パッケージ検査はPASSですが、追加のiPhone 8 / iOS 16.7.9実機ログでは保存前の承認待ちでの失敗が残りました。続報は上の0.1.9を参照してください。[0.1.8作成時の根拠・成果物・検証](reports/iphone8-receive-finalization-fix-20261103.md)
+**0.1.8受信修正候補：** 受け入れ後、保存検証中の相手切断によって受信結果を破棄する競合を修正しました。Diagnostics 0.2.2ではP2Pの停止位置も保存します。候補は `.build/iphone8-receive-20261103/packages/com.yyyywaiwai.airquick_0.1.8_iphoneos-arm64.deb` です。ホスト回帰・SDK回帰・両CPUビルド・パッケージ検査はPASSですが、追加のiPhone 8 / iOS 16.7.9実機ログでは保存前の承認待ちでの失敗が残りました。続報は上の0.1.9を参照してください。[0.1.8作成時の根拠・成果物・検証](reports/iphone8-receive-finalization-fix-20261103.md)
 
 ## パッケージ ID
 
@@ -83,17 +83,17 @@ iPhone 6s（iOS 15.8.5）のログは候補0件で、BLEの探索・開始結果
 
 Debian パッケージ ID は **`com.yyyywaiwai.airquick`** です。
 
-先行して実機検証した 0.1.0 の deb は UUID 通知共通版です。SHA-256 は `3d1dd89309db7aa7a9b2dcbd37b05787d6b568a3bc291d87b141047a912ef472`。Core / tweak は最低 iOS 15.0、arm64 / arm64e を収録し、rootless の `Architecture: iphoneos-arm64` を維持します。
+先行して実機検証した 0.1.0 の deb は UUID 通知共通版です。SHA-256 は `3d1dd89309db7aa7a9b2dcbd37b05787d6b568a3bc291d87b141047a912ef472` です。Core / tweak は最低 iOS 15.0、arm64 / arm64e を収録し、rootless の `Architecture: iphoneos-arm64` を維持します。
 
-**0.1.1修正候補：** iPhone 8の追加報告を受け、合成候補に必要なnative backingと、SDKの切断先・delegate後始末・空disconnectを修正しました。host全suite、Coreを含む両CPU clean build、package検査はPASS。候補は `.build/reported-issues-20261101/packages/com.yyyywaiwai.airquick_0.1.1_iphoneos-arm64.deb`、SHA-256 `e82ca88bc565e931ebe3b479a545d09137c8128d78fd8b11ac8bb9fe74acdbb0`。[Filebin](https://filebin.net/airquick-011-e2602fc9c51d40d5a46c2b02/com.yyyywaiwai.airquick_0.1.1_iphoneos-arm64.deb)／[根拠・検証・再試験手順](reports/iphone8-selection-multipeer-fix-20261101.md)。実機送受信は未検証で、更新後はrespringだけでなくsharingdを含む関連プロセスの再起動が必要です。
+**0.1.1修正候補：** iPhone 8の追加報告を受け、合成候補に必要なnative backingと、SDKの切断先・delegate後始末・空disconnectを修正しました。host全suite、Coreを含む両CPU clean build、package検査はPASSです。候補は `.build/reported-issues-20261101/packages/com.yyyywaiwai.airquick_0.1.1_iphoneos-arm64.deb`、SHA-256は `e82ca88bc565e931ebe3b479a545d09137c8128d78fd8b11ac8bb9fe74acdbb0` です。[Filebin](https://filebin.net/airquick-011-e2602fc9c51d40d5a46c2b02/com.yyyywaiwai.airquick_0.1.1_iphoneos-arm64.deb)／[根拠・検証・再試験手順](reports/iphone8-selection-multipeer-fix-20261101.md)。実機送受信は未検証で、更新後はrespringだけでなくsharingdを含む関連プロセスの再起動が必要です。
 
-**先行0.1.0静的解析候補：** 15.0／16.7.9／18.0／26.1／27.0正式版を調査し、15の旧送受信API、16のClassroomKit未ロード、任意プロパティの差を修正しました。候補は `.build/ios-compat/packages/com.yyyywaiwai.airquick_0.1.0_iphoneos-arm64.deb`、SHA-256は `7d2d333682c9cced657c2d83c548445e035c18106841bac3e7cb4f34ec073342`。上の実機検証版は上書きしていません。同じversion表記のためパスとSHAで区別してください。[当時のOS別の根拠・変更・残るリスク](reports/ios15-27-static-compatibility-20261101.md)
+**先行0.1.0静的解析候補：** 15.0／16.7.9／18.0／26.1／27.0正式版を調査し、15の旧送受信API、16のClassroomKit未ロード、任意プロパティの差を修正しました。候補は `.build/ios-compat/packages/com.yyyywaiwai.airquick_0.1.0_iphoneos-arm64.deb`、SHA-256は `7d2d333682c9cced657c2d83c548445e035c18106841bac3e7cb4f34ec073342` です。上の実機検証版は上書きしていません。同じversion表記のためパスとSHAで区別してください。[当時のOS別の根拠・変更・残るリスク](reports/ios15-27-static-compatibility-20261101.md)
 
 先行 0.1.0 の送信先選択は Combine の UUID 通知に一本化し、固定位置の選択関数と当時の私有 Swift enum 描画を削除しました。通知型、純正 navigation の共有項目要求の署名、Network endpoint/result の往復を検査します。当時は PIN / 進捗 / 完了を候補名に表示していました。0.1.7 の進捗表示については上記を参照してください。
 
 この共通版を iPhone 12 mini / iOS 17.0 に導入し、Android との双方向と、同じ候補画面からの iPhone → Mac を各 51 B・新規保存・SHA-256 一致で確認しました。実ログで UUID 通知経路の使用も確認しています。[実機検証](reports/uuid-subject-validation-20261031.md) / ハッシュ付きデータ（`research/evidence/uuid-subject-verified-20261031.json`）
 
-**iOS 15はiPhone 6s / 15.8.8で、0.1.10の純正画面と1 MiBファイルの双方向転送を確認しました。16 / 18 / 26 / 27とiPhone 8の実機送受信は未検証です。** 同じ通知を使うことだけで全 OS の私有 API 互換性を保証しません。以下の先行候補の試験は、現在の deb の実績とは分けて扱います。
+**iOS 15はiPhone 6s / 15.8.8で、0.1.10の純正画面と1 MiBファイルの双方向転送を確認しました。16 / 18 / 26 / 27とiPhone 8の実機送受信は未検証です。** 同じ通知を使うことだけで全 OS の私有 API 互換性を保証しません。以下の先行候補の試験は現在の deb の実績とは分けて扱います。
 
 ## 検証状況
 
@@ -138,7 +138,7 @@ iPhone の名前は `iPhone 12mini` に戻しました。AirDrop の受信設定
 - **iPhone → Android:** Android で標準 Quick Share の受信画面を開き、iPhone の共有画面から純正 AirDrop 画面の Android 候補を選択します。表示された 4 桁の PIN と共有内容を照合し、Android 側で承認します。
 - **Android → iPhone:** iPhone の純正 AirDrop 設定を「すべての人（10分間のみ）」にし、Android の標準 Quick Share で対象 iPhone を選択します。PIN と内容を照合し、iPhone の純正受信確認で承認します。
 
-Quick Share の受信公開は AirDrop 設定の「すべての人」のときに限ります。「連絡先のみ」での Quick Share 受信は実装対象外です。Apple 端末同士の純正 AirDrop における公開・受信の挙動は、OS の設定や両端末の状態に従います。
+Quick Share の受信公開は AirDrop 設定が「すべての人」のときに限ります。「連絡先のみ」での Quick Share 受信は実装対象外です。Apple 端末同士の純正 AirDrop における公開・受信の挙動は、OS の設定や両端末の状態に従います。
 
 ### Quick Share の端末名を変更する
 
@@ -178,7 +178,7 @@ PreferenceLoader を依存に追加しました。「設定」→「AirQuick」�
 
 Theos のビルドには、`PATH` に `gmake` があればそれを優先し、なければ `make` を使います。`AQ_MAKE` で明示的に指定することもできます。このホストでは GNU Make 4.4.1 の `gmake` でパッケージを作成しました。標準の GNU Make 3.81 では過去にインクリメンタルビルドが停止しており、今回の変更後は再試験していません。
 
-生成されたパッケージのパスは通常 `.theos/last_package` に記録されます。内容の再検査と SHA-256 の確認:
+生成されたパッケージのパスは通常 `.theos/last_package` に記録されます。内容の再検査と SHA-256 の確認には、次を実行します。
 
 ```sh
 ./scripts/check-package.sh "$(cat .theos/last_package)"
@@ -198,7 +198,7 @@ iproxy --source 127.0.0.1 --udid TARGET 2222:22  # 別ターミナルで起動
 
 パッケージ ID は `com.yyyywaiwai.airquick` です。旧 `dev.airquick` 版は `Conflicts` / `Replaces` により導入時に置き換えられます。パッケージ ID の変更自体では Framework の Bundle ID を変更していません。最新候補には上記の端末名・通信媒体の変更が含まれます。
 
-接続先は `SSH_HOST`、`SSH_PORT`、`SSH_USER` で変更できます。既定値は `127.0.0.1`、`2222`、`root` です。導入スクリプトはパッケージを検査して `dpkg -i` を実行します。0.1.10以降のパッケージは、設定処理の最後に`sharingd`と`AirDrop`を終了し、次の起動で新版を読み込みます。SpringBoardや端末全体は再起動しません。**進行中の共有は中断するため、転送終了後に導入してください。** 旧版を導入する場合や手動で読み直す場合は、次を実行します。
+接続先は `SSH_HOST`、`SSH_PORT`、`SSH_USER` で変更できます。既定値は `127.0.0.1`、`2222`、`root` です。導入スクリプトはパッケージを検査して `dpkg -i` を実行します。0.1.10以降のパッケージは設定処理の最後に`sharingd`と`AirDrop`を終了し、次の起動で新版を読み込みます。SpringBoardや端末全体は再起動しません。**進行中の共有は中断するため、転送終了後に導入してください。** 旧版を導入する場合や手動で読み直す場合は、次を実行します。
 
 ```sh
 ssh -p 2222 root@127.0.0.1 '{ killall AirDrop 2>/dev/null || true; }; killall sharingd'

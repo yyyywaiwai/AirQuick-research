@@ -10,7 +10,7 @@
 
 後続試験では PIN 1243 の純正 AirDrop banner を screenshot で取得し、Android と照合して `screen tap` で受諾、保存まで成功した。banner 表示中の `ui tree` は背後の Settings を返したため、AX 要素から受諾できたとは扱わない。使用した座標はその試行の画面から取得した値であり、古い座標を次の試行に再利用しない。`screen ocr` は当該試行で `OCR screenshot failed` となり、照合には使わなかった。
 
-返送は Files の既知 51 B ファイルを AX で特定し、現在のセル位置を確認して `screen long-press` → 純正「共有」→ Xiaomi 14 候補を操作した。`ui tree` で iPhone の PIN 2567 を確認し、Android 側で照合・受諾してサイズ・SHA-256 が一致した。[実機検証](device-validation.md) を参照。実機への接続と操作は各端末の担当者に分けて行った。
+返送では Files の既知 51 B ファイルを AX で特定し、現在のセル位置を確認して `screen long-press` → 純正「共有」→ Xiaomi 14 候補を操作した。`ui tree` で iPhone の PIN 2567 を確認し、Android 側で照合・受諾してサイズ・SHA-256 が一致した。[実機検証](device-validation.md) を参照。実機への接続と操作は各端末の担当者に分けて行った。
 
 操作前に最新の画面と対象情報を照合し、受諾ボタン・送信元・PIN を識別できる場合に限り、確認した CLI 仕様に従って操作する。操作結果は別途画面と転送状態で検証し、失敗やタイムアウトを成功とみなさない。詳細や実機結果は担当者の検証後に追記する。
 
@@ -42,4 +42,4 @@
 
 新規検証ファイルの純正 AirDrop バナーに、Xiaomi 14・PIN 7104・`airquick-android-ui-fix-20261031.txt` を確認した。現在の 375×812 キャプチャの「受け入れる」（270,152）を `icli screen tap` で操作し、iCloud Drive Downloads への 51 B 保存・SHA 一致と Android「送信しました」を確認した。AX tree は当該バナーを返さなかったため、過去の座標を根拠なく再使用せず、その時点の画像と PIN を照合した。
 
-`icli screen shot` は出力拡張子を `.png` にしても今回 JPEG を返した。キャプチャによって画面の一部が黒く見えることがあり、原因は未確定。バナーの画像確認は、ホストで PNG へ変換したコピーとローカル Apple Vision OCR も照合に使った。OCR が空の画像で PIN を推定して承認する操作はしていない。診断用 OCR は `.build/ocr.swift` に限定し、製品へ追加していない。
+`icli screen shot` は出力拡張子を `.png` にしても今回 JPEG を返した。キャプチャによって画面の一部が黒く見えることがあり、原因は未確定。バナーの画像確認では、ホストで PNG へ変換したコピーとローカル Apple Vision OCR も照合に使った。OCR が空の画像で PIN を推定して承認する操作はしていない。診断用 OCR は `.build/ocr.swift` に限定し、製品へ追加していない。

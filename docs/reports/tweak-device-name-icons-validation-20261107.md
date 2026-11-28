@@ -16,7 +16,7 @@
 
 ## Quick Share の広告だけが設定した名前に変わる
 
-iPhone の受信設定を一時的に Everyone にし、Mac の `NetServiceBrowser` で Quick Share の `_FC9F5ED42C8A._tcp.` を探索しました。TXT の `n` を復号し、既存の `EndpointInfo.swift` で解析した結果です。Android の画面表示を読んだ結果ではありません。
+iPhone の受信設定を一時的に Everyone にし、Mac の `NetServiceBrowser` で Quick Share の `_FC9F5ED42C8A._tcp.` を探索しました。次の表は TXT の `n` を復号し、既存の `EndpointInfo.swift` で解析した結果です。Android の画面表示を読んだ結果ではありません。
 
 | 時刻（JST） | 実広告の端末名 | 操作 |
 |---|---|---|
@@ -66,7 +66,7 @@ iPhone の設定画面で再び `AirQuick QS Test` を保存し、Everyone を�
 
 Return を押してもキーボードが残る現象を iPhone 12 mini / iOS 17.0 で再現しました。入力中の `QS-12mini` はまだ保存されていなかったため、修正前に画面から戻って保存し、利用者の入力を保持しています。
 
-入力セルに設定フレームワークの `textFieldShouldPopOnReturn = true` を追加しました。現在の inline セルでは Return で編集を終了し、名前を保存します。独自の preference bundle や Settings 全体への hook は追加していません。将来、別の編集 pane や controller delegate を使う構成に変える場合は、Return 時の画面遷移も再確認する前提を plist に記載しています。
+入力セルに設定フレームワークの `textFieldShouldPopOnReturn = true` を追加しました。現在の inline セルでは Return で編集を終了し、名前を保存します。独自の preference bundle や Settings 全体への hook は追加していません。将来、別の編集 pane や controller delegate を使う構成に変える場合は Return 時の画面遷移も再確認する、という前提を plist に記載しています。
 
 更新した deb の再導入後、`QS-12mini Check` を入力して Return を押し、キーボードが閉じること、設定値が即座に保存されること、AirQuick のページに留まることを確認しました。その後 `QS-12mini` に戻し、再度 Return でキーボードが閉じることも確認しています。AirDrop は Contacts Only、10分制限解除は元の ON のままです。
 
@@ -74,7 +74,7 @@ Return を押してもキーボードが残る現象を iPhone 12 mini / iOS 17.
 
 ## 試験後の状態と確認範囲
 
-- 入力欄の拡大と Return の修正を含む AirQuick 0.1.12 を導入したままです。deb の SHA-256 は `428d04bfe51771271008dd9648f2ad56430563e5455f46cc4df0c2acfa946328`。Return 修正前の deb は `.build/tweak-custom-name/return-key/before-return-key.deb` に保存しました。
+- 入力欄の拡大と Return の修正を含む AirQuick 0.1.12 を導入したままです。deb の SHA-256 は `428d04bfe51771271008dd9648f2ad56430563e5455f46cc4df0c2acfa946328` です。Return 修正前の deb は `.build/tweak-custom-name/return-key/before-return-key.deb` に保存しました。
 - 端末名分離・レイアウト試験のテスト用別名は削除しました。Return 修正時に利用者が入力していた `QS-12mini` は保存し、最終状態でも保持しています。
 - AirDrop は元の Contacts Only、システム名は元の `iPhone 12mini` です。
 - 元から有効だった `DisableEveryoneTimeout = true` は保持しました。

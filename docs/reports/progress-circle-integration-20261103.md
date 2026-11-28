@@ -1,6 +1,6 @@
 # AirDrop 純正進捗表示の統合（0.1.7）
 
-2026-11-03 時点の実装・調査記録です。Quick Share の送信状態を純正 AirDrop 画面の進捗表示につなぎます。独自の円やボタンは追加しません。対応外の modern UI や必要な API を取得できない場合は、従来の候補名による状態表示を使用します。静的解析やホスト fixture の結果は、実機の表示・転送を示すものではありません。
+2026-11-03 時点の実装・調査記録です。Quick Share の送信状態を純正 AirDrop 画面の進捗表示につなぎます。独自の円やボタンは追加しません。対応外の modern UI の場合や、必要な API を取得できない場合は、従来の候補名による状態表示を使用します。静的解析やホスト fixture の結果は、実機の表示・転送を示すものではありません。
 
 ## 実装
 
@@ -50,12 +50,12 @@ PIN は引き続き対象候補に表示し、相手側と照合します。進�
 
 先行する PIN 5866 / 1873 の試行は承認されず、30 秒の待機期限が切れ、受信ファイルはありませんでした。全試行が初回から成功した結果ではありません。新しい panic / crash は確認されず、直近の resource event は以前の 12:59 のものでした。長期安定性を示す結果ではありません。
 
-導入時に `install.sh` がリモート zsh の読み取り専用変数 `status` を使っていた問題を `result` に変更しました。Bash / zsh の mock fixture と、修正後の実機への再導入の終了コード 0 を確認しています。
+導入時に `install.sh` がリモート zsh の読み取り専用変数 `status` を使っていた問題があり、この変数を `result` に変更しました。Bash / zsh の mock fixture と、修正後の実機への再導入の終了コード 0 を確認しています。
 
 ### 試験後の状態
 
 - iPhone 上の試験用原本 2 件と Mac 上の試験用受信ファイル 1 件は、サイズと SHA-256 を照合して削除しました。Mac 側は削除前に inode 128827344 も確認しています（`.build/progress-circle/fixture-cleanup.json`）。
-- Android の試験用受信ファイル 48 B / 512 MiB も削除し、対象名の完了ファイルが残っていないことを確認しました。512 MiB は削除前に inode 46099 を確認。48 B は受信前に同名ファイルがなく、サイズ・SHA-256・mtime を照合しましたが、初回受信時の inode は未記録です。削除直前の inode は 58091 でした（`.build/progress-circle/android-cleanup-48.txt` / `android-cleanup-512.txt`）。
+- Android の試験用受信ファイル 48 B / 512 MiB も削除し、対象名の完了ファイルが残っていないことを確認しました。512 MiB は削除前に inode 46099 を確認しました。48 B は受信前に同名ファイルがなく、サイズ・SHA-256・mtime を照合しましたが、初回受信時の inode は未記録です。削除直前の inode は 58091 でした（`.build/progress-circle/android-cleanup-48.txt` / `android-cleanup-512.txt`）。
 - Android は Quick Share を「誰にも許可しない」にし、ホームに戻しました。Bluetooth / Wi-Fi は ON、元の 5220 MHz AP に接続、充電中の画面維持値 15 は変更していません。一回限りの監視処理は終了し、試験用の照合 JSON は削除済みです。
 - iPhone の `DiscoverableMode` は試験前後とも `Everyone` でした。ユーザーの 10 分制限スイッチは変更していません（`.build/progress-circle/ios-sharing-before.plist` / `ios-sharing-after.plist`）。この状態が永久に続くことを示すものではありません。
 - Android の入力調査中、既存の logcat リングバッファを誤って消去しました。この操作自体ではファイルや設定は変更していません。[Android 側の記録](../../research/progress-circle/android-adb.md)

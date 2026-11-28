@@ -16,9 +16,9 @@ iOS 15.0・16.7.9・18.0・26.1・27.0の配布バイナリを調べ、受信確
 | 26.1 / 23B85 | iPhone17,3 / arm64e | 通常タップ→UUID Subject→型付きconsumer、共有項目要求、受信managerのABI・state・辞書キーを確認 | 26専用の追加修正を要する差なし |
 | 27.0 / 24A437 release | iPhone17,3 / arm64e | 実AirDropのactivity生成→preview上限→itemDataRequest→navigation→host proxy、UUID consumer、受信API・stateを確認 | 27専用の追加修正を要する差なし |
 
-18／26／27ではNetworkの必須19関数とCombineのsendが存在し、通常候補選択に必要な型・呼び出し経路を確認した。15はNetwork必須19関数中12関数、16は2関数が見つからず、両版では既存legacy経路を利用する。欠けた関数を推測で代用するmodern移植は行っていない。
+18／26／27ではNetworkの必須19関数とCombineのsendが存在し、通常候補選択に必要な型・呼び出し経路を確認した。15はNetwork必須19関数中12関数、16は2関数が見つからず、両バージョンでは既存legacy経路を利用する。欠けた関数を推測で代用するmodern移植は行っていない。
 
-27の主根拠には正式版24A437を使用した。以前の27.0 beta／27.2 Development buildの証拠は別資料として保持し、正式版の結論に混ぜていない。26は26.1の代表構成であり、26系の全minor版を調べたという意味ではない。
+27の主根拠には正式版24A437を使用した。以前の27.0 beta／27.2 Development buildの証拠は別資料として保持し、正式版の結論に混ぜていない。26は26.1の代表構成であり、26系の全minorバージョンを調べたという意味ではない。
 
 ## 製品の変更
 
@@ -38,7 +38,7 @@ iOS 15.0・16.7.9・18.0・26.1・27.0の配布バイナリを調べ、受信確
 
 ## 検証結果
 
-- `AIRQUICK_HOST_ONLY=1 scripts/test.sh`の最新ソース全suiteがexit 0。旧／新送信、setter有無、modern有効／無効、既存Core／P2P／provider／選択／cache回帰を含む。
+- `AIRQUICK_HOST_ONLY=1 scripts/test.sh`の最新ソース全suiteがexit 0。旧／新送信、setter有無、modern有効／無効、既存Core／P2P／provider／選択／cache回帰テストを含む。
 - 新受信fixtureで、旧API選択・型不一致拒否・未知UTI・client保持／解放・承認／拒否／完了・初期化失敗・不正辞書の後始末を確認。URLの空files、UTI呼出なし、保存先待ち、完了Itemsも確認した。
 - 既存クラスのロード省略、ロード失敗後の再試行、ロード後のクラス不在、現クラスのABI不適合拒否も確認した。
 - 独立レビューと対象テストの再実行で、変更起因の修正必須バグは見つからなかった。
@@ -56,7 +56,7 @@ iOS 15.0・16.7.9・18.0・26.1・27.0の配布バイナリを調べ、受信確
 
 ## 残る検証とリスク
 
-- 対象は表の代表build／端末／CPU。全OS minor版・機種・共有形式・drag/drop・同時転送・長期安定性を網羅した試験ではない。
+- 対象は表の代表build／端末／CPU。全OS minorバージョン・機種・共有形式・drag/drop・同時転送・長期安定性を網羅した試験ではない。
 - 静的な型・呼び出し関係とhost fixtureは、実機でのロード順・hook導入・PAC／Swift ABI・server捕捉・候補描画・ユーザー承諾・保存・実送受信を保証しない。
 - iOS 15のclient activateは非同期。既存共通経路で直接serverへstateを送るため、XPC接続と実受信確認UIの順序は実機での確認が残る。時間待ちで隠す変更は入れていない。
 - 提供ログのL2CAP open失敗は根本原因未確定で、今回のAPI互換性修正により解消したとは扱わない。

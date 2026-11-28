@@ -2,7 +2,7 @@
 
 ## 対象と結論
 
-対象は iPhone13,1 / iOS 17.0 (21A329) の DeviceSupport 内 `System/Library/Frameworks/Network.framework/Network`、arm64e UUID `FEA84175-E98E-3156-BB1D-E670F2A0D000`、SHA-256 `25d1c176490bba657293c71710d932989917a2b36f82abb36839c90cef365edf`。アドレスはこの画像の unslid VM address である。
+対象は iPhone13,1 / iOS 17.0 (21A329) の DeviceSupport 内 `System/Library/Frameworks/Network.framework/Network`、arm64e UUID `FEA84175-E98E-3156-BB1D-E670F2A0D000`、SHA-256 `25d1c176490bba657293c71710d932989917a2b36f82abb36839c90cef365edf`。アドレスはこのイメージの unslid VM address である。
 
 `nw_endpoint_create_application_service` と `nw_browse_result_create` の非 NULL 戻りは、この iOS 17.0 (21A329) の正常系について **+1 が静的・独立プロセス実測の両方から支持される**。ただし下の shared-cache 最適化済み branch 先はバイナリとして直接読めておらず、stub ターゲットの名前は完全に直接検証できていない。各一回の観測はあらゆる入力や別の OS ビルドへの一般化を意味しない。
 
@@ -18,7 +18,7 @@
 
 `xcrun otool -Iv Network` は Network ローカルの `__TEXT,__auth_stubs` と import 名を列挙できる。一方、関数本体に現れる `0x18d898xxx` は抽出済み Network image の範囲外の shared-cache preoptimized stub 群であり、`llvm-objdump` が付ける最寄りシンボル `objc_msgSend$writeToFile:atomically:+...` は実際の解決名ではない。
 
-次の複数の branch は、ローカル import stub の各アドレスに **すべて同じ差 `0x4d5173c` を加えた値**に一致し、かつ機械語の引数・使用レジスタとも一致する：
+次の複数の branch はローカル import stub の各アドレスに **すべて同じ差 `0x4d5173c` を加えた値**に一致し、かつ機械語の引数・使用レジスタとも一致する。
 
 | local stub | import | external branch candidate |
 |---|---|---|
@@ -30,7 +30,7 @@
 | `0x188b47204` | `_objc_retain_x19` | `0x18d898940` |
 | `0x188b47234` | `_objc_retain_x21` | `0x18d898970` |
 
-対応は強い証拠だが、cache 由来の元データがなければ、一定差のみを根拠にした stub 実体の直接証明とは扱わない。`xcrun dyld_info -fixups Network` は抽出画像で `malformed mach-o image: indirect symbol table iextdefsym != nlocalsym` を返した。DeviceSupport は元の共有キャッシュ全体を含まず、`0x18d898xxx` 自体の命令は読めていない。`libobjc.A.dylib` の実 export は別アドレスにある。
+対応は強い証拠だが、cache 由来の元データがなければ、一定差のみを根拠にした stub 実体の直接証明とは扱わない。`xcrun dyld_info -fixups Network` は抽出イメージで `malformed mach-o image: indirect symbol table iextdefsym != nlocalsym` を返した。DeviceSupport は元の共有キャッシュ全体を含まず、`0x18d898xxx` 自体の命令は読めていない。`libobjc.A.dylib` の実 export は別アドレスにある。
 
 ## 独立プロセスでの実測
 

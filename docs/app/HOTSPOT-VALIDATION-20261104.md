@@ -69,7 +69,7 @@ AP 接続の設定取得では、OS が `nil` を返した場合を「登録済�
 
 ログを時系列で照合すると、受信側が暗号化フレームを送った時点で Android 側のローカル承認・暗号化がまだ完了しておらず、先行フレームが平文として破棄された可能性があります。後続のシーケンス不一致と整合しますが、修正後の実機再試験による確認が必要です。ログ中の BWU 開始・Android 側への AP ホスト要求は、AP 参加や帯域切替の成功を意味しません。
 
-この対策として、受信 BLE 接続に限り、peer の真正な暗号フレームを受信するまで暗号化送信を待機する app 専用 gate を実装しました。channel 単位の状態、期限・切断時の解除、他 channel への非干渉をホストテストで確認しています。**この gate は上記 3 回の失敗試行には適用していません。** 後続の実機試行結果は下記のとおりです。
+この対策として、受信 BLE 接続に限り、peer の真正な暗号フレームを受信するまで暗号化送信を待機させる app 専用 gate を実装しました。channel 単位の状態、期限・切断時の解除、他 channel への非干渉をホストテストで確認しています。**この gate は上記 3 回の失敗試行には適用していません。** 後続の実機試行結果は下記のとおりです。
 
 ### 共通 LAN 対照
 
@@ -98,7 +98,7 @@ BLE 修正を含む署名ビルド、コンパイル条件監査、インスト�
 
 ### Touch ID 承認後の再試行（2026-11-05 02:46）
 
-承認後は操作ツールが正常応答し、USB 経由で Wi-Fi を切り替えても制御を維持できました。iPad の Wi-Fi オン・未接続を確認してから、Android → iPad を再試行しています。BLE gate の認証、両画面の PIN 一致、AP 参加確認の表示までは進みましたが、参加応答前に 02:46:51 に接続処理の 30 秒期限を迎え、共有準備も終了しました。ファイル受信は承認しておらず、AP 加入・転送・ハッシュ一致の新たな成功実績はありません。
+承認後は操作ツールが正常応答し、USB 経由で Wi-Fi を切り替えても制御を維持できました。iPad の Wi-Fi オン・未接続を確認してから、Android → iPad を再試行しています。BLE gate の認証、両画面の PIN 一致、AP 参加確認の表示までは進みましたが、参加応答前の 02:46:51 に接続処理の 30 秒期限を迎え、共有準備も終了しました。ファイル受信は承認しておらず、AP 加入・転送・ハッシュ一致の新たな成功実績はありません。
 
 期限切れ後も OS の確認画面が残るため、次回はその画面を閉じて callback を確認し、利用者が操作できるタイミングに合わせて再試行します。参加確認画面の自動操作には不確実性があるため、利用者に「接続」を押す操作を依頼しています。
 
@@ -116,6 +116,6 @@ Android 側の時系列証拠は `.build/airquick-app/hotspot-validation/resume-
 
 - iOS の公開 API による Wi-Fi Aware は iOS 26 以降の別方式です。標準 Wi-Fi Direct のグループ作成 API と同じものではありません。参照：[Apple Wi-Fi API overview](https://developer.apple.com/documentation/technotes/tn3111-ios-wifi-api-overview)。
 - 接続中の Xiaomi 14 から取得した `dumpsys wifiaware` は、`isNanPairingSupported=false` を報告しました。Aware 自体の有無と、ペアリングを含む相互運用要件は区別します。端末・OS 更新後にこの値が維持されるとは限りません。参照：[Android Aware pairing](https://developer.android.com/reference/android/net/wifi/aware/Characteristics#isAwarePairingSupported())。
-- 試行中の Android `dumpsys wifip2p` では `groupFormed=true`、`isGroupOwner=true`、`isGO=true` を確認しました。iOS はそのネットワークへ通常の Wi-Fi クライアントとして参加する経路であり、iOS が Wi-Fi Direct のネイティブ API でグループ交渉したことを示しません。
+- 試行中の Android `dumpsys wifip2p` では `groupFormed=true`、`isGroupOwner=true`、`isGO=true` を確認しました。iOS がそのネットワークへ通常の Wi-Fi クライアントとして参加する経路であり、iOS が Wi-Fi Direct のネイティブ API でグループ交渉したことを示しません。
 - 利用者から、iPad を普段の Wi-Fi に接続し、試験でオフにした 5GHz・2.4GHz の両保存済みネットワークの自動接続を復元した旨の回答を受けました。USB 切断後のため、復元後の設定画面をこちらで再確認したわけではありません。
 - 転送試験とログ採取は終了しました。1 GiB 双方向の AP 転送・保存・ハッシュ一致は引き続き未確認です。

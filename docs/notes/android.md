@@ -35,7 +35,7 @@
 
 ## iPhone → Android 実転送
 
-2026-10-31、iPhone ネイティブ共有シートで Android を選択した後、Android 標準 Quick Share に受信承認画面と 4 桁 PIN が表示された。親側で iPhone core のハンドシェイク PIN と一致を確認してから Android で承認した。Android の Quick Share には「受信しました」と表示され、`/sdcard/Download/Quick Share/airquick-ios-20261031.txt` に実ファイルが保存された。
+2026-10-31、iPhone ネイティブ共有シートで Android を選択した後、Android 標準 Quick Share に受信承認画面と 4 桁 PIN が表示された。親側で iPhone core のハンドシェイク PIN との一致を確認してから Android で承認した。Android の Quick Share には「受信しました」と表示され、`/sdcard/Download/Quick Share/airquick-ios-20261031.txt` に実ファイルが保存された。
 
 - 送信元および受信先: 38 バイト、SHA-256 `390356129fdc32dc20fd0f019ef7712492cbe6cb5bf5262e2e0413e6fb68e6ad`（iPhone 側確認値と一致）。
 - PIN は Android 画面と iPhone 側 core ログで照合した。iPhone ネイティブ UI 上の PIN 表示は別途未検証。
@@ -88,7 +88,7 @@ Android 送信の新規サンプル `airquick-android-ui-fix-20261031.txt` は 5
 
 ### 08:18 JST：継続試験用の画面維持
 
-初期状態への復元確認後、利用者が許可した充電中の画面維持のみ `stay_on_while_plugged_in=15` に再設定した。goal が継続中のためロック解除の再依頼を避けるためで、Quick Share は非公開、Bluetooth は OFF のまま。最終的に不要になれば `adb shell settings put global stay_on_while_plugged_in 0` で初期値に戻す。根拠：`research/evidence/android-continued-test-screen-awake-20261031.txt`。
+初期状態への復元確認後、利用者が許可した充電中の画面維持のみ `stay_on_while_plugged_in=15` に再設定した。goal が継続中なので、ロック解除の再依頼を避けるためである。Quick Share は非公開、Bluetooth は OFF のまま。最終的に不要になれば `adb shell settings put global stay_on_while_plugged_in 0` で初期値に戻す。根拠：`research/evidence/android-continued-test-screen-awake-20261031.txt`。
 
 ### 利用者による page scan 元値の確認
 

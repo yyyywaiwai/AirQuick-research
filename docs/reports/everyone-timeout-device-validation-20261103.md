@@ -4,7 +4,7 @@
 
 試験後は AirQuick 0.1.6 を導入したまま、AirDrop は元の Contacts Only、解除オプションは元の未設定（既定 OFF）へ戻した。今回受信した51 B のファイルは保持している。
 
-以下の `device/` は、ローカルの `.build/everyone-timeout/device/` を指す。
+以下の `device/` はローカルの `.build/everyone-timeout/device/` を指す。
 
 ## 導入したもの
 
@@ -68,9 +68,9 @@ Mac の純正 Finder でも探索を開き直して iPhone 12 mini の候補を�
 
 ## 期限超過後の Android からの発見・受信
 
-11分の計測後、Android 側で共有画面を開き直して新規に探索し、iPhone 12 mini を発見した。今回用に用意した `airquick-everyone-20261103.txt`（51 B）の送信を開始し、両端末の PIN `2632` とファイル名を照合した後、iPhone の純正受信確認で「受け入れる」を選んだ。
+11分の計測後、Android 側で共有画面を開き直して新規に探索し、iPhone 12 mini を発見した。今回のために用意した `airquick-everyone-20261103.txt`（51 B）の送信を開始し、両端末の PIN `2632` とファイル名を照合した後、iPhone の純正受信確認で「受け入れる」を選んだ。
 
-iPhone 側で受信完了を確認し、14:00:33に保存済みの実ファイルを読み戻した。原本と受信ファイルのサイズはともに51 B、SHA-256 が一致した。元の Everyone 選択から約13分36秒後の観測であり、途中で Everyone を再選択していない。
+iPhone 側で受信完了を確認し、14:00:33に保存済みの実ファイルを読み戻した。原本と受信ファイルのサイズはともに51 B で、SHA-256 が一致した。元の Everyone 選択から約13分36秒後の観測であり、途中で Everyone を再選択していない。
 
 ```text
 sha256:
@@ -86,11 +86,11 @@ received path:
 
 受信完了後もオプションを ON にしたまま、Everyone の開始日時を変えずに `sharingd` だけを再起動した。`device/restart-on-validation.json` では、再起動前の PID 12868 から13177に変わり、14:01:36と14:01:42の両サンプルでも Everyone / `true` / 元の開始日時 `2026-11-03T04:46:57.526Z` を維持した。Everyone を選び直して期限を延長した試験ではない。
 
-この再起動中、最初のログ採取は旧 PID に絞っていたため、新 PID の初期化・startup 期限切れ呼び出しの直接ログは採れていない。再起動後の保持は、保存値と PID の機能観測として扱う。startup hook 内部を直接計測した証拠とは区別する。
+この再起動中、最初のログ採取は旧 PID に絞っていたため、新 PID の初期化・startup 期限切れ呼び出しの直接ログは採れていない。再起動後の保持は保存値と PID の機能観測として扱う。startup hook 内部を直接計測した証拠とは区別する。
 
-14:02:25に PreferenceLoader のスイッチだけを OFF にした。`device/off-expired-validation.json` では、操作前の Everyone / `true` が、2.779秒後には Contacts Only / `false` へ変わった。Everyone の開始日時は元のままで、OFF の時点から新たな10分を付与していない。
+14:02:25に PreferenceLoader のスイッチだけを OFF にした。`device/off-expired-validation.json` では、操作前の Everyone / `true` が2.779秒後には Contacts Only / `false` へ変わった。Everyone の開始日時は元のままで、OFF の時点から新たな10分を付与していない。
 
-OFF 試験では、全 PID を対象とするログ採取を開始し直した。`device/mode-syslog.txt` に、同じ PID 13177 で次の順序を記録した。
+OFF 試験では全 PID を対象とするログ採取を開始し直した。`device/mode-syslog.txt` に、同じ PID 13177 で次の順序を記録した。
 
 - 14:02:27.044: 純正の期限タイマーを残り0秒で作成。
 - 14:02:27.044: `Everyone mode expired - setting to Contacts Only`。
@@ -122,7 +122,7 @@ Android の画像・UI XML は個人名を含み得るため、この文書に�
 
 ## 試験終了時の状態
 
-14:03:44の `device/final-state.json` で、AirQuick 0.1.6 / PreferenceLoader 2.2.8 の継続導入、Contacts Only、解除オプション未設定、純正の `EveryoneModeExpiryTimeInterval` も未設定であることを確認した。オプションのキーを削除して変更通知を送り、設定画面のスイッチも `0` / OFF であることを確認した。受信モードと解除オプションの設定は試験前に戻っている。
+14:03:44の `device/final-state.json` で、AirQuick 0.1.6 / PreferenceLoader 2.2.8 の継続導入、Contacts Only、解除オプション未設定、純正の `EveryoneModeExpiryTimeInterval` も未設定であることを確認した。オプションのキーを削除して変更通知を送り、設定画面のスイッチも `0` / OFF であることを確認した。受信モードと解除オプションの設定は試験前の状態に戻っている。
 
 同時点で `sharingd` は PID 13177、製品の Wi-Fi helper は PID 12860で生存していた。今回取得した `sharingd` と設定アプリのクラッシュ照会はともに0件だったが、長時間安定性や端末全体のクラッシュ不在を証明するものではない。
 
@@ -132,4 +132,4 @@ Android は共有画面を終了してホームへ戻し、無線・公開範囲
 
 ## 未検証の範囲
 
-オプション ON で Everyone を選んだ場合は、利用者が手動で公開範囲を変えるまで近くの相手に発見される状態が続く。受信の承認やファイル検証を省略する機能ではない。他機種・他 OS、長時間連続利用、Apple 端末との今回の版での送受信、Simulator XCTest は未検証。
+オプション ON で Everyone を選んだ場合は、利用者が手動で公開範囲を変えるまで近くの相手に発見される状態が続く。受信の承認やファイル検証を省略する機能ではない。他機種・他 OS、長時間連続利用、Apple 端末との今回のバージョンでの送受信、Simulator XCTest は未検証。

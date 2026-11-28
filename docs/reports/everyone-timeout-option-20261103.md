@@ -43,7 +43,7 @@ OFF に戻すと、元の Everyone 選択時点からの期限が復活する。
 
 `_scheduleCheckForEveryoneModeExpiry` は `0x1001dce40` で `_dispatch_main_q` をタイマーの実行キューに指定する。設定変更通知から singleton を取得し、cancel / schedule を呼ぶ処理も main queue に dispatch する。`+sharedMonitor` は単なる参照取得ではなく初回には生成・`activate` を伴うので、バックグラウンドの設定読み取りキュー上で呼ばない。
 
-期限切れ hook 自体は、元の呼び出しキューと同期性を保つ。実機で全呼び出し元のキューを計測した結果ではない。
+期限切れ hook 自体は元の呼び出しキューと同期性を保つ。実機で全呼び出し元のキューを計測した結果ではない。
 
 ## OS ごとの確認範囲
 
@@ -57,11 +57,11 @@ OFF に戻すと、元の Everyone 選択時点からの期限が復活する。
 
 iOS 16 の対象 SHA-256 は `7bea52f70bbae225393b83eba2e294210daa709a107b9733ca80a607545885fa`。iOS 18 は `939a3ac5bf92bf6dd6e724673047f9be094c9bf02cf72ea1c208fa1cc5cb8832`。
 
-実装では、プロセスが `sharingd` であること、クラスと必要メソッドの存在、戻り値・引数の型を確認してから hook を登録する。メソッド名の一致だけで、未検証 OS の動作を保証しない。
+実装では、プロセスが `sharingd` であること、クラスと必要メソッドの存在、戻り値・引数の型を確認してから hook を登録する。メソッド名の一致だけでは未検証 OS の動作を保証しない。
 
 ## 回帰テストと実機確認
 
-ホストの fixture では、既定 OFF、ON / OFF の切り替え、期限切れの YES / NO 両経路、手動 Off / Contacts Only の維持、不正な設定値、クラス・メソッド・型の不一致を検査する。PreferenceLoader の設定キー、ドメイン、変更通知名、配布パッケージ内の設定ファイルも一致を検査する。
+ホストの fixture では、既定 OFF、ON / OFF の切り替え、期限切れの YES / NO 両経路、手動 Off / Contacts Only の維持、不正な設定値、クラス・メソッド・型の不一致を検査する。PreferenceLoader の設定キー、ドメイン、変更通知名、配布パッケージ内の設定ファイルについても一致を検査する。
 
 実機では Everyone を明示選択した後、ON で10分を超えて Apple / Quick Share の両方から公開状態を確認する。続いて手動 Off / Contacts Only、期限後のオプション OFF、sharingd 再起動、再度の Everyone 選択を確認する。設定画面の純正「10分間のみ」ラベルは、この期限切れ hook だけでは変更されない。
 
@@ -93,8 +93,8 @@ Core SHA-256: 6857e6f61ad5b5fba267b83b3bc316dc59031e46f155eb3da56a0c026ffd6c0a
 tweak SHA-256: a8b28eaeed0eedd81a301c04eb98ff2e650c78927559bc2bd62a3ba13647f7a6
 ```
 
-`scripts/check-package.sh` で設定 plist、PreferenceLoader 依存、キー・ドメイン・既定値・通知名、両アーキテクチャを確認した。0.1.6以降では設定の欠落・不一致を拒否し、0.1.0〜0.1.5の歴史版の検査は維持する。実行ログは `.build/everyone-timeout/` にある。
+`scripts/check-package.sh` で設定 plist、PreferenceLoader 依存、キー・ドメイン・既定値・通知名、両アーキテクチャを確認した。0.1.6以降では設定の欠落・不一致を拒否し、0.1.0〜0.1.5の旧バージョンの検査は維持する。実行ログは `.build/everyone-timeout/` にある。
 
-`AIRQUICK_HOST_ONLY=1 ./scripts/test.sh` は全 suite を終了コード0で完了し、最終行は `HOST SUITE PASSED (Simulator skipped by AIRQUICK_HOST_ONLY=1)` だった。初回の統合 fixture のリンクエラーは、新しい設定関数の stub を `P2PLifecycleFixture.mm` に追加して解消した後、最初から再実行した。成功ログは `host-tests.log`、初回の失敗ログは `host-tests-first.log` に保持している。
+`AIRQUICK_HOST_ONLY=1 ./scripts/test.sh` は全 suite を終了コード0で完了し、最終行は `HOST SUITE PASSED (Simulator skipped by AIRQUICK_HOST_ONLY=1)` だった。初回の統合 fixture のリンクエラーは、新しい設定関数の stub を `P2PLifecycleFixture.mm` に追加して解消した。その後、最初から再実行した。成功ログは `host-tests.log`、初回の失敗ログは `host-tests-first.log` に保持している。
 
 上の PASS はローカル検証段階のホスト fixture とパッケージ検査の結果である。その後、同じ候補パッケージを iPhone 12 mini / iOS 17.0 に導入し、11分超の Everyone 維持、期限超過後の51 B受信、sharingd 再起動、OFF 時の期限復帰を確認した。[実機検証の条件・証拠・制約](everyone-timeout-device-validation-20261103.md) を参照。Simulator XCTest は実施していない。

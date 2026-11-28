@@ -2,7 +2,7 @@
 
 ## sharingd：広告の観測
 
-iPhone の `sharingd` 内で一時的な Nearby Connections BLE probe を動かし、Android 標準 Quick Share の送信画面でテスト用候補が表示された。Android は Wi-Fi が ON のままアクセスポイント未接続で、`wlan0` の IPv4 アドレスと経路はいずれも 0 件だった。この条件で、iPhone 側の「すべての人」を選択してから 5 秒後と 12 秒後の両方に候補が見えていた。最初に表示された正確な時刻は測っていない。
+iPhone の `sharingd` 内で一時的な Nearby Connections BLE probe を動かしたところ、Android 標準 Quick Share の送信画面でテスト用候補が表示された。Android は Wi-Fi が ON のままアクセスポイント未接続で、`wlan0` の IPv4 アドレスと経路はいずれも 0 件だった。この条件で、iPhone 側の「すべての人」を選択してから 5 秒後と 12 秒後の両方に候補が見えていた。最初に表示された正確な時刻は測っていない。
 
 根拠：Android 画面・ネットワーク状態・復元記録（`research/evidence/p2p-radio2-sharingd-android-discovery-20261031.json`）、sharingd の較正ログ（`research/evidence/p2p-radio2-sharingd-ble-live-20261031.txt`）。
 
@@ -10,7 +10,7 @@ iPhone の `sharingd` 内で一時的な Nearby Connections BLE probe を動か�
 
 - 独立 helper v12b で使用した SDK を固定した一時 Core に、較正専用の BLE probe を組み込んだ。probe は接続要求を拒否し、ファイルを送受信しない。既存の受信ライフサイクルに連動し、「すべての人」選択時に BLE 広告を開始する。実装条件は [AQP2PRadioProbe.swift](../../Sources/AirQuickCore/AQP2PRadioProbe.swift) を参照。
 - Android の送信画面では、開始前は候補がなく、5 秒後と 12 秒後の snapshot に `AQ-BLE-Sharingd-Probe` が表示された。3 時点とも Wi-Fi ON、AP 未接続、`wlan0` の IPv4 アドレス 0 件・経路 0 件だった。SSID、アドレス、認証情報は記録していない。
-- `sharingd` のログは、central／peripheral とも `state=5`、`CBManager.authorization=2`、広告開始および GATT service 追加の成功 callback を記録した。これは候補の表示と併せて、当該試行における BLE 広告の到達を支持する。
+- `sharingd` のログは central／peripheral とも `state=5`、`CBManager.authorization=2`、広告開始および GATT service 追加の成功 callback を記録した。これは候補の表示と併せて、当該試行における BLE 広告の到達を支持する。
 - Apple SDK の `CBManager.h` では state 5 は Powered On、authorization 2 は Denied である。一方、system process で成功 callback と Android 側の候補表示が同時に観測されている。この数値だけで一般アプリと同じ権限処理、または system process における例外の仕組みを断定しない。`Bundle.main` からは Bluetooth usage description が見つからなかったが、それ自体も原因や必要な変更を証明しない。通常アプリの要件については [Apple の Bluetooth usage description](https://developer.apple.com/documentation/bundleresources/information-property-list/nsbluetoothalwaysusagedescription) を参照。
 - 試験後、「連絡先のみ」の選択操作を記録し、元の Core を復元した。復元後の SHA-256 `24c9d604ded5208100fedeee060ee0a7b3cc27817ff809ed558f63c8258063fe` は 試験前に記録した元の Core（`research/evidence/p2p-radio-original-core-20261031.json`） と一致する。選択操作の記録だけから、後続の設定状態や現在の状態を推測しない。
 

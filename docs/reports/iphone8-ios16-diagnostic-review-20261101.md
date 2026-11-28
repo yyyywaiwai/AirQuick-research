@@ -29,7 +29,7 @@ controller send gate preflight failed
 
 controller側のpreflight失敗は別経路で、`Tweak.mm:356–365` はこの判定後にconstructorからreturnする。node側gate導入成功とは両立する。他のlegacy経路を含む送信全体が必ず停止したことまでは、この3行だけで確定しない。
 
-AirDropプロセスは5つのPIDで記録されるが、そのプロセスの診断スナップショットは0件。クラス・型・symbolのスナップショットはsharingd側だけである。sharingd側の情報を、そのままAirDrop側の存在判定に使わない。PID変更だけでクラッシュとも断定しない。
+AirDropプロセスは5つのPIDで記録されるが、そのプロセスの診断スナップショットは0件。クラス・型・symbolのスナップショットはsharingd側だけである。sharingd側の情報をそのままAirDrop側の存在判定に使わない。PID変更だけでクラッシュとも断定しない。
 
 ## 無線は一律に停止しているわけではない
 
@@ -50,13 +50,13 @@ AirDropプロセスは5つのPIDで記録されるが、そのプロセスの診
 - 383–384行（00:52:06 UTC）：`incoming consent` と `incoming cancelled`。
 - 444–445行（00:52:12 UTC）：同じく `incoming consent` と `incoming cancelled`。
 
-該当Coreのコードでは、`consent` は受信同意要求まで到達した通知である。画面表示やユーザー承認、ファイル保存完了の証拠ではない。転送IDを保存していないため、各2件を同一転送と厳密に結び付けることや、キャンセル主体の特定はしていない。
+該当Coreのコードでは、`consent` は受信同意要求まで到達したことを示す通知である。画面表示やユーザー承認、ファイル保存完了の証拠ではない。転送IDを保存していないため、各2件を同一転送と厳密に結び付けることや、キャンセル主体の特定はしていない。
 
 ### 受信確認UIで必要なメソッドが取得されていない
 
-`CRKConcreteSharingAirDropTransfer` は、7回のsnapshotでownerが `unavailable`、必要なinitializer・`identifier`・`manager`・`transferInfoDictionary`・`invalidate` の型と引数数が出ていない（例：11–16行）。診断実装はメソッドが取れた場合、引数数を必ず保存するため、各snapshot時点ではこれらを取得できなかったと判断できる。
+`CRKConcreteSharingAirDropTransfer` は、7回のsnapshotでownerが `unavailable` で、必要なinitializer・`identifier`・`manager`・`transferInfoDictionary`・`invalidate` の型と引数数が出ていない（例：11–16行）。診断実装はメソッドが取れた場合、引数数を必ず保存するため、各snapshot時点ではこれらを取得できなかったと判断できる。
 
-現在の `AQReceiving.mm:221–248` はこのクラスを必須にしており、クラスなし等でmetadata検査が不成立なら受信を拒否する。クラス・メソッドが使えていない状態は、今回の即時キャンセルを説明する**有力な互換性問題候補**である。ただしクラスの未ロードとOS上の不存在は区別する必要があり、同意要求が発生した瞬間の判定値も保存されていないため、唯一の原因とは断定しない。
+現在の `AQReceiving.mm:221–248` はこのクラスを必須にしており、クラスなし等でmetadata検査が不成立なら受信を拒否する。クラス・メソッドが使えていない状態は、今回の即時キャンセルを説明する**有力な互換性問題候補**である。ただしクラスの未ロードとOS上の不存在は区別する必要があり、同意要求が発生した時点の判定値も保存されていないため、唯一の原因とは断定しない。
 
 一方、`SDAirDropClassroomTransferManager` のinit / activate / accept / cancelはownerが `AirQuick.dylib` で、型も取得できている（17–22行）。したがって受信側が一切注入されていない状態とは違う。実際のmanagerインスタンス捕捉・completion・確認UI表示は未証明。
 

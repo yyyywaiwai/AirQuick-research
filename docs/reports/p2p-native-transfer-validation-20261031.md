@@ -33,18 +33,18 @@ P2P SDK を含む候補 package を期限付きの復元 lease の下で端末�
 
 同じ `078865…` 候補で、Android 標準 Quick Share を受信待機にして iPhone の純正 AirDrop 専用画面から送信を試みた。開始前の Android は Wi-Fi ON・AP 未接続で、`wlan0` の IPv4 アドレスと経路は 0 件だった（ネットワーク記録（`research/evidence/p2p-native-outbound-network-before-20261031.json`））。
 
-- AirDrop process PID 5323 のログでは、modern browser が開始し `ready=1 candidates=0` となった。SDK 側の capture は成功したがイベントは 0 件だった（native ログ（`research/evidence/p2p-native-outbound-native-live-20261031.txt`）、SDK ログ（`research/evidence/p2p-native-outbound-sdk-live-20261031.txt`））。ログだけで候補が現れなかった原因は確定しない。
-- 試験時間のローカル上限 68 秒が経過し、送信開始・PIN 照合・payload 転送には到達しなかった。その後、以前の package と Core／tweak の hash、`Contacts Only`、`P2PEnabled` 不在を復元 journal で確認した（実行・復元記録（`research/evidence/p2p-native-outbound-result-20261031.json`）、package rollback（`research/evidence/p2p-native-outbound-package-rollback-20261031.txt`））。即時の空 PID 一覧は、その後のサービス稼働を証明しない。
-- 準備中に受信済み 51 B ファイルを通常タップした際、iGameGod が開き、有効な deb ではない旨のエラーを表示した。すぐに OK で閉じて Files に戻り、注入などの操作は行っていない。原因や既定のファイル関連付けは未特定であり、ファイル破損を示すものではない。試験前には、コンテキストメニューの Quick Look で 51 B の内容を表示できた。
+- AirDrop process PID 5323 のログでは、modern browser が開始し `ready=1 candidates=0` となった。SDK 側の capture は成功したがイベントは 0 件だった（native ログ（`research/evidence/p2p-native-outbound-native-live-20261031.txt`）、SDK ログ（`research/evidence/p2p-native-outbound-sdk-live-20261031.txt`））。候補が現れなかった原因はログだけでは確定しない。
+- 試験時間のローカル上限 68 秒が経過し、送信開始・PIN 照合・payload 転送には到達しなかった。その後、以前の package と Core／tweak の hash、`Contacts Only`、`P2PEnabled` 不在を復元 journal で確認した（実行・復元記録（`research/evidence/p2p-native-outbound-result-20261031.json`）、package rollback（`research/evidence/p2p-native-outbound-package-rollback-20261031.txt`））。即時の空 PID 一覧はその後のサービス稼働を証明しない。
+- 準備中に受信済み 51 B ファイルを通常タップした際、iGameGod が開き、有効な deb ではない旨のエラーを表示した。すぐに OK で閉じて Files に戻り、注入などの操作は行っていない。原因や既定のファイル関連付けは未特定であり、このエラーはファイル破損を示すものではない。試験前にはコンテキストメニューの Quick Look で 51 B の内容を表示できた。
 
 設定 suite の process 間での見え方は調査対象の仮説で、根本原因として未確定。既定の P2P 有効化方法は見直し中であり、修正や再試験の完了を示すものではない。
 
 ## v1 受信試験：ログ取得と復元の限界
 
-受信試験の native／SDK の live log capture は、指定した 75 秒が `icli` の上限 60 秒を超え、両方とも終了コード 1 で失敗した（native（`research/evidence/p2p-native-inbound-native-live-20261031.txt`）、SDK（`research/evidence/p2p-native-inbound-sdk-live-20261031.txt`））。そのため native の最終 state、SDK の protocol 経路、最終バナー表示はこの試験では確認できていない。上の受信結果は、PIN 表示・Android の完了表示・新規ファイルと hash による確認である。
+受信試験の native／SDK の live log capture は、指定した 75 秒が `icli` の上限 60 秒を超え、両方とも終了コード 1 で失敗した（native（`research/evidence/p2p-native-inbound-native-live-20261031.txt`）、SDK（`research/evidence/p2p-native-inbound-sdk-live-20261031.txt`））。そのため native の最終 state、SDK の protocol 経路、最終バナー表示はこの試験では確認できていない。上の受信結果は PIN 表示・Android の完了表示・新規ファイルと hash による確認である。
 
 試験後、以前の package を再適用した（rollback（`research/evidence/p2p-native-inbound-package-rollback-20261031.txt`））。journal では元の Core／tweak の hash 一致、`P2PEnabled` 設定が存在しないこと、受信設定 `Contacts Only` を記録している。再起動直後の空 PID 一覧だけを、その後のサービス稼働を示す証拠にはしない。
 
 ## 未検証
 
-v2 の双方向成功は各方向 51 B・1 回の限定試験である。v1 の outbound は未達成だった。通常の source build／vendor 昇格後の最終成果物はまだ実機検証しておらず、大きなファイル、切断・取消、長時間のバックグラウンド動作も未確認。これらの成功を P2P 製品全体の完成とは扱わない。SDK と host build の範囲は [統合候補の検証](p2p-sdk-integration-validation-20261031.md) を参照。
+v2 の双方向成功は各方向 51 B・1 回の限定試験の結果である。v1 の outbound は未達成だった。通常の source build／vendor 昇格後の最終成果物はまだ実機検証しておらず、大きなファイル、切断・取消、長時間のバックグラウンド動作も未確認。これらの成功を P2P 製品全体の完成とは扱わない。SDK と host build の範囲は [統合候補の検証](p2p-sdk-integration-validation-20261031.md) を参照。

@@ -4,7 +4,7 @@
 
 ## 最新の結果と片付け
 
-指定された実機機能条件は `3e53ab5839a795c266c9afdcbd6565ade2c2db5ccd3a0045e2f6ef2eca10fb7d` で確認した。純正候補画面に Apple と Android を表示し、51 B サンプルの双方との 4 方向転送、完了を待つ逐次送信の両順序、純正バナーのスワイプ消去後にプロセス再起動なしで受信へ続ける経路が成功した。Quick Share は Android が AP 未接続の条件でも双方向を確認。下記の先行失敗、未検証の範囲、一般的な安定性についての制約は残る。
+指定された実機機能条件は `3e53ab5839a795c266c9afdcbd6565ade2c2db5ccd3a0045e2f6ef2eca10fb7d` で確認した。純正候補画面に Apple と Android が表示され、51 B サンプルの双方との 4 方向転送、完了を待つ逐次送信の両順序、純正バナーのスワイプ消去後にプロセス再起動なしで受信へ続ける経路が成功した。Quick Share は Android が AP 未接続の条件でも双方向を確認。下記の先行失敗、未検証の範囲、一般的な安定性についての制約は残る。
 
 最終確認時、iPhone は検証済み Core と tweak、filter が有効で、受信設定は元の Contacts Only、lease は不在。記録時の最新 panic は試験前の 04:56 のものだった。Android は Bluetooth OFF、Wi-Fi ON・AP 接続、許可済みの充電中画面維持 `15`。page scan の元値は不明で今回の phase では変更していない。Mac は Bluetooth・Wi-Fi ON、AirDrop は元の Everyone のまま、Finder はデスクトップへ戻した。撮影用の端末内一時画像、staged deb と補助スクリプトは削除し、受信ファイルは保持した。根拠：iPhone 最終状態（`research/evidence/coexist-final-installed-state-20261031.json`）、Mac・Android 最終状態（`research/evidence/coexist-final-host-android-state-20261031.json`）、端末内一時ファイル整理（`research/evidence/coexist-device-temp-cleanup-20261031.json`）。
 
@@ -23,14 +23,14 @@
 | 同一画面の逐次送信、Apple → Android と逆順 | 対象外 | QS → Apple 初回は待機、画面を開き直して成功 | **PASS**：完了を待って次を選択した両順序 |
 | プロセス再起動なしの逐次送信 → Quick Share 受信 | 対象外 | 未検証 | **PASS**：純正完了バナーをスワイプで消去後、純正受諾 |
 
-以前の Quick Share 双方向 51 B 試験は別スコープの実績であり、Apple AirDrop との同時存在を証明しない。共存候補では各方向を独立に再検証し、旧ファイルで成功を誤認しないよう、新規保存先・サイズ・ハッシュを確認する。
+以前の Quick Share 双方向 51 B 試験は別スコープの実績であり、Apple AirDrop との同時存在を証明しない。共存候補では各方向を独立に再検証し、旧ファイルで成功と誤認しないよう、新規保存先・サイズ・ハッシュを確認する。
 
 ## ネイティブ基準：Mac ↔ iPhone
 
-AirQuick filter を無効にし、対象の sharingd と拡張を再起動した状態で実施。Mac の所有テストファイルは **51 B**、SHA-256 は `381eddbc99968df7e8af4bb8b83ca94c68cadb7aaa85c7d87891acaaffb48c3c`。対象 iPhone は USB の DeviceName と、iPhone の AirDrop を Off にした際に候補が消え、Everyone に戻した際に再出現することで照合した。他の My Devices は変更しなかった。
+AirQuick filter を無効にし、対象の sharingd と拡張を再起動した状態で実施。Mac の所有テストファイルは **51 B**、SHA-256 は `381eddbc99968df7e8af4bb8b83ca94c68cadb7aaa85c7d87891acaaffb48c3c`。対象 iPhone は USB の DeviceName に加え、iPhone の AirDrop を Off にした際に候補が消え、Everyone に戻した際に再出現することで照合した。他の My Devices は変更しなかった。
 
 1. **Mac → iPhone：** Finder の純正 AirDrop で送信し、「送信済み」を確認。iPhone の iCloud Downloads に新規 `airquick-native-mac-to-iphone-20261031.txt` が生成され、51 B、inode `9476573`、上記 SHA-256 一致。事前に対象ファイルが存在しないことを確認した。
-2. **iPhone → Mac：** iPhone の Quick Look 共有から純正 AirDrop の対象 Mac を選択し、「送信済み」を確認。事前に存在しなかった Mac の Downloads に同名ファイルが生成され、51 B、inode `125122079`、同じ SHA-256 を確認した。
+2. **iPhone → Mac：** iPhone の Quick Look 共有から純正 AirDrop の対象 Mac を選択し、「送信済み」を確認。事前に存在しなかった同名ファイルが Mac の Downloads に生成され、51 B、inode `125122079`、同じ SHA-256 を確認した。
 
 両回とも受信確認操作は行われず自動受信された。これは今回観測された挙動であり、他の端末やアカウント構成でも同じとは限らない。Mac 側の帰路確認では途中の検索が不在を報告したが、その後 Downloads の正しいパスにある新規ファイルを検証している。
 
@@ -44,7 +44,7 @@ AirQuick filter を無効にし、対象の sharingd と拡張を再起動した
 
 ## 検証範囲と残る論点
 
-基準試験は AirQuick 無効で実施した。従来の Quick Share 専用パッケージは共存候補の検証とは区別する。片方の候補の消失・復帰時に他方が維持されること、最新候補での純正拒否・取消の経路、並行転送は今回の検証範囲では未確認。旧候補での逐次送信の待機は後述の修正版で同じ順序を再試行して成功したが、先行した並行失敗や青い画面残留の原因は未確定。
+基準試験は AirQuick 無効で実施した。従来の Quick Share 専用パッケージは共存候補の検証とは区別する。片方の候補の消失・復帰時に他方が維持されること、最新候補での純正拒否・取消の経路、並行転送は今回の検証範囲では未確認。旧候補での逐次送信の待機については後述の修正版で同じ順序を再試行して成功したが、先行した並行試行の失敗や青い画面残留の原因は未確定。
 
 ## 共存候補：同時発見
 
@@ -75,7 +75,7 @@ item cache を含む修正候補の host suite は `AIRQUICK_HOST_ONLY=1 ./scrip
 
 ## cache 修正版の実機試験
 
-共存候補 `3e53…` では、同じ純正候補画面を閉じずに **iPhone → Android Quick Share → Mac AirDrop** の順で送信できた。Quick Share は両側 PIN `6266` を照合し、Android の受信後に新規ファイル inode `49245`、51 B、SHA-256 `381eddbc99968df7e8af4bb8b83ca94c68cadb7aaa85c7d87891acaaffb48c3c` を確認。続けて Mac 候補を選んだところ iPhone 側は「送信済み」と表示し、事前一覧になかった新規ファイル `airquick-coexist-mac-to-iphone-20261031 2.txt` は inode `125183833`、51 B、同じ SHA-256 だった。
+共存候補 `3e53…` では同じ純正候補画面を閉じずに **iPhone → Android Quick Share → Mac AirDrop** の順で送信できた。Quick Share は両側 PIN `6266` を照合し、Android の受信後に新規ファイル inode `49245`、51 B、SHA-256 `381eddbc99968df7e8af4bb8b83ca94c68cadb7aaa85c7d87891acaaffb48c3c` を確認。続けて Mac 候補を選んだところ iPhone 側は「送信済み」と表示し、事前一覧になかった新規ファイル `airquick-coexist-mac-to-iphone-20261031 2.txt` は inode `125183833`、51 B、同じ SHA-256 だった。
 
 根拠：Android 受信前（`research/evidence/coexist-cache-android-before-20261031.txt`） / 受信後（`research/evidence/coexist-cache-android-after-20261031.txt`）、Mac 受信前（`research/evidence/coexist-cache-mac-before-20261031.json`） / 受信後（`research/evidence/coexist-cache-mac-after-20261031.json`）。これは `0dc6…` で観測した順序についての修正版実機結果。逆順と受信 2 方向の追加結果は以下に記す。
 
@@ -105,7 +105,7 @@ AirQuick filter 無効の純正 Apple 間送信でも、「送信済み」後の
 
 ### プロセス再起動なしの送受信継続
 
-同じ `3e53…` で、iPhone → Mac の純正送信完了、同一候補画面から iPhone → Android の Quick Share 送信完了後、残った純正完了バナーを上方向スワイプで消去。設定の Everyone を選び、Android → iPhone の Quick Share 受信を続けた。両画面の PIN `0213` を確認して純正画面で受諾し、Android は「送信しました」と表示。受信前になかった `airquick-ble-51-20261031 6.txt` は inode `9478320`、51 B、SHA-256 `7005f7154254555ff7ea408149f3e0ad44f0249ef5e4293b5b796e109c7abcea` で送信元と一致した。
+同じ `3e53…` で、iPhone → Mac の純正送信が完了し、同一候補画面からの iPhone → Android の Quick Share 送信も完了した後、残った純正完了バナーを上方向スワイプで消去。設定の Everyone を選び、Android → iPhone の Quick Share 受信を続けた。両画面の PIN `0213` を確認して純正画面で受諾し、Android は「送信しました」と表示。受信前になかった `airquick-ble-51-20261031 6.txt` は inode `9478320`、51 B、SHA-256 `7005f7154254555ff7ea408149f3e0ad44f0249ef5e4293b5b796e109c7abcea` で送信元と一致した。
 
 前後の AirDrop・sharingd・AirDropUI の PID はすべて一致し、継続中に手動プロセス再起動は行っていない。Android は試験前後とも Wi-Fi ON・AP 未接続、IPv4／route 0 と実施者が確認した。継続結果（`research/evidence/coexist-continuity-verified-20261031.json`）、受信前一覧（`research/evidence/coexist-continuity-rx-before-20261031.json`）。今回の通常逐次操作における継続成功であり、先行した青い表示からの自動回復や並行転送全般を証明するものではない。最終状態は冒頭に記載した。
 

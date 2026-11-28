@@ -2,18 +2,18 @@
 
 ## v12b：同一 helper 版の双方向 51 B 実機試験
 
-独立 helper v12b で、iPhone の `en0` に IP がない条件のまま、Android 標準 Quick Share との 51 B 転送を両方向で確認した。双方の SHA-256 は `7005f7154254555ff7ea408149f3e0ad44f0249ef5e4293b5b796e109c7abcea` で、保存した自前の証拠ファイルとの比較も一致した。
+独立 helper v12b で、iPhone の `en0` に IP がない条件のまま、Android 標準 Quick Share との 51 B 転送を両方向で確認した。双方の SHA-256 は `7005f7154254555ff7ea408149f3e0ad44f0249ef5e4293b5b796e109c7abcea` で、保存した自前の証拠ファイルとの比較でも一致した。
 
 - **Android → iPhone**：PIN 3091 を照合し FILE を受諾。新規 Documents ファイルは inode 9469508、mtime `1793413658275229052`、51 B / 上記 SHA。先行 v11 のファイルが不変だったことも確認した（`research/evidence/p2p-v12b-inbound-documents-after-20261031.json`）。v12b では introduction 前の phase 2 に accept response が実際に到着し、その後にファイル受諾と `receiver_disconnect_request` が記録された（`research/evidence/p2p-v12b-inbound-transfer-live-20261031.txt`）。Android の最初の「送信しました」観測は受諾開始の約 2.33 秒後で、手動停止を要しなかった（`research/evidence/p2p-v12b-sender-completion-timing-20261031.json`）。先行 v11 の成功は introduction が先で、この分岐の実証ではない。
-- **iPhone → Android**：PIN 6550 を照合し、Phone 送信完了・Android 受信完了を確認。Quick Share の新規 `(3).txt` は 51 B、mtime `1793413806`、上記 SHA。今回は送信前のサブフォルダを含む一覧で不在を確認した（`research/evidence/p2p-v12b-outbound-files-before-20261031.txt`、`research/evidence/p2p-v12b-outbound-files-after-20261031.txt`）。
+- **iPhone → Android**：PIN 6550 を照合し、Phone 送信完了・Android 受信完了を確認。Quick Share の新規 `(3).txt` は 51 B、mtime `1793413806`、上記 SHA。今回はサブフォルダを含む送信前の一覧で不在を確認した（`research/evidence/p2p-v12b-outbound-files-before-20261031.txt`、`research/evidence/p2p-v12b-outbound-files-after-20261031.txt`）。
 
 上記は独立 helper による限定試験であり、純正 AirDrop UI やバックグラウンド自動接続への製品統合ではない。host 17 件 PASS の SDK 受信前 gate も未統合。v12b helper の登録 bundle / data container は実験後に削除した（`research/evidence/p2p-v12b-helper-uninstall-20261031.txt`）。その後の製品 `3b778…` の試験と端末設定の復元は [最新の記録](peer-completion-validation-20261031.md) を参照。
 
 ## v9 / v10：一時 helper による逆方向の実機送信
 
-v9 の実機診断では、version 2 header の入力 23 B / デコード後 17 B、PSM 非ゼロ、extended=1、slots=5 を記録した。iPhone の `en0` に IP はなかった（`research/evidence/p2p-v9-header-fields-live-20261031.txt`）。
+v9 の実機診断では version 2 header の入力 23 B / デコード後 17 B、PSM 非ゼロ、extended=1、slots=5 を記録した。iPhone の `en0` に IP はなかった（`research/evidence/p2p-v9-header-fields-live-20261031.txt`）。
 
-続く v10 は L2CAP 経由の advertisement 取得を実装し、open=1、framed reply=1、command=21、fetch=1、timeout=0、cache=1、PCP hash 一致を記録。helper に Xiaomi 14 が表示された（`research/evidence/p2p-v10-l2cap-discovery-live-20261031.txt`）。iPhone → Android に 51 B を送り、PIN 8490 を照合して Android の標準画面で承認。Phone は送信完了、Android は「受信しました」と表示し、Quick Share の `airquick-android-ui-fix-20261031 (2).txt` の mtime `1793413045`、サイズ、SHA-256 `7005f7154254555ff7ea408149f3e0ad44f0249ef5e4293b5b796e109c7abcea` が所有する証拠ファイルと一致した。前後の `en0` に IP はなかった。`research/evidence/p2p-v10-outbound-51-result-20261031.json`。送信前一覧は Download 直下だけで Quick Share サブディレクトリを含まないため、当該 `(2)` が送信前に存在しなかったとは証明できない。両端 UI、mtime、サイズ・hash と保存した自前ファイルの比較を根拠とする。
+続く v10 は L2CAP 経由の advertisement 取得を実装し、open=1、framed reply=1、command=21、fetch=1、timeout=0、cache=1、PCP hash 一致を記録。helper に Xiaomi 14 が表示された（`research/evidence/p2p-v10-l2cap-discovery-live-20261031.txt`）。iPhone → Android に 51 B を送り、PIN 8490 を照合して Android の標準画面で承認。Phone は送信完了、Android は「受信しました」と表示し、Quick Share の `airquick-android-ui-fix-20261031 (2).txt` の mtime `1793413045`、サイズ、SHA-256 `7005f7154254555ff7ea408149f3e0ad44f0249ef5e4293b5b796e109c7abcea` が、所有する証拠ファイルと一致した。前後の `en0` に IP はなかった。`research/evidence/p2p-v10-outbound-51-result-20261031.json`。送信前一覧は Download 直下だけで Quick Share サブディレクトリを含まないため、当該 `(2)` が送信前に存在しなかったとは証明できない。両端 UI、mtime、サイズ・hash と保存した自前ファイルの比較を根拠とする。
 
 同じ v10 の Android → iPhone は PIN 1427 で NC 接続承認後、`sharing_control` で失敗。phase 0 type 3 → phase 1 type 4 → introduction を待つ phase 2 で type 2 response が到着し、FILE 受諾には至らず Documents は前後とも空だった（`research/evidence/p2p-v10-inbound-transfer-live-20261031.txt`）。先行 v4 の受信成功を v10 の成功と読み替えない。その後の v11 / v12b の結果は上記を参照。
 
@@ -27,7 +27,7 @@ iPhone 内の自前 QA 一時ファイル 77 件は、この時点でローカ�
 
 証拠：`research/evidence/p2p-iphone-wifi-off-20261031.json`、`research/evidence/p2p-after-success-no-wifi-20261031.json`、`research/evidence/p2p-bytesfix-ble-live-trace-20261031.txt`、`research/evidence/p2p-bytesfix-transfer-live-trace-20261031.txt`、`research/evidence/p2p-bytesfix-container-identity-locator-20261031.jsonl`。BLE ログには Core Bluetooth `state=5`、`authorization=0`、scan 開始・advertising 成功を記録しているが、認可値の意味や通信媒体の詳細はこの記録だけで断定しない。
 
-v4 の IPA SHA-256 は `421756997d73beb5999e178d013a2ae4a1a22e89e928927eb4f50e2d0ec9b0b1`。受信物は MCM で特定した実 container の `Documents` にあり、inode 9467260、mtime `1793409954997021419`。`icli` 登録情報の container とは異なり、`ldid` 既定の CodeDirectoryIdentifier が executable 名になったための差として調査した。v4 時点では CFBundleID と揃えた署名は未検証で、後続 v6 で揃えて署名・導入した。
+v4 の IPA SHA-256 は `421756997d73beb5999e178d013a2ae4a1a22e89e928927eb4f50e2d0ec9b0b1`。受信物は MCM で特定した実 container の `Documents` にあり、inode 9467260、mtime `1793409954997021419`。実 container が `icli` 登録情報の container とは異なり、`ldid` 既定の CodeDirectoryIdentifier が executable 名になったための差として調査した。v4 時点では CFBundleID と揃えた署名は未検証で、後続 v6 で揃えて署名・導入した。
 
 先行 v2 の PIN 9067 試行は `sharing_control` で失敗。v4 診断では受諾後の type 7 progress を無視して FILE を受信した一方、`BYTES file_match=1` は観測されていないため、旧失敗の原因を断定できない。正常切断後に helper が誤って「disconnected」失敗表示へ上書きする問題も残る。後続 v6 候補は当時導入したが、その時点では未起動だった。
 
@@ -76,15 +76,15 @@ Google Nearby `b49afe28273ecccb7f6810006acca92a7858e142` のソース監査で�
 
 Google の Apple platform factory は BLE と hotspot client を提供する一方、Bluetooth Classic と Wi-Fi Direct の実装を返さない（[factory](https://github.com/google/nearby/blob/b49afe28273ecccb7f6810006acca92a7858e142/internal/platform/implementation/apple/platform.mm#L182-L220)）。iOS 側の hotspot は host ではなく、相手から取得した設定への **client 参加**である（[hotspot の役割](https://github.com/google/nearby/blob/b49afe28273ecccb7f6810006acca92a7858e142/internal/platform/implementation/apple/wifi_hotspot.h#L125-L129)、[参加実装](https://github.com/google/nearby/blob/b49afe28273ecccb7f6810006acca92a7858e142/internal/platform/implementation/apple/Mediums/Hotspot/GNCHotspotMedium.m#L80-L149)）。このため無共通 LAN で両方向に利用できるかは、相手の hotspot host、参加権限、切替後の通信を個別に検証する必要がある。
 
-通常 app 向けの Google の [iOS セットアップ](https://developers.google.com/nearby/connections/swift/get-started) は Bluetooth・ローカルネットワークの利用説明と、hotspot 利用時の位置情報・必要 entitlement を案内する。Apple の [HotspotConfiguration entitlement](https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.networking.hotspotconfiguration) と [NEHotspotConfigurationManager](https://developer.apple.com/documentation/networkextension/nehotspotconfigurationmanager) の承認条件、[joinOnce の foreground 制限](https://developer.apple.com/documentation/networkextension/nehotspotconfiguration/joinonce)、[Core Bluetooth の背景制約](https://developer.apple.com/library/archive/documentation/NetworkingInternetWeb/Conceptual/CoreBluetooth_concepts/CoreBluetoothBackgroundProcessingForIOSApps/PerformingTasksWhileYourAppIsInTheBackground.html) も考慮が必要。ネットワークが切り替わり得るため、利用者の承認と元の状態の復元を検証する。
+通常 app 向けの Google の [iOS セットアップ](https://developers.google.com/nearby/connections/swift/get-started) は Bluetooth・ローカルネットワークの利用説明と、hotspot 利用時の位置情報・必要 entitlement を案内する。Apple の [HotspotConfiguration entitlement](https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.networking.hotspotconfiguration) と [NEHotspotConfigurationManager](https://developer.apple.com/documentation/networkextension/nehotspotconfigurationmanager) の承認条件、[joinOnce の foreground 制限](https://developer.apple.com/documentation/networkextension/nehotspotconfiguration/joinonce)、[Core Bluetooth のバックグラウンド制約](https://developer.apple.com/library/archive/documentation/NetworkingInternetWeb/Conceptual/CoreBluetooth_concepts/CoreBluetoothBackgroundProcessingForIOSApps/PerformingTasksWhileYourAppIsInTheBackground.html) も考慮が必要。ネットワークが切り替わり得るため、利用者の承認と元の状態の復元を検証する。
 
 取得済み `sharingd` の静的 entitlement には private Bluetooth 関連キーがあるが、公開 `HotspotConfiguration`、`wifi-info`、`multicast` は見当たらなかった。通常 app 用の契約を daemon にそのまま当てはめることも、private entitlement を hotspot API の利用可能性の証明とすることもできない。実行主体・foreground 状態・権限・承認 UI を実測する必要がある。
 
 ## 段階的な検証項目
 
-1. 双方が同じ Wi-Fi を使用しない条件で、Android 標準 Quick Share と iOS の BLE 発見・広告を両方向で確認。FEF3 fast と名前付き regular GATT、foreground / background、権限拒否を分けて記録する。
+1. 双方が同じ Wi-Fi を使用しない条件で、Android 標準 Quick Share と iOS の BLE 発見・広告を両方向で確認する。FEF3 fast と名前付き regular GATT、foreground / background、権限拒否を分けて記録する。
 2. raw token 由来の PIN の一致、純正画面での受諾・拒否を確認し、接続自体とユーザー同意を区別する。機密 token、SSID、パスワード、転送内容はログに残さない。
-3. 実機間で小さなファイルを双方向転送し、受信物のサイズと SHA-256 を照合。BLE-only の成功、hotspot 参加・転送の成功、速度・中断・取消・元のネットワークへの復元を個別に確認する。
+3. 実機間で小さなファイルを双方向転送し、受信物のサイズと SHA-256 を照合する。BLE-only の成功、hotspot 参加・転送の成功、速度・中断・取消・元のネットワークへの復元を個別に確認する。
 
 独立 helper v12b の 51 B 双方向転送を確認したが、純正 UI 統合、切断や復元は未検証。無共通 LAN での製品としての双方向自動接続・転送を完了扱いにしない。
 

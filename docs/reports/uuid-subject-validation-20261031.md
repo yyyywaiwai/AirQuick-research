@@ -11,7 +11,7 @@
 - Swift 側で通知元が実際に `PassthroughSubject<UUID, Error>` であることを検査してから UUID の値を読む。他の型では値バッファを読まず、元の通知へ戻す。
 - 既知の Quick Share 用 UUID だけを振り分ける。Apple 端末などの未所有 UUID は元の Combine 処理へ渡す。消失済み・曖昧な UUID を純正送信へ流さない。
 - 特定の picker クラス名ではなく、表示中の純正 navigation のトップ画面と、共有項目要求メソッドの引数型で対象を選ぶ。
-- Network の application-service endpoint / browse result が UUID を維持して往復できることを確認してから探索フックを有効にする。必要なシンボル・共有項目要求の型が一致しない環境は有効化しない。
+- Network の application-service endpoint / browse result が UUID を維持して往復できることを確認してから探索フックを有効にする。必要なシンボル・共有項目要求の型が一致しない環境では有効化しない。
 - 共有データ取得、読み込み上限、同意、取消、保存先・ペイロード検査は既存処理を使う。UIKit の新ボタンや画面は追加しない。
 - PIN、進捗、送信済みは純正候補の名前欄に表示する。Apple の私有 `_DDEndpointDecoration` を呼び出す経路ではなく、旧版の専用進捗リングと同じ描画を保証するものではない。
 
@@ -27,7 +27,7 @@
 | iPhone → Android | 同じ受信ファイルを純正 AirDrop 画面で選択。PIN 9723 を照合して承認。Android 新規 inode 48237、51 B、SHA-256 一致 |
 | 同じ画面から iPhone → Mac | Android 送信完了後、そのまま Mac を選択。純正の送信済み表示と、Mac Downloads の新規 inode 125587036、51 B、SHA-256 一致 |
 
-iPhone の実ログに `selection route=subject consumed=1 main=1`、共有データ取得、送信開始、finished が記録され、固定位置経路へ戻して成功した試験ではない。Android は Wi-Fi ON・AP 接続状態で、Quick Share は引き続き BLE のみを許可。試験中の PID は sharingd 7803 / AirDropUI 7824 / AirDrop 7875 を維持し、初回導入以降の手動サービス再起動はない。
+iPhone の実ログに `selection route=subject consumed=1 main=1`、共有データ取得、送信開始、finished が記録されており、固定位置経路へ戻して成功した試験ではない。Android は Wi-Fi ON・AP 接続状態で、Quick Share は引き続き BLE のみを許可。試験中の PID は sharingd 7803 / AirDropUI 7824 / AirDrop 7875 を維持し、初回導入以降の手動サービス再起動はない。
 
 初回の Android 受信画面への操作では画面遷移が成立せず、iPhone に候補が出なかった。実スクリーンショットで Android が設定ルートに残っていることを確認し、受信画面を開いた後に候補表示と上記送信が成功した。iPhone 側の修正やサービス再起動による再試行ではない。
 
@@ -44,6 +44,6 @@ iPhone の実ログに `selection route=subject consumed=1 main=1`、共有デ�
 
 iPhone 名は `iPhone 12mini` のまま、受信設定は開始時の Contacts Only へ復元。Android の非公開設定へ戻り受信画面を終了、Bluetooth / Wi-Fi ON・AP 接続を維持した。試験用 staging / helper / watch と USB proxy を削除・停止し、pending lease はない。新しい 2 CDHash は trustcache に残し、全体消去は行っていない。新しい panic-full は既知の 04:56:25 より後に見つかっていないが、長期安定性の証明ではない。
 
-直前の配布 deb は `.build/multios-ui/previous-ios15-arm64.deb` に保持。アンインストールは README の `scripts/uninstall.sh` 手順を使う。転送終了後に共有プロセスを再起動し純正動作を確認する。旧候補へ戻す場合は保存 deb を明示して `scripts/install.sh` で導入し、対応する Core と tweak を必ず一緒に戻す。
+直前の配布 deb は `.build/multios-ui/previous-ios15-arm64.deb` に保持。アンインストールには README の `scripts/uninstall.sh` 手順を使う。転送終了後に共有プロセスを再起動し純正動作を確認する。旧候補へ戻す場合は保存 deb を明示して `scripts/install.sh` で導入し、対応する Core と tweak を必ず一緒に戻す。
 
 ハッシュ付き検証データ（`research/evidence/uuid-subject-verified-20261031.json`）。詳細ログ・スクリーンショットは `.build/multios-ui/` にあり、個人情報を含みうるため公開用データとは分けている。

@@ -4,9 +4,9 @@
 
 2026-10-31 の導入版は `3b77842f5fab46cd49206458105574b63bf90d7e37b0c671cf6050c6417a49dc`。同一 Wi-Fi LAN で、純正 AirDrop UI からの HTTPS URL・4 MiB ファイル送信と、純正受信確認による 51 B 受信を確認した。製品に新しいボタンは追加していない。
 
-共通 Wi-Fi のない転送は、別の検証用 helper v12b で 51 B の双方向転送を確認した段階。製品の純正 UI、背景での自動接続、SDK のファイル作成前の同意確認には未統合であり、利用者の完了条件は満たしていない。[P2P の実機記録](p2p-transport-investigation-20261031.md)
+共通 Wi-Fi のない転送は、別の検証用 helper v12b で 51 B の双方向転送を確認した段階。製品の純正 UI、バックグラウンドでの自動接続、SDK のファイル作成前の同意確認には未統合であり、利用者の完了条件は満たしていない。[P2P の実機記録](p2p-transport-investigation-20261031.md)
 
-次は受信承諾前の FILE 拒否と BLE/L2CAP を製品へ接続し、実行主体の背景動作を確認したうえで、純正 UI だけでの共通 Wi-Fi なしの双方向転送を検証する。helper を前面起動した結果を、背景での自動接続の成功とは扱わない。
+次は受信承諾前の FILE 拒否と BLE/L2CAP を製品へ接続し、実行主体のバックグラウンド動作を確認したうえで、純正 UI だけでの共通 Wi-Fi なしの双方向転送を検証する。helper を前面起動した結果を、バックグラウンドでの自動接続の成功とは扱わない。
 
 ## 旧版の表示と受信結果が食い違った
 
@@ -34,7 +34,7 @@
 
 ## テストと後片付け
 
-`scripts/build-package.sh` の iOS 17 / arm64e build と package 検査は成功。`scripts/test.sh` の Simulator より前の host 全項目を同じ順番で再実行し、exit 0 を確認した。状態テストに加え、実 Network.framework loopback でローカル書き込みだけでは非完了、正常 FIN、早期 FIN、error、cancel、timeout、terminal の重複防止を確認した。ログ：`.build/build-peer-completion-20261031.log`、`.build/tests-peer-completion-host-20261031.log`。Simulator XCTest は環境の版不一致が残り、今回実行していない。
+`scripts/build-package.sh` の iOS 17 / arm64e build と package 検査は成功。`scripts/test.sh` の Simulator より前の host 全項目を同じ順番で再実行し、exit 0 を確認した。状態テストに加え、実 Network.framework loopback で、ローカル書き込みだけでは非完了、正常 FIN、早期 FIN、error、cancel、timeout、terminal の重複防止を確認した。ログ：`.build/build-peer-completion-20261031.log`、`.build/tests-peer-completion-host-20261031.log`。Simulator XCTest は環境のバージョン不一致が残り、今回実行していない。
 
 helper は削除済み。iPhone は Wi-Fi ON / IPv4 取得・Contacts Only、Android は非公開・Bluetooth OFF・Wi-Fi ON に戻した。充電中の画面維持 15 は利用者の許可により維持。page scan の元値は不明のままで、推測による変更はしていない。QA HTTP server は停止した。受信物・元の写真は保持し、追加した自前の trustcache hash は一括消去していない。根拠：`research/evidence/peerfix-final-phone-restored-20261031.json`、`peerfix-final-android-restored-20261031.json`、`peerfix-qa-http-stopped-20261031.json`。
 
@@ -46,4 +46,4 @@ Files の以前の共有画面を閉じる途中、書類スキャン画面へ�
 
 修正版での大容量切断・再試行、全形式・すべての共有元アプリ、長時間・ロック中の動作は未検証。実 GMS からの PAYLOAD_ACK 受信も今回の trace では観測していない。04:56 の watchdog panic の原因・再発防止も未確定。最終確認で新しい panic report は見つからなかったが、安定性の保証ではない。
 
-アンインストールは README の [導入と復元](../monorepo-readme.md#導入と復元) に従い、転送終了後に `scripts/uninstall.sh` を実行して `sharingd` / `AirDrop` を再起動する。現行版と旧版は `.build/rollback/` に保持した。以前の削除・再導入試験は履歴であり、この修正版でアンインストールを再実行したとは扱わない。
+アンインストールするには、README の [導入と復元](../monorepo-readme.md#導入と復元) に従い、転送終了後に `scripts/uninstall.sh` を実行して `sharingd` / `AirDrop` を再起動する。現行版と旧版は `.build/rollback/` に保持した。以前の削除・再導入試験は履歴であり、この修正版でアンインストールを再実行したとは扱わない。

@@ -16,7 +16,7 @@ PIN 6384 を照合して受信した実ファイルは 268,435,456 B、SHA-256 �
 
 ## 修正の状態
 
-後続ソースには、I/O 30 秒と close 3 秒の期限、byte frame の取扱い、部分ファイルの安全な cleanup に関する修正が入った。後続の `f3d9…` 版で実機再試験した。部分ファイル 12,058,624 B を確認後に Android Wi-Fi を OFF にし、約 30 秒後に staging の部分ファイルが消え、`terminal reason=cancel_timeout` を観測。対象の最終保存先にもファイルがないことを確認した。Wi-Fi は約 40 秒後に ON に戻した。`research/evidence/disconnect-c-idle-fix-wifi-observation-20261031.jsonl`、`research/evidence/disconnect-c-idle-fix-live-trace-20261031.txt`、`research/evidence/disconnect-c-no-partial-or-false-success-20261031.jsonl`。これは今回の自動 cleanup の成功であり、あらゆる切断や長期安定性の実証ではない。
+後続ソースには、I/O 30 秒と close 3 秒の期限、byte frame の取扱い、部分ファイルの安全な cleanup に関する修正が入った。後続の `f3d9…` 版で実機再試験した。部分ファイル 12,058,624 B を確認後に Android Wi-Fi を OFF にしたところ、約 30 秒後に staging の部分ファイルが消え、`terminal reason=cancel_timeout` を観測。対象の最終保存先にもファイルがないことを確認した。Wi-Fi は約 40 秒後に ON に戻した。`research/evidence/disconnect-c-idle-fix-wifi-observation-20261031.jsonl`、`research/evidence/disconnect-c-idle-fix-live-trace-20261031.txt`、`research/evidence/disconnect-c-no-partial-or-false-success-20261031.jsonl`。これは今回の自動 cleanup の成功であり、あらゆる切断や長期安定性の実証ではない。
 
 ## 診断版 `5cdd…`：切断後の再受信も確認
 

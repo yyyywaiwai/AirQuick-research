@@ -4,9 +4,9 @@
 
 ## 導入は正しく、受信は承認待ちのまま59秒後に失敗
 
-原本は `airquick-y3yKFS.jsonl`。SHA-256は `7b4b5084372aa5ef4877a9ec7f9f391aecf81de08b5f7b56641dbfd34f5207b8`。616行すべてをJSONとして解析し、保存613イベントの内訳も一致した（diagnostic 546、AirQuick 14、BLE 40、Bluetooth 13）。
+原本は `airquick-y3yKFS.jsonl`。SHA-256は `7b4b5084372aa5ef4877a9ec7f9f391aecf81de08b5f7b56641dbfd34f5207b8`。616行すべてをJSONとして解析し、保存された613イベントの内訳も一致した（diagnostic 546、AirQuick 14、BLE 40、Bluetooth 13）。
 
-iPhone10,1 / iOS 16.7.9 / 20H348、AirQuick 0.1.8、Diagnostics 0.2.2。15件すべてのimage観測でロード・ファイル読取が成功し、ディスクSHAは配布した0.1.8のtweakとCoreに一致した。古い版の導入と判断する根拠はない。ただし、実行中メモリのバイト検査ではない。
+iPhone10,1 / iOS 16.7.9 / 20H348、AirQuick 0.1.8、Diagnostics 0.2.2。15件すべてのimage観測でロード・ファイル読取が成功し、ディスクSHAは配布した0.1.8のtweakとCoreに一致した。古いバージョンの導入と判断する根拠はない。ただし、実行中メモリのバイト検査ではない。
 
 | JST | ログ行 | 観測 |
 | --- | --- | --- |
@@ -23,7 +23,7 @@ iPhone10,1 / iOS 16.7.9 / 20H348、AirQuick 0.1.8、Diagnostics 0.2.2。15件す
 
 iOS 16.7.9のsharingdを調べると、通常の `SDAirDropReceiveManager` は起動時からdelegateに設定される。一方、従来hookしていた `SDAirDropClassroomTransferManager` は、Classroomの `connectionEstablished:` で初めてclassroomDelegateに設定される。XPC接続がない場合はclassroomDelegateがnilで、受け入れ操作があっても従来のhookへ届かない条件がある。
 
-AirQuickは、Classroomのclient activateとは別にserverへ直接askを送っている。このため、確認UIの生成成功だけではClassroom側の接続確立を保証しない。通常delegateの応答を同じ所有ID検査で取得すれば、このXPC依存を除ける。
+AirQuickはClassroomのclient activateとは別にserverへ直接askを送っている。このため、確認UIの生成成功だけではClassroom側の接続確立を保証しない。通常delegateの応答を同じ所有ID検査で取得すれば、このXPC依存を除ける。
 
 - `transferUserResponseUpdated:` は、同じnative IDで通常delegateへ先に受諾を送り（`0x1000827b4`）、続いてclassroomDelegateへ送る（`0x1000827f4`）。
 - `connectionEstablished:` がclassroomDelegateを設定する位置は `0x1001edf30`。最後の接続が無効になると `0x1001ee034` でnilへ戻る。
@@ -63,4 +63,4 @@ Diagnosticsは `packages/com.yyyywaiwai.airquick.diagnostics_0.2.3_iphoneos-arm6
 
 今回のログでは診断seqにも欠落がある。sharingdの観測範囲578件中160件、AirDropの168件中40件が記録されていない。state 1 completionやnative receive responseがないことだけで未実行とは断定しない。失敗直前のphase 3は正の記録であり、承認が通信側に反映されていないことは確認できるが、実機のclassroomDelegateがnilだったか、askReadyが届いていたかは未観測。
 
-この修正候補の実機送受信・保存内容・長時間安定性は未確認。0.1.8の保存後の競合対策は、そのまま維持している。
+この修正候補の実機送受信・保存内容・長時間安定性は未確認。0.1.8の保存後の競合対策はそのまま維持している。

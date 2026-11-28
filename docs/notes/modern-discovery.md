@@ -10,11 +10,11 @@
 ## 要点
 
 - 実機の担当者による観測では、選択した専用 AirDrop 画面は `AirDrop.AirDropDiscoveryViewController` → SwiftUI `DeviceDiscoveryUI._DDDeviceBrowserView` で、`SFAirDropBrowser` 実体は 0 件。旧 `AQBrowser` フックがこの画面の探索を更新するという根拠はない。これらは当該セッションの観測で、全画面・全 OS の断定ではない。
-- **公開 `DeviceDiscoveryExtension` のイベントを報告しても専用 AirDrop 画面に現れることは実証されていない。** Apple が記述する経路はアプリの extension からシステムへ媒体受信機を報告し `AVRoutePickerView` に表示するものである。[DDDiscoveryExtension](https://developer.apple.com/documentation/DeviceDiscoveryExtension/DDDiscoveryExtension)、[DDDeviceEvent](https://developer.apple.com/documentation/devicediscoveryextension/dddeviceevent)。以下の型が似ていても、AirDrop picker との接続を仮定しない。
+- **公開 `DeviceDiscoveryExtension` のイベントを報告しても専用 AirDrop 画面に現れることは実証されていない。** Apple が記述する経路はアプリの extension からシステムへメディア受信機を報告し `AVRoutePickerView` に表示するものである。[DDDiscoveryExtension](https://developer.apple.com/documentation/DeviceDiscoveryExtension/DDDiscoveryExtension)、[DDDeviceEvent](https://developer.apple.com/documentation/devicediscoveryextension/dddeviceevent)。以下の型が似ていても、AirDrop picker との接続を仮定しない。
 
 ## 参照した iOS 17.0 (21A329) 実体
 
-`~/Library/Developer/Xcode/iOS DeviceSupport/iPhone13,1 17.0 (21A329)/Symbols/System/Library/` 以下。抽出済みシンボル画像の静的解析であり、端末上の動作自体の証明ではない。
+`~/Library/Developer/Xcode/iOS DeviceSupport/iPhone13,1 17.0 (21A329)/Symbols/System/Library/` 以下。抽出済みシンボルイメージの静的解析であり、端末上の動作自体の証明ではない。
 
 - `PrivateFrameworks/DeviceDiscoveryUI.framework/DeviceDiscoveryUI` SHA-256 `d4ded22d4556dd4f1a5329e7099885f3e056e8e1281f922d6e4a8f326cd342b6`。
 - `Frameworks/DeviceDiscoveryExtension.framework/DeviceDiscoveryExtension` SHA-256 `62103e4850c48306f8e7fb055b1d465f642b81938ac0259130239d8a59e25a02`。
@@ -42,9 +42,9 @@
 
 ## AirDrop 側の別モデルと未解決箇所
 
-別担当者の実機報告：`DeviceDiscoveryUI.DeviceBrowser` の Swift metadata に `_endpoints`, `_endpointMetadatas`, `airDropClient`, `browser`。同じ報告で `_DDDevicePickerViewController_iOS` の `decorate(_:with:)`（UUID + `_DDEndpointDecoration`）、`endpoints`（`Combine.PassthroughSubject<UUID, Error>`）、`NWBrowser.Descriptor`, `NWParameters`, `Sharing.SFAirDropClient` を受ける initializer の Swift シンボルを確認。これらは **Swift ABI** であり Objective-C selector に置き換えられない。手元の共有キャッシュ抽出画像は当該 Swift public symbol を `nm` に表示せず、実機報告のシンボル名・呼出結果を独立再検証していない。
+別担当者の実機報告：`DeviceDiscoveryUI.DeviceBrowser` の Swift metadata に `_endpoints`, `_endpointMetadatas`, `airDropClient`, `browser`。同じ報告で `_DDDevicePickerViewController_iOS` の `decorate(_:with:)`（UUID + `_DDEndpointDecoration`）、`endpoints`（`Combine.PassthroughSubject<UUID, Error>`）、`NWBrowser.Descriptor`, `NWParameters`, `Sharing.SFAirDropClient` を受ける initializer の Swift シンボルを確認。これらは **Swift ABI** であり Objective-C selector に置き換えられない。手元の共有キャッシュ抽出イメージは当該 Swift public symbol を `nm` に表示せず、実機報告のシンボル名・呼出結果を独立再検証していない。
 
-17.0 `DeviceDiscoveryUI` の文字列には `Endpoint is missing id. Skipping`, `Endpoint is missing txt record. Skipping`, `Receive endpoint with unknown device relationship. Dropping`、relationship 別の device name / contact ID / model 不足に関する診断がある。バイナリへの文字列存在は、どの入力でどの画面がこの分岐に到達するかまでは証明しないが、単なる名前付き偽 endpoint を入れるだけでは候補化できないリスクを示す。
+17.0 `DeviceDiscoveryUI` の文字列には `Endpoint is missing id. Skipping`, `Endpoint is missing txt record. Skipping`, `Receive endpoint with unknown device relationship. Dropping`、relationship 別の device name / contact ID / model 不足に関する診断がある。バイナリへの文字列存在は、どの入力でどの画面がこの分岐に到達するかまでは証明しないが、単なる名前付き偽 endpoint を入れるだけでは候補にできないおそれを示す。
 
 **未解決**：AirDrop 画面での endpoints 発見・変換・差分通知と選択の正確な Swift 型・ABI・queue、受理される endpoint metadata の作成条件、選択後のアイテムと送信経路、画面破棄後の解除。まず実機上の既存 picker と本物 endpoint の生成・選択コールを受動的に対応付け、Quick Share の追加・消失・選択を狭い範囲で検証する。`DDDevice`、`DADevice`、private Swift storage に直接書き込む設計は未実証。選択・実転送・中止・通常 AirDrop の維持はこの調査では未検証。
 
@@ -78,10 +78,10 @@ init(_ descriptor: Network.NWBrowser.Descriptor,
 ### 検証順と中止条件
 
 1. 現画面に picker インスタンスが実在するか、実在しなければ `DeviceBrowser` の発見更新入口とタップ後の Swift closure を特定する。購読の UUID と native の transfer 開始・共有アイテム取得・画面破棄を同一セッションで対応付ける。
-2. 実 AirDrop endpoint とその browse result から ID、型、TXT、relationship、表示名を読み取り、失敗条件を一つずつ検証する。使うなら private C の完全な型・所有権・mutable 制約を実体と呼出元で確認する。ネットワーク上への偽の AirDrop advertisement や実 recipient への誤送信は行わない。
-3. 当時案は Quick Share 用 UUID ↔ device ID を UI 有効期間中で一意に管理し消失・停止時に消すことだった。現設計は誤った native 送信へ落とさないため process 生存中 tombstone を保持する。対象 UUID のタップ**前に**既存 AirDrop の送信開始を抑止できる位置で分岐し、通常 UUID は元経路へ。共有アイテムの取得・PIN・失敗・取消・進捗の対応と、アプリ側受信/送信実体を個別に実証する。
+2. 実 AirDrop endpoint とその browse result から ID、型、TXT、relationship、表示名を読み取り、失敗条件を一つずつ検証する。使うなら private C の完全な型・所有権・mutable 制約を実体と呼出元で確認する。ネットワークへの偽の AirDrop advertisement や実 recipient への誤送信は行わない。
+3. 当時案は Quick Share 用 UUID ↔ device ID を UI 有効期間中で一意に管理し消失・停止時に消すことだった。現設計は誤った native 送信へ落とさないよう process 生存中 tombstone を保持する。対象 UUID のタップ**前に**既存 AirDrop の送信開始を抑止できる位置で分岐し、通常 UUID は元経路へ。共有アイテムの取得・PIN・失敗・取消・進捗の対応と、アプリ側受信/送信実体を個別に実証する。
 
-現時点では実装可能な一連の注入・選択フックは確定していない。型の揃わない Swift storage への直接書込み、未検証の enum の組立て、picker 追加購読だけを選択横取りとして使うことはしない。
+現時点では実装可能な一連の注入・選択フックは確定していない。型が揃わない Swift storage への直接書込み、未検証の enum の組立て、picker 追加購読だけを選択横取りとして使うことはしない。
 
 既存 `safari-classes.json` と `sharingd-classes.json` には `Sharing.SFAirDropClient` の `-init` が列挙されるが、その initializer が必要な Swift 初期状態・XPC 接続を確立する証拠はない。Sharing binary に `sharedConnection` selector はあるが、どの class の接続か・AirDrop client に関係するか不明。bootstrap の代用として呼ばない。
 
@@ -93,11 +93,11 @@ init(_ descriptor: Network.NWBrowser.Descriptor,
 
 17.0 Network の Swift symbol と命令列（上記 Network binary の hash）に次を確認した：
 
-- `NWBrowser.browseResultsChangedHandler.setter` の `0x1883563b4` は `_nw_browser_set_browse_results_changed_handler` に直接 `bl`。これにより、この version の Swift browser が C handler を設置することは静的に確認できる。直接分岐なので、他 module の import symbol 差し替えだけではこの call site を捕捉できない。function entry を変更するなら arm64e/PAC・対象 OS・hook の影響範囲に関する検証が必要。
+- `NWBrowser.browseResultsChangedHandler.setter` の `0x1883563b4` は `_nw_browser_set_browse_results_changed_handler` に直接 `bl`。これにより、このバージョンの Swift browser が C handler を設置することは静的に確認できる。直接分岐なので、他 module の import symbol 差し替えだけではこの call site を捕捉できない。function entry を変更するなら arm64e/PAC・対象 OS・hook の影響範囲に関する検証が必要。
 - closure `0x188356400` は old と new を `NWBrowser.Result.init(nw:)`（`0x1883541fc`）に渡し、Result initializer は `nw_browse_result_copy_endpoint`、`nw_browse_result_enumerate_interfaces`、`nw_browse_result_copy_txt_record_object` を使う。したがって正しく構成された C result を純正 callback に渡す経路は**静的に有望**だが、関数の存在は合成 result の受理や UI 更新を証明しない。
 - `nw_browse_result_create`（`0x1883f0324`）は x0 の endpoint を格納して interface を調べる。interface があれば結果側に移し、渡した endpoint 側を `nw_endpoint_set_interface(endpoint, NULL)` で変更する命令がある。既存 Quick Share result の endpoint をそのまま渡すと副作用を起こし得るため、使う場合は独立した endpoint と所有権を検証する。`nw_browse_result_set_txt_record_object` は x0=result, x1=TXT object を保持し、immutable flag がある場合は変更しない（`0x1883f0c90–0x1883f0ca0`）。これらは private API の推定であって宣言や実行結果ではない。
 - `nw_endpoint_set_device_id` の第 2 引数は `strdup` される C 文字列であり UUID バイト列ではない（`0x188251538–0x18825154c`）。`nw_endpoint_set_device_name`、`_model`、`_contact_id` の第 2 引数も C 文字列として複製し、endpoint type 6 以外では設定を実行しない。`nw_endpoint_set_service_identifier` の第 2 引数は 16 バイトを直接コピーする（`0x188600388–0x18860039c`）。`nw_endpoint_create_application_service` は名前と非 null の 16 バイト service UUID を受けると推測できる（`strlen`、初期化後に `ldr q0, [x23]`）が、完全な型宣言・ownership・各 ID の画面上の意味は未確認。device ID と service UUID を混同しない。
-- `NWEndpoint.deviceID` の Swift getter/setter は `String?`。これは UUID 形式に必ず変換されるかを意味しない。専用画面が必要とする ID の形式、TXT key/value、relationship の算出方法と許可値はまだ未判明。Sharing の `DeviceRelationship` と `FetchEndpointMetadata` 型名だけではその値や仕組みを確定できない。
+- `NWEndpoint.deviceID` の Swift getter/setter は `String?`。これは UUID 形式に必ず変換されることを意味しない。専用画面が必要とする ID の形式、TXT key/value、relationship の算出方法と許可値はまだ未判明。Sharing の `DeviceRelationship` と `FetchEndpointMetadata` 型名だけではその値や仕組みを確定できない。
 
 ### 実装経路の評価
 
@@ -138,14 +138,14 @@ init(_ descriptor: Network.NWBrowser.Descriptor,
 
 - `AirDropDiscoveryViewController.init(hostAppBundleID:)` は `0x100010244–0x10001024c` で `nw_browse_descriptor_create_application_service("airdrop")` を呼び、Swift descriptor に変換する。`_FC9F5ED42C8A._tcp` Bonjour の browser とは別の descriptor。
 - 同 initializer `0x100010200–0x10001023c` は `NWParameters.airDropClientBrowserParameters(domain: "com.apple.airdrop", type: "AirDropNetworkAgent", bundleID: hostAppBundleID)`、`0x1000101ac–0x1000101e4` は `SFAirDropClient(identifier: .shareSheet)` を構築。`0x1000102a0–0x1000102e4` は descriptor、parameters、client から `_DDDevicePickerViewController_iOS` を作成し controller の `browserViewController` に格納する。個別の runtime 呼出・queue は未観測。
-- 前節の picker 実体に関する記述を補足：クラス存在だけでなく当該 controller initializer に picker を生成する経路がある。観測済みの `_UIHostingView<_DDDeviceBrowserView>` と矛盾しない。ただし画面上の実際の instance・タイミングは静的結果だけで確定しない。
+- 前節の picker 実体に関する記述を補足すると、クラスの存在だけでなく当該 controller initializer に picker を生成する経路がある。観測済みの `_UIHostingView<_DDDeviceBrowserView>` と矛盾しない。ただし画面上の実際の instance・タイミングは静的結果だけで確定しない。
 - chained-fixup は `endpoint(for: UUID) -> NWEndpoint?` と picker type metadata accessor も import している。以前の runtime export の列挙はフィルタ済みであり、それらの不在を示すものではなかった。endpoint(for:) の呼出 `0x1000125b8` と endpoints getter の呼出 `0x1000111d0` を確認。
 - `NWEndpoint.endpointUUID()` (`0x10002970c`) は endpoint の C 実体を取得し、`nw_endpoint_get_service_identifier(endpoint, 16-byte output)` に渡し、16 bytes で `Foundation.UUID.init(uuid:)` する。17.0 Network の getter は type 6 の service identifier を出力先にコピーする。これはこの関数の選択 UUID に関する直接の静的証拠で、`deviceID` C string とは別物。
 - result の TXT と endpoint の TXT は別保管。`nw_browse_result_set_txt_record_object` が対象とするのは result、`nw_endpoint_set_txt_record` (`0x18849e638–0x18849e640`) は endpoint の slot。公開されていない Swift `NWEndpoint.txtRecord` getter (`0x1883631e4`) は `nw_endpoint_copy_txt_record` を使う。上記 PASS fixture は result 側のみを設定しており、AirDrop の「endpoint missing txt」判定の通過を示さない。この UI が実際にどちらの getter を使うかは未解決。
 
 ### relationship の限定的な復元
 
-17.0 `Sharing.framework` の Swift reflection field metadata では `SFAirDrop.TXTRecord` は `deviceRelationship: SFAirDrop.DeviceRelationship`、後者の case 名は `sameAccount`, `contact`, `stranger`, `classroom`。`0x1a73d3814` の関数は `deviceRelationship` キーの値を読み符号付き 10 進整数に変換し、0〜3 を byte として保存、読取失敗または範囲外なら byte 2 を保存する（`0x1a73d3aa8–0x1a73d3b44`）。該当関数が NWTXTRecord から呼ばれる経路はまだ検証していない。
+17.0 `Sharing.framework` の Swift reflection field metadata では `SFAirDrop.TXTRecord` は `deviceRelationship: SFAirDrop.DeviceRelationship`、後者の case 名は `sameAccount`, `contact`, `stranger`, `classroom`。`0x1a73d3814` の関数は `deviceRelationship` キーの値を読み、符号付き 10 進整数に変換し、0〜3 を byte として保存、読取失敗または範囲外なら byte 2 を保存する（`0x1a73d3aa8–0x1a73d3b44`）。該当関数が NWTXTRecord から呼ばれる経路はまだ検証していない。
 
 DeviceDiscoveryUI `0x223bc0920–0x223bc0948` は Sharing の定数値 **2** と比較して `nw_endpoint_get_device_name` を呼び、値が欠けると `0x223bc176c` の `Stranger endpoint is missing device name` 診断に到達する。よって `deviceRelationship=2` と application-service endpoint の name を備えた候補は具体的な次の fixture 仮説だが、画面描画・選択・他の必須情報を満たすことは未実証。実際の AirDrop recipient と混同せず、独立 fixture でのみ検証する。
 
@@ -181,7 +181,7 @@ DeviceDiscoveryUI `0x223bc0920–0x223bc0948` は Sharing の定数値 **2** と
 
 1. `AirDrop.AirDropDiscoveryViewController` の `childViewControllers` を main thread で走査し、`NSClassFromString(@"DeviceDiscoveryUI._DDDevicePickerViewController_iOS")` の `isKindOfClass:` に一致する **唯一の child** を取得する。AirDrop 21A329 の `0x100010608–0x10001061c` は `browserViewController` を `addChildViewController:` に、`0x100010678–0x100010688` は同じ子を `didMoveToParentViewController:` に渡す。Swift field の offset を読む必要はない。class 不在、0 個、複数、親不一致、画面切離しは接続しない。`AQModernDecorate` 自身も対象 picker class、main queue、DeviceDiscoveryUI image UUID、各シンボルと VWT を検査するが、実 picker に対する動作は未検証。
 2. 独立 coordinator は画面ごとに弱い controller、適切に保持した live picker、QS UUID、copy した device ID、一意 transfer ID、provider loader、phase／generation を main queue で管理する。`AQModernInstallSelectionGate(handler)` の 0x12058・image UUID・命令列 guard 成功、未知 UUID が元関数に届く保証、`AQInstallModernDiscovery()` 成功、picker・request・decorator・cancel の各前提が揃うまで `AQModernDiscoverySetSelectionReady(NO)`。すべて揃った後にのみ YES。install 中の trampoline 公開失敗・競合や PAC は別途実動作を検証する必要がある。
-3. handler は呼出元スレッドで同期的に `AQModernLookupUUID` の結果を受ける。NO は元 AirDrop、YES + nil は期限切れとして native 送信へ戻さない。YES + device ID は値を copy して main へ配送し、controller 世代・picker・device availability を再検査する。同一 UUID の有効 QS 転送に再度選択イベントが届くことが実機で示された場合に限り、それを当該 transfer の取消へ対応させる。純正側の ongoing transfer 辞書に QS のエントリを作っていないため、純正の再タップ取消動作がそのまま働くと仮定しない。
+3. handler は呼出元スレッドで同期的に `AQModernLookupUUID` の結果を受ける。NO は元 AirDrop、YES + nil は期限切れとみなし、native 送信へ戻さない。YES + device ID は値を copy して main へ配送し、controller 世代・picker・device availability を再検査する。同一 UUID の有効 QS 転送に再度選択イベントが届くことが実機で示された場合に限り、それを当該 transfer の取消へ対応させる。純正側の ongoing transfer 辞書に QS のエントリを作っていないため、純正の再タップ取消動作がそのまま働くと仮定しない。
 4. `AQModernRequestItemData(controller, completion)` で既存 host request を行い、`AQModernProvidersFromItemData` → `AQModernProviderFiles` で全 provider の file representation を保持する。item data の実型・正しい navigation owner、host request の二重実行、security scope を実測する。loader を転送終了まで保持し、未対応 item／nil response／timeout／cancel／失敗ではファイルを破棄して失敗表示し送信しない。現 helper の先頭登録 type 制限・空応答 timeout・capacity 上限は実装前に解決する。
 5. main queue で `AQNearbyBridge.shared sendToDevice:urls:identifier:` を一回実行し、`AQTransferChanged` の outgoing と transfer ID の両方が一致する event だけを処理する。connecting、waiting（PIN）、sending（progress）、finished、failed、cancelled を phase と世代で照合し、terminal は一回だけ。終端・取消・画面終了時は対応する bridge `cancelTransfer:` を必要時に一度呼び、遅延 item callback や別転送 event を破棄し、loader を cleanup する。誤った ID の cancel は bridge の受信側にも影響し得るため、登録済み outgoing に限定する。
 6. 既存 `AQModernDecorate(picker, uuid, state, progress)` は Waiting／Sending／Sent／Cancelled のみで、PIN の文字列と Failed は扱えない。完了前に `waiting(String?)` の PIN と `failed(String, String?)` を、Swift 文字列の構築・所有権・VWT destroy を含めた型付き helper と実機 fixture で検証する。空の失敗 enum の実機 fixture PASS は、PIN や失敗文字列を live picker に表示できる証明ではない。Sending の値域 0..1 も現時点では未検証。表示に失敗したら転送成功扱いにせず、ready を有効化しない。
@@ -192,4 +192,4 @@ DeviceDiscoveryUI `0x223bc0920–0x223bc0948` は Sharing の定数値 **2** と
 - 明示的 test build のみで受動的な main-thread lifecycle 診断を有効にし、純正画面を一度開いて `viewDidAppear:`（`0x100013258`）時の controller クラス、child のクラス数・一意性、親・window の有無、および通常 close／再表示／一時被覆における `viewDidDisappear:` を記録する。実行時の通知と元 lifecycle を変更せず、ファイル・PIN・UUID の内容はログに残さない。対象 instance が一意でなければ停止する。
 - 候補合成・転送を無効にしたまま、実 picker と dummy UUID に対して、独立 fixture で enum/VWT の検査に続き `AQModernDecorate` の waiting/sending/sent/cancelled を一つずつ試す。failed と PIN は該当 helper を実装し単独 fixture を通した後に試す。dummy UUID の decoration が候補不在時に no-op かを先に検証し、実候補に誤って送らない。UI 反映と progress の値域、終了後に保持しないことを確認できなければ停止。該当 image UUID 以外は呼ばない。
 - 他の条件を満たすまでは合成候補を公開しない。準備できたら単一端末の QS 候補のみを公開し、既存の純正セルを押して gate が QS UUID を同期消費し、最初の一回だけ item request と provider copy が起きることを検証する。初回は送信を開始せずに処理を閉じ、再タップが同じ gate に届くこと、閉画面で pending callback が破棄されることを調べる。別端末・通常 AirDrop と消失 tombstone も含める。
-- UI・cancel・PIN と lifecycle が揃った後、所有者が既存の画面で両端の PIN を照合して承認する少量ファイルの送信を一度行い、progress／terminal とサイズ・ハッシュを照合する。別試行で再タップ、画面終了、対象消失、無効 provider、ネットワーク切断を確認する。いずれも追加ボタンを設けず、手順の前提が崩れたら候補の公開を停止する。
+- UI・cancel・PIN と lifecycle が揃った後、所有者が既存の画面で両端の PIN を照合して承認する少量ファイルの送信を一度行い、progress／terminal とサイズ・ハッシュを照合する。別試行で再タップ、画面終了、対象消失、無効 provider、ネットワーク切断を確認する。いずれも追加ボタンを設けず、手順の前提を満たせなくなったら候補の公開を停止する。

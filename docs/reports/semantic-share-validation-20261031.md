@@ -51,7 +51,7 @@
 
 `8d2cc…` 版は `.build/build-preintro-control-20261031.log` の arm64e build / package 検査が成功。09:30–09:31 に現行ソースのホスト試験を再実行し、exit 0 を確認した（`.build/tests-final-8d-host-20261031.log`）。対象は受信確認、送信内容・実 protobuf、補助 frame の検証、modern discovery・選択・統合、provider、iOS arm64e compile-only など。Simulator 部分は実行しておらず、直近の CoreSimulator の版不一致と過去の Simulator 成功は区別する。先行 `e09b…` 版のビルド・ホスト試験記録も保持する。
 
-最新の URL 辞退と PNG 受信の結果は冒頭を参照。8d2cc… 版の複数ファイル受信と URL 送信も上記のとおり確認。Wi-Fi Direct、動画・連絡先・Live Photo、切断・長時間安定性、04:56 watchdog panic の原因と再発防止などは未検証または未対応。受信対象は Everyone のみで、利用者の 2026-10-31 の指定により Contacts Only 対応は実装対象外とする。Contacts Only 設定では Quick Share を受信しない。上記の個別成功で、全形式や完全置換を証明するものではない。
+最新の URL 辞退と PNG 受信の結果は冒頭を参照。8d2cc… 版の複数ファイル受信と URL 送信も上記のとおり確認。Wi-Fi Direct、動画・連絡先・Live Photo、切断・長時間安定性、04:56 watchdog panic の原因と再発防止などは未検証または未対応。受信対象は Everyone のみで、利用者の 2026-10-31 の指定により Contacts Only 対応は実装対象外とする。Contacts Only 設定では Quick Share を受信しない。上記の個別成功は全形式や完全置換を証明するものではない。
 
 ## 09:32 時点の試験後状態
 

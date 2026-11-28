@@ -4,7 +4,7 @@ English | [日本語](README.ja.md)
 
 Research notes, device validation reports, probes and tooling produced while building AirQuick — the [AirQuick tweak](https://github.com/yyyywaiwai/AirQuickTweak) and [AirQuickApp](https://github.com/yyyywaiwai/AirQuickApp).
 
-Records are kept as written at the time: they describe specific builds and devices and are not user documentation. For the products themselves, see the repositories linked above.
+The content of each record (facts, results and scope) is kept as it was at the time; only the wording was later polished for readability. The records describe specific builds and devices and are not user documentation. For the products themselves, see the repositories linked above.
 
 ## Layout
 

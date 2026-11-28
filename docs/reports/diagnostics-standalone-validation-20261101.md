@@ -15,7 +15,7 @@ PCを用意できない報告者が、iPhoneだけで診断ログを記録・共
 
 ## ホストテスト
 
-設定・パッケージ解析・SHA-256の既存assert、native Filter / Logger / Report fixture、旧PC collectorの7テスト、既存ホスト回帰テスト一式が成功した。提供されたCRLFログは108イベントを抽出し、`4803`・`762`・ready前切断を確認した。
+設定・パッケージ解析・SHA-256の既存assert、native Filter / Logger / Report fixture、旧PC collectorの7テスト、既存ホスト回帰テスト一式が成功した。提供されたCRLFログからは108イベントを抽出し、`4803`・`762`・ready前切断を確認した。
 
 Logger fixtureは所有者・通常ファイル・リンク拒否、サイズ境界、部分書込・ENOSPCの切り戻し、status原子的更新、SPI不在、再起動後の状態復元を確認した。Report fixtureは停止前の拒否、セッション一致、古いログの不採用、部分行の除去、共有用0600コピーを確認した。
 

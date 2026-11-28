@@ -2,7 +2,7 @@
 
 ## 対象と結論
 
-旧候補 `3479…` と BLE のみを許可する最新候補 `6a8129…` で iPhone の端末名を変更し、`sharingd` と AirDrop 関連プロセスを再起動せずに、Android 側の表示名の更新と 51 B の双方向転送を確認した。送信側の名前を変更後、Android の承認前に元の名前へ戻しても、その送信は完了し、保存先の SHA-256 も一致した。対象は iPhone 12 mini / iOS 17.0 (21A329) と Android の限定試験であり、全 OS・端末・ネットワークや長時間の安定性を保証するものではない。
+旧候補 `3479…` と BLE のみを許可する最新候補 `6a8129…` で iPhone の端末名を変更し、`sharingd` と AirDrop 関連プロセスを再起動せずに、Android 側の表示名の更新と 51 B の双方向転送を確認した。送信側の名前を変更後、Android の承認前に元の名前へ戻しても、その送信は完了し、保存先の SHA-256 も一致した。iPhone 12 mini / iOS 17.0 (21A329) と Android を対象とした限定試験であり、全 OS・端末・ネットワークや長時間の安定性を保証するものではない。
 
 旧候補では AP 接続条件で受信失敗も観測した。最新候補は BLE のみを許可することで、AP 接続中の双方向転送を確認したが、Wi-Fi LAN の EOF の根本原因は未解明である。最新候補では AP 接続・未接続の両条件で 51 B の双方向転送を確認した。
 
@@ -50,7 +50,7 @@ Android は Wi-Fi ON、AP 未接続で、IPv4 とルートがない状態で試�
 
 安全監視については、最初の `watch` は引数が誤っており usage を表示して終了した。その後、引数を修正した監視 PID `7498` を起動し、健全性などを確認した後に停止した（起動記録（`.build/device-rename-ble/startup.log`）、保持記録（`.build/device-rename-ble/retained.log`））。最初の監視が有効だったとは扱わない。
 
-Android は Wi-Fi ON・AP 接続状態で、試験の前（`.build/device-rename-ble/ap-before.txt`）と後（`.build/device-rename-ble/ap-after.txt`）のどちらも `ap_connected=True` を確認した。以下は 51 B、SHA-256 `7005f7154254555ff7ea408149f3e0ad44f0249ef5e4293b5b796e109c7abcea` の同一内容についての結果である。
+Android は Wi-Fi ON・AP 接続状態で、試験の前（`.build/device-rename-ble/ap-before.txt`）と後（`.build/device-rename-ble/ap-after.txt`）のどちらでも `ap_connected=True` を確認した。以下は 51 B、SHA-256 `7005f7154254555ff7ea408149f3e0ad44f0249ef5e4293b5b796e109c7abcea` の同一内容についての結果である。
 
 1. Android → iPhone：PIN `4711` を照合し、`Downloads/airquick-ble-51-20261031 9.txt`、inode `9484908` の保存とハッシュ一致を確認した（記録（`.build/device-rename-ble/ap-rx-files-after.txt`））。
 2. iPhone の端末名を `iPhone 12mini` から **`AirQuick Rename Test`** に変更。Android の相手表示が `AirQuick-Rename-Test` に更新され、`sharingd` は同じ PID `7481` だった（改名後 PID（`.build/device-rename-ble/post-rename-pids.txt`）、送信後 PID（`.build/device-rename-ble/ap-tx-iphone-after.log`））。
