@@ -39,11 +39,11 @@ cadc 版の最初の 4 MiB 試行（PIN 2792）は 08:06:40 に承認前の Near
 
 ## 最新状態：07:51 JST、専用画面送信と受信を確認
 
-実機には実験的な `AIRQUICK_MODERN=1` 版 `.deb`（SHA-256 `5b31eb091b15d550f1f9ecf7cf97d173d18325ac8933e13506732ea8c6d536a4`）を導入し、自動読み込みを有効にして限定試験を行った。従来の共有シート候補だけでなく、**純正の専用 AirDrop 画面から Android への送信**も成功した。PIN 9959 を照合し、Android に保存された 51 B の SHA-256 は `7005f7154254555ff7ea408149f3e0ad44f0249ef5e4293b5b796e109c7abcea`。純正画面の「送信済み」も観測した（`.build/icli-native-sent.png`、`research/evidence/modern-native-sent-ocr-20261031.txt`、`research/evidence/modern-native-sent-android-digests-20261031.txt`）。待機中には PIN を候補名に付けて表示し、完了表示を 3 秒保持する実装を含む。スクリーンショットは表示の証拠であり、保持時間の独立測定ではない。
+実機には`AIRQUICK_MODERN=1` 版 `.deb`（SHA-256 `5b31eb091b15d550f1f9ecf7cf97d173d18325ac8933e13506732ea8c6d536a4`）を導入し、自動読み込みを有効にして限定試験を行った。従来の共有シート候補だけでなく、**純正の専用 AirDrop 画面から Android への送信**も成功した。PIN 9959 を照合し、Android に保存された 51 B の SHA-256 は `7005f7154254555ff7ea408149f3e0ad44f0249ef5e4293b5b796e109c7abcea`。純正画面の「送信済み」も観測した（`.build/icli-native-sent.png`、`research/evidence/modern-native-sent-ocr-20261031.txt`、`research/evidence/modern-native-sent-android-digests-20261031.txt`）。待機中には PIN を候補名に付けて表示し、完了表示を 3 秒保持する実装を含む。スクリーンショットは表示の証拠であり、保持時間の独立測定ではない。
 
 **Android → iPhone の受信も同じ版で成功**した。native receiver の置換が `installed=1`、元の application-service 起動が抑止された状態で、両端末の PIN 6128 を照合し、07:51:03 に純正バナーの「受け入れる」を `icli` で操作した。Android は「送信しました」と表示し、iPhone の iCloud Drive Downloads に保存された `airquick-android-20261031 (1).txt` は 51 B、上記 SHA-256 と一致した。送信元選択では予定していた新規 fixture ではなく、既存の同一内容のテストファイルが選ばれていたため、新規 fixture の受信成功とは扱わない。証拠：`research/evidence/native-receiver-replacement-first-live-20261031.txt`、`research/evidence/native-receiver-inbound-android-sent-20261031.txt`、`research/evidence/native-receiver-inbound-files-20261031.txt`、`.build/icli-rx-final-pin.png`。
 
-Quick Share の受信は「すべての人」で試験し、Contacts Only の認証は未対応。native receiver の抑止は実験的で、純正 Apple AirDrop の受信にも影響する。04:56 の watchdog panic の原因・再発防止と長時間安定性は未検証。次の候補版は modern 既定有効、receiver の installed gate、管理対象の古い／不明な候補に対する純正送信抑止を含めてビルド中であり、**SHA・導入・実機結果は未確定**。上記の実績は導入済み `5b31…` 版のみに対応する。
+Quick Share の受信は「すべての人」で試験し、Contacts Only の認証は未対応。native receiver を抑止すると、純正 Apple AirDrop の受信にも影響する。04:56 の watchdog panic の原因・再発防止と長時間安定性は未検証。次の候補版は modern 既定有効、receiver の installed gate、管理対象の古い／不明な候補に対する純正送信抑止を含めてビルド中であり、**SHA・導入・実機結果は未確定**。上記の実績は導入済み `5b31…` 版のみに対応する。
 
 ## 以下：05:36〜06:45 の過去の試験記録
 

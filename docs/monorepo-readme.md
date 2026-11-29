@@ -6,9 +6,9 @@ Compose Multiplatform / Material 3 Expressive の独立アプリです。Bundle 
 
 [実装・ビルド手順](app/monorepo-app-readme.md) / [BLE・LAN・AP 対応の検証状況](app/BLE-LAN-AP-VALIDATION-20261106.md) / [同一 LAN 専用版の検証](app/LAN-ONLY-VALIDATION-20261105.md) / [実機検証・未確認項目](app/VALIDATION.md) / [旧 AP 対応の記録](app/HOTSPOT-VALIDATION-20261104.md)
 
-純正 AirDrop 画面で、Apple 端末への AirDrop と Android 端末への Quick Share を併用する実験プロジェクトです。対象は rootless 脱獄環境で、`sharingd` と `AirDrop` に tweak を読み込みます。AirDrop の共有画面に新しいボタンや切替画面は追加しません。
+純正 AirDrop 画面で、Apple 端末への AirDrop と Android 端末への Quick Share を併用するための tweak です。対象は rootless 脱獄環境で、`sharingd` と `AirDrop` に tweak を読み込みます。AirDrop の共有画面に新しいボタンや切替画面は追加しません。
 
-**実験段階です。** 通信、保存先、純正 UI の状態、端末の安定性には未解決の点があります。導入前にデータをバックアップし、実験を中止できるよう復元手順を確認してください。
+通信、保存先、純正 UI の状態、端末の安定性には未解決の点があります。導入前にデータをバックアップし、復元手順を確認してください。
 
 送受信不具合の報告用に、別パッケージの **AirQuick Diagnostics 0.2.5** で iOS 側の環境・注入状態・private API の型・Bluetooth 接続経過・転送の進捗率を1本のログにまとめられます。同梱の「AirQuick診断」アプリで記録・停止・共有でき、PCは不要です。[導入・取得・削除手順](https://github.com/yyyywaiwai/AirQuickTweak/blob/main/diagnostics/README.md)。本体の通信処理は変更しません。
 

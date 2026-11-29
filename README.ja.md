@@ -22,3 +22,7 @@ AirQuick（[tweak](https://github.com/yyyywaiwai/AirQuickTweak) と [AirQuickApp
 索引は [docs/README.md](docs/README.md) と [research/README.md](research/README.md) にあります。
 
 記録中の `.build/...` や `research/evidence/...` というパスは、リポジトリに含まれないローカル成果物を指しています。
+
+## ライセンス
+
+AirQuick-research の独自部分には [GNU Affero General Public License v3.0（AGPL-3.0-only）](LICENSE) が適用されます。第三者のコードや素材には、それぞれのライセンスが適用されます。

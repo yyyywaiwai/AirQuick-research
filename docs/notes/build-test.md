@@ -55,7 +55,7 @@ Makefile の既定は `AIRQUICK_MODERN=1`。受信置換 installed gate、inacti
 
 ## 最新状態：07:51 JST の実機試験
 
-実験的な `AIRQUICK_MODERN=1` 版 `.deb`（SHA-256 `5b31eb091b15d550f1f9ecf7cf97d173d18325ac8933e13506732ea8c6d536a4`）を実機に導入し、自動読み込みを有効にして試験した。純正の専用 AirDrop 画面から Android への 51 B 送信で PIN 9959 を照合し、Android 保存ファイルの SHA-256 `7005f7154254555ff7ea408149f3e0ad44f0249ef5e4293b5b796e109c7abcea` と純正画面の「送信済み」を確認した。候補名への PIN 表示と、完了表示を 3 秒保持する実装を含む。画面に「送信済み」が現れたことと、保持時間を独立測定したことは区別する。証拠：`research/evidence/modern-native-sent-ocr-20261031.txt`、`research/evidence/modern-native-sent-android-digests-20261031.txt`、`.build/icli-native-sent.png`。
+`AIRQUICK_MODERN=1` 版 `.deb`（SHA-256 `5b31eb091b15d550f1f9ecf7cf97d173d18325ac8933e13506732ea8c6d536a4`）を実機に導入し、自動読み込みを有効にして試験した。純正の専用 AirDrop 画面から Android への 51 B 送信で PIN 9959 を照合し、Android 保存ファイルの SHA-256 `7005f7154254555ff7ea408149f3e0ad44f0249ef5e4293b5b796e109c7abcea` と純正画面の「送信済み」を確認した。候補名への PIN 表示と、完了表示を 3 秒保持する実装を含む。画面に「送信済み」が現れたことと、保持時間を独立測定したことは区別する。証拠：`research/evidence/modern-native-sent-ocr-20261031.txt`、`research/evidence/modern-native-sent-android-digests-20261031.txt`、`.build/icli-native-sent.png`。
 
 同じ版で native receiver 置換 `installed=1` と元の application-service 起動抑止を確認し、Android → iPhone 受信も成功した。両端末の PIN 6128 を照合して 07:51:03 に純正バナーで受諾し、iPhone の保存ファイルは 51 B / 同じ SHA-256 だった。選択された送信元は予定の新規 fixture ではなく、既存の検証ファイルだった。証拠：`research/evidence/native-receiver-replacement-first-live-20261031.txt`、`research/evidence/native-receiver-inbound-android-sent-20261031.txt`、`research/evidence/native-receiver-inbound-files-20261031.txt`、`.build/icli-rx-final-pin.png`。詳細と制約は [実機検証](device-validation.md) を参照。
 

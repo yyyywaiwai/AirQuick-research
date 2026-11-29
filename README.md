@@ -22,3 +22,7 @@ The content of each record (facts, results and scope) is kept as it was at the t
 See [docs/README.md](docs/README.md) and [research/README.md](research/README.md) for the indexes.
 
 Paths like `.build/...` and `research/evidence/...` in the records refer to local artifacts that are not in the repository.
+
+## License
+
+Original work in AirQuick-research is licensed under the [GNU Affero General Public License v3.0 (AGPL-3.0-only)](LICENSE). Third-party code and assets retain their respective licenses.
